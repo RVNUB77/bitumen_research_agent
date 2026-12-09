@@ -1,0 +1,137 @@
+{
+  "started_at": "2026-12-08T11:58:27.394945+00:00",
+  "as_of_date": "2026-12-08",
+  "horizon": "3M",
+  "custom_focus": "",
+  "storage_research": {
+    "topic": "Bitumen Storage Infrastructure, Heated Tank Monitoring, and Terminal Tankage Operations",
+    "executive_summary": "Recent developments in bitumen storage equipment and bulk terminal infrastructure highlight an operational focus on thermal efficiency, remote boiler and tank monitoring, and strategic port-linked storage to circumvent domestic refinery bottlenecks. Astec Industries offers remote liquid tank farm and boiler control through its LiveTank platform, while midstream operators such as Agarwal Industrial Corporation and HES Botlek Tank Terminal leverage port-linked bitumen tankage to stabilize binder distribution across regional road infrastructure corridors.",
+    "what_summary": "Storage and terminal equipment developments include the deployment of remote monitoring and thermal control solutions for liquid asphalt tank farms (Astec LiveTank), the operational integration of dedicated bitumen storage within deepwater bulk terminals (HES Botlek Tank Terminal's bitumen site within its ~530,000 cbm system), and the expansion of port-connected bulk bitumen storage and processing plants across major Indian transport hubs by Agarwal Industrial Corporation.",
+    "how_summary": "Operational transmission operates through two primary mechanisms: equipment-level thermal control and supply-chain buffering. Automated monitoring of heating systems and boilers prevents grade degradation and optimizes energy consumption during storage. Concurrently, port-linked heated terminal tankage allows distributors to import bulk liquid bitumen directly by sea, neutralizing domestic refinery deficits and securing steady delivery of standard viscosity grades (VG-10, VG-30, VG-40) and modified binders (PMB, CRMB) to road contractors.",
+    "future_impact_summary": "Over the upcoming 3-month horizon, improved heating control devices and port-terminal tankage are expected to maintain steady bitumen physical availability, dampening localized spot price volatility caused by domestic refinery outages. Readily accessible heated storage supports uninterrupted off-take for highway expansions, while lower thermal handling costs and import liquidity maintain a neutral-to-moderating influence on regional delivered bitumen pricing.",
+    "news_items": [
+      {
+        "headline": "Astec Industries Provides LiveTank Application for Tank Farm and Heating Control",
+        "device_or_infrastructure_type": "Remote tank monitoring and boiler/heating control system for liquid bitumen tanks",
+        "what": "Astec Industries features LiveTank, a dedicated application designed for remote monitoring of liquid tank farms and basic control of heating systems and boilers.",
+        "how": "The system transmits real-time telemetry from storage tanks and heating units, enabling operators to maintain precise bitumen temperatures and avoid product thermal damage or unnecessary fuel consumption.",
+        "future_impact": "Wider deployment of automated thermal controls is anticipated to reduce operating overhead for asphalt terminal operators and lower storage-related product degradation, improving supplier margins without inflating spot binder costs.",
+        "demand_signal": "positive",
+        "price_signal": "unclear",
+        "source_url": "https://astecindustries.com/product/livetank",
+        "published_date": "unknown",
+        "retrieved_at": "2026-12-08T11:58:27.394945+00:00"
+      },
+      {
+        "headline": "Agarwal Industrial Leverages Port-Linked Bulk Bitumen Storage to Mitigate Refinery Shortages",
+        "device_or_infrastructure_type": "Port-linked heated bulk bitumen storage and regional processing plants",
+        "what": "Agarwal Industrial Corporation maintains port-linked bulk bitumen storage alongside regional processing plants across Maharashtra, Gujarat, Karnataka, Telangana, Assam, Kerala, and Rajasthan to secure raw material supply against domestic refinery shortages.",
+        "how": "Port-based heated storage permits direct import logistics for bulk bitumen, which is subsequently converted into standard paving grades (VG-10, VG-30, VG-40) and engineered binders (PMB, CRMB) and distributed directly to highway construction corridors.",
+        "future_impact": "Enhanced port storage buffer capacity ensures steady product availability for infrastructure projects, mitigating regional price spikes during refinery maintenance turnarounds.",
+        "demand_signal": "positive",
+        "price_signal": "mixed",
+        "source_url": "https://indiancompanies.in/agarwal-industrial",
+        "published_date": "Wed, 18 Nov 2026 13:35:25 GMT",
+        "retrieved_at": "2026-12-08T11:58:33.113775+00:00"
+      },
+      {
+        "headline": "HES Botlek Tank Terminal Operates Integrated Bitumen Storage Within Deepwater Network",
+        "device_or_infrastructure_type": "Port terminal bulk bitumen heated storage site",
+        "what": "HES Botlek Tank Terminal (HBTT) maintains a dedicated bitumen storage site integrated into its deepwater liquid bulk terminal facility in the Netherlands, which encompasses ~530,000 cbm of total terminal capacity.",
+        "how": "The deepwater terminal connection facilitates marine discharging, bulk liquid heated storage, and multimodal barge and road distribution for heavy liquid products and binders.",
+        "future_impact": "Consolidated port-side bitumen terminal capacity sustains liquid import and export flexibility across North-West Europe, buffering road construction markets against localized supply disruptions.",
+        "demand_signal": "positive",
+        "price_signal": "unclear",
+        "source_url": "https://www.hesinternational.eu/en/terminals/botlek",
+        "published_date": "Mon, 23 Nov 2026 13:30:00 GMT",
+        "retrieved_at": "2026-12-08T11:58:33.113775+00:00"
+      }
+    ],
+    "evidence": [
+      {
+        "claim": "Astec Industries' LiveTank application enables remote monitoring of liquid tank farms and basic control of tank heating and boilers.",
+        "source_url": "https://astecindustries.com/product/livetank",
+        "published_date": "unknown",
+        "retrieved_at": "2026-12-08T11:58:27.394945+00:00"
+      },
+      {
+        "claim": "Agarwal Industrial Corporation scaled up port-linked bulk bitumen storage and processing plants across multiple Indian states to secure supply against refinery shortages.",
+        "source_url": "https://indiancompanies.in/agarwal-industrial",
+        "published_date": "Wed, 18 Nov 2026 13:35:25 GMT",
+        "retrieved_at": "2026-12-08T11:58:33.113775+00:00"
+      },
+      {
+        "claim": "HES Botlek Tank Terminal integrated a bitumen site in 2018 within its terminal assets, reaching approximately 530,000 cbm of total liquid bulk capacity.",
+        "source_url": "https://www.hesinternational.eu/en/terminals/botlek",
+        "published_date": "Mon, 23 Nov 2026 13:30:00 GMT",
+        "retrieved_at": "2026-12-08T11:58:33.113775+00:00"
+      },
+      {
+        "claim": "SLB provides ATC automatic tank-cleaning technology utilizing tank-cleaning machines and portable skids to reduce cleaning downtime and emissions in liquid tanks.",
+        "source_url": "https://www.slb.com/products-and-services/innovating-in-oil-and-gas/well-construction/drilling-fluids/solids-control/atc-automatic-tank-cleaning",
+        "published_date": "Thu, 19 Nov 2026 01:00:00 GMT",
+        "retrieved_at": "2026-12-08T11:58:27.394945+00:00"
+      }
+    ],
+    "data_gaps": [
+      "Specific segregated bitumen tank capacity (in cbm or MT) at HES Botlek Tank Terminal was not disclosed separately from the total 530,000 cbm liquid capacity.",
+      "Exact numerical bitumen commodity price levels (e.g., INR/MT or USD/MT) for standard grades (VG-10, VG-30, VG-40) were absent in the retrieved terminal reports.",
+      "Astec LiveTank product publication date is unspecified in the original source documentation.",
+      "Specific bitumen tank allocations within Aegis Vopak's 82,545 cbm operating capacity or upcoming 60,000 cbm liquid expansion were not differentiated in the transcript snippet."
+    ]
+  },
+  "commodity_impact": {
+    "horizon": "3M",
+    "demand_bias": "increasing",
+    "demand_outlook_summary": "Over the 3M horizon, expanded port-linked heated bulk bitumen tankage, regional processing hubs, and remote tank-farm thermal control technologies support steady-to-higher physical bitumen off-take across road construction corridors. By enabling direct seaborne bulk imports to bypass domestic refinery shortages and minimizing thermal grade degradation and tank-cleaning downtime, storage infrastructure sustains uninterrupted physical delivery of standard paving grades (VG-10, VG-30, VG-40) and modified binders (PMB, CRMB).",
+    "demand_mechanisms": [
+      "Port-linked heated bulk bitumen storage and regional processing plants across Indian transport hubs (Maharashtra, Gujarat, Karnataka, Telangana, Assam, Kerala, Rajasthan) enable direct seaborne bulk imports, neutralizing domestic refinery bottlenecks and preventing supply-driven demand curtailment.",
+      "Deepwater terminal heated bitumen integration (such as within HES Botlek Tank Terminal's ~530,000 cbm liquid bulk network) supports marine discharging and multimodal barge/road distribution across North-West Europe.",
+      "Remote tank-farm and boiler heating telemetry (Astec LiveTank) maintains precise liquid bitumen storage temperatures, reducing thermal degradation and preserving usable binder volume for paving contractors.",
+      "Automated tank-cleaning systems and portable skids (SLB ATC) reduce liquid tank cleaning downtime, supporting higher storage asset availability and throughput."
+    ],
+    "commodity_price_bias": "mixed",
+    "commodity_price_what": "Observed baseline strictly from supplied evidence contains no numerical spot or contract bitumen commodity prices (INR/MT or USD/MT) for VG-10, VG-30, VG-40, or bulk-versus-drum spreads. Observed physical storage baseline consists of port-linked heated bulk storage and processing plants in India mitigating domestic refinery shortages, an integrated bitumen site (established 2018) inside HES Botlek's ~530,000 cbm deepwater terminal in the Netherlands, remote liquid tank and boiler monitoring software (Astec LiveTank, undated), and automated tank-cleaning skids (SLB ATC).",
+    "commodity_price_how": "Storage devices and terminal tankage transmit to bitumen commodity pricing via two main channels: (1) Supply-chain buffering, where port-linked heated bulk storage enables seaborne imports to replace lost domestic refinery output, capping localized scarcity premiums and moderating regional bulk price spikes during refinery turnarounds; and (2) Thermal and operational cost efficiency, where remote boiler/heating monitoring lowers terminal fuel overhead and prevents off-spec viscosity degradation, reducing supplier handling costs per ton without inflating delivered binder prices.",
+    "commodity_price_future_impact": "Over the next 3 months, absent baseline numerical quotes, forward price direction is assessed qualitatively as range-bound with dampened upside volatility. Port-linked heated storage and multimodal terminal discharge are expected to keep regional bulk bitumen availability liquid, exerting a neutral-to-moderating influence on delivered VG-10, VG-30, and VG-40 premiums during refinery maintenance periods while supporting stable physical off-take for highway projects.",
+    "observed_reference_prices": [],
+    "scenario_bear": "Strong seaborne bulk bitumen arrivals into port-linked heated tankage coincide with high terminal inventory buffers and lower thermal handling costs, outpacing regional road-contractor off-take and compressing delivered bulk premiums across VG-10, VG-30, and VG-40 relative to refinery-gate parity.",
+    "scenario_base": "Port-linked heated terminal tankage and automated thermal/cleaning controls smoothly absorb domestic refinery maintenance deficits and keep storage losses low, dampening localized spot price spikes and resulting in stable-to-moderately softer regional delivered binder pricing with steady bulk throughput.",
+    "scenario_bull": "Simultaneous domestic refinery outages, delayed marine import cargoes, or terminal heating/maintenance disruptions exceed available port-linked heated buffer capacity just as highway paving off-take accelerates across Indian and European corridors, driving localized scarcity premiums for VG-30/VG-40 and wider regional delivered spreads.",
+    "confidence": 40,
+    "key_catalysts": [
+      "Domestic refinery maintenance turnarounds increasing contractor reliance on port-linked heated bulk import buffers.",
+      "Seasonal road and highway construction off-take across Indian state corridors and North-West Europe.",
+      "Terminal adoption of remote boiler/tank heating controls and automated tank-cleaning skids reducing storage downtime and thermal product losses."
+    ],
+    "invalidation_triggers": [
+      "Unplanned heating system failures or prolonged maintenance shutdowns at port-linked bitumen terminals.",
+      "Seaborne bitumen shipping disruptions preventing marine discharge into deepwater or coastal heated tankage.",
+      "Abrupt slowdown in highway paving activity causing terminal inventories to back up regardless of storage efficiency.",
+      "Publication of verified spot benchmarks demonstrating acute grade-specific supply tightness disconnected from port tankage buffers."
+    ],
+    "contradictions": [
+      "Port-linked bulk storage reduces scarcity-driven regional price spikes (moderating delivered prices) while simultaneously sustaining uninterrupted contractor off-take (supportive of aggregate demand), producing a mixed/unclear net commodity price signal across the retrieved items.",
+      "HES Botlek's bitumen site integration dates to 2018 rather than representing newly added 2026 capacity, and SLB ATC cleaning evidence applies to general liquid tanks rather than specifically quantifying bitumen terminal throughput."
+    ],
+    "data_gaps": [
+      "Exact numerical bitumen commodity price benchmarks (INR/MT or USD/MT) for VG-10, VG-30, VG-40, PMB, and CRMB are absent from the supplied evidence.",
+      "Bulk versus drum bitumen price spreads, regional delivered premiums, and import landed parity benchmarks are missing.",
+      "Specific segregated bitumen tank capacity (in cbm or MT) at HES Botlek Tank Terminal was not disclosed separately from the ~530,000 cbm total liquid bulk terminal capacity.",
+      "Astec LiveTank documentation carries an unknown publication date and is excluded from inferring current commodity price direction.",
+      "Specific bitumen tank allocations within Aegis Vopak's 82,545 cbm operating capacity or upcoming 60,000 cbm liquid expansion were not differentiated in the brief.",
+      "Quantitative tank capacities, inventory utilization rates, and import throughput volumes across Agarwal Industrial's regional heated storage plants were not provided."
+    ]
+  },
+  "timings_sec": {
+    "evidence_search": 12.23,
+    "storage_research": 253.33,
+    "commodity_impact": 21.86,
+    "pdf_report": 0.01
+  },
+  "errors": [
+    "storage_devices (https://astecindustries.com/product/livetank): SCRAPE_ERROR: 403 Client Error: Forbidden for url: https://astecindustries.com/product/livetank"
+  ],
+  "artifact_path": "D:\\Internship\\bitumen research agent\\research_agent\\runs\\2026-12-08_172827.json",
+  "pdf_path": "D:\\Internship\\bitumen research agent\\research_agent\\runs\\2026-12-08.pdf"
+}

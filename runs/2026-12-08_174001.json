@@ -1,0 +1,175 @@
+{
+  "started_at": "2026-12-08T12:10:01.338540+00:00",
+  "as_of_date": "2026-12-08",
+  "horizon": "1M",
+  "custom_focus": "",
+  "storage_research": {
+    "topic": "Bitumen Storage Infrastructure, Terminal Heated Tankage, and Commodity Dynamics",
+    "executive_summary": "Midstream bitumen storage devices, heated terminal tankage, and plant-level inventory containment systems serve as critical operational buffers bridging refinery production cycles and regional road construction schedules. Recent infrastructure developments demonstrate significant capital commitments toward port-linked bulk terminal tankage, multi-tank batching setups featuring dedicated heating boilers, automated control systems for modified bitumen and emulsion storage, and precision structural integrity assessments for settling storage shells. These facilities mitigate supply shortfalls, lower thermal degradation and decanting losses, and insulate paving contractors from localized domestic refinery allocations. Over the intermediate horizon, modernizing heated storage infrastructure and scaling port-proximate bulk tanks stabilizes the absorption of imported bitumen parcels, supports continuous paving schedules across core viscosity grades (VG-10, VG-30, and VG-40), and tempers extreme delivered-price volatility by preventing localized inventory stockouts.",
+    "what_summary": "Empirical data from late 2026 underscores concrete advancements across both stationary terminal facilities and mobile batching plant storage units. In India, midstream integrated operators such as Agarwal Industrial Corporation Limited have expanded regional bitumen processing and port-linked bulk terminal infrastructure across key highway corridors, securing feedstock import logistics to counter domestic refinery shortfalls across standard paving grades (VG-10, VG-30, VG-40), polymer modified bitumen (PMB), crumb rubber modified bitumen (CRMB), and emulsions. At the mix plant level, high-capacity installations—such as the Marini MAC 240 configuration—are deploying dedicated storage batteries comprising multiple 50 MT bitumen tanks tied to 600,000 calorie boiler units and heated asphalt silos to manage continuous throughput and high recycled asphalt pavement (RAP) blending. Concurrently, technological solutions like Astec Industries' EmulTronic system have emerged to automate storage, heating, and loadout operations for emulsion and polymer-modified binders, while integrity service providers such as TCR Engineering are executing API 579-1/ASME FFS-1 Level 2 fitness-for-service evaluations on distorted shell courses at Indian terminal tank farms to ensure operational continuity.",
+    "how_summary": "The operational transmission mechanism linking heated storage devices to commodity market outcomes relies on thermodynamic efficiency, thermal fluid circulation, and bulk logistics economics. Bulk heated storage tanks integrated with dedicated industrial boilers eliminate the high handling costs, heat losses, and residual product waste inherent in drum-decanting operations. Dedicated multi-tank arrays allow hot-mix plants to segment base binders and specialty modified grades without cross-contamination or thermal degradation caused by prolonged overheating. Furthermore, port-linked bulk terminals establish critical buffer capacity that enables importers to offload large liquid parcels directly from specialized bitumen tankers, drastically reducing demurrage fees and lowering the landed import-parity threshold. Structural evaluations and automated tank maintenance prevent catastrophic containment failures and minimize terminal downtime, thereby stabilizing working-capital velocity and preserving the viscosity integrity of sensitive grades like VG-30 and PMB throughout seasonal holding cycles.",
+    "future_impact_summary": "Over the forward one- to three-month horizon, expanded bulk tankage capacity and modern automated heating systems will reinforce aggregate paving demand by ensuring uninterrupted binder supply during peak highway paving periods. The growth of port-side bulk containment directly mitigates seasonal domestic refinery rationing, compressing local spot premiums and enabling contractors to procure bulk VG-30 and VG-40 on predictable delivery curves. However, storage operators face structural bottlenecks: severe shell distortions, peaking, and banding in aging terminal assets require rigorous engineering certification, while uninsulated or poorly heated regional storage risks grade off-spec incidents. In regions equipped with scaled port storage and automated plant-level heating, bulk-to-drum arbitrage will widen in favor of liquid handling, maintaining firm baseline demand elasticity and limiting physical price dislocations during high-volume national highway paving campaigns.",
+    "news_items": [
+      {
+        "headline": "Port-Linked Terminal Storage Expansion Buffers Indian Import Supply Chains",
+        "device_or_infrastructure_type": "Heated Port Tankage Terminal",
+        "what": "Agarwal Industrial Corporation Limited (AICL) has scaled up its port-linked bulk bitumen storage terminals and regional processing plants across key highway hubs including Maharashtra, Gujarat, Karnataka, Telangana, Assam, Kerala, and Rajasthan. The expanded infrastructure processes and distributes Viscosity Grade bitumen (VG-10, VG-30, VG-40), PMB, CRMB, and industrial emulsions to shield operations against domestic refinery deficits.",
+        "how": "Port-based heated tankage allows the direct discharge of marine bulk bitumen carriers, eliminating intermediate decanting, curbing oxidation, and capturing bulk freight economies of scale. By holding large buffer stocks at port terminals, the company smooths inland transport via specialized bulk tankers and guarantees prompt rack dispatch to road construction contractors.",
+        "future_impact": "Over the next one to three months, sustained port tankage availability will facilitate consistent parcel imports, dampening domestic price spikes caused by refinery turnarounds. Paving contractors in central and southern highway corridors will maintain elevated execution rates as bulk VG-30 and VG-40 availability stabilizes inventory pipelines.",
+        "demand_signal": "positive",
+        "price_signal": "bearish",
+        "source_url": "https://indiancompanies.in/agarwal-industrial",
+        "published_date": "Wed, 18 Nov 2026 13:35:25 GMT",
+        "retrieved_at": "2026-12-08T12:10:06.396849+00:00"
+      },
+      {
+        "headline": "Automated EmulTronic Control Systems Deployed for Modified Bitumen and Emulsion Storage",
+        "device_or_infrastructure_type": "PMB Agitated Storage and Heating Control System",
+        "what": "Astec Industries commercialized its EmulTronic control architecture, an automated system engineered for emulsion and modified bitumen plant operations that governs material storing, thermal regulation, heating schedules, and loading out.",
+        "how": "The system optimizes thermal inputs and agitation protocols inside specialized modified bitumen and emulsion storage vessels, preventing polymer separation, emulsion breaking, and thermal degradation. Automated temperature and loadout controls ensure exact viscosity compliance and streamline transfer flow into heated distribution tankers.",
+        "future_impact": "Wider operational integration of automated storage controls will expand contractor capability to store engineered binders such as PMB and cold-applied emulsions without off-spec degradation. Over the target horizon, this provides steady demand pull for specialty binders while preventing batch losses and reducing operating overheads.",
+        "demand_signal": "positive",
+        "price_signal": "mixed",
+        "source_url": "https://astecindustries.com/product/emultronic",
+        "published_date": "Thu, 03 Dec 2026 11:00:00 GMT",
+        "retrieved_at": "2026-12-08T12:10:01.338540+00:00"
+      },
+      {
+        "headline": "Multi-Tank Storage Configuration with Industrial Boiler Scaled for Asphalt Batch Plants",
+        "device_or_infrastructure_type": "Skid-Mounted Plant Bitumen Storage Battery",
+        "what": "Asphalt plant engineering specifications for the Marini MAC 240 plant detail an integrated storage array comprising five 50 MT bitumen tanks, two 25 KL fuel tanks, a 600,000 calorie boiler, and hot storage silos supporting up to 35 percent reclaimed asphalt pavement (RAP) blending.",
+        "how": "The multi-tank battery configuration coupled with a dedicated 600,000 calorie thermal fluid boiler delivers consistent thermal control, maintaining bulk bitumen at operational pumping temperatures (150-165°C) while preventing localized overheating. Multiple independent 50 MT tanks allow contractors to store distinct viscosity grades simultaneously without cross-contamination.",
+        "future_impact": "Over the coming months, deploying large-capacity 250 MT aggregate on-site tankage allows paving contractors to buffer against regional refinery dispatch delays and wholesale price shifts. This capacity enhances hot-mix plant utilization rates and stabilizes bulk VG-30 procurement during peak construction windows.",
+        "demand_signal": "positive",
+        "price_signal": "bullish",
+        "source_url": "https://www.facebook.com/groups/1599912976920844/posts/4240203996225049",
+        "published_date": "unknown",
+        "retrieved_at": "2026-12-08T12:10:01.338540+00:00"
+      },
+      {
+        "headline": "API 579-1 Fitness-For-Service Assessments Address Terminal Storage Integrity Bottlenecks",
+        "device_or_infrastructure_type": "Heated Terminal Tankage Terminal",
+        "what": "TCR Engineering conducted an API 579-1/ASME FFS-1 Level 2 fitness-for-service engineering assessment on vertical liquid hydrocarbon storage tanks at an oil marketing company terminal in India, evaluating severe shell distortion, verticality, circularity, and peaking and banding concentrated on the third shell course.",
+        "how": "Structural weld misalignment and shell distortion in large vertical storage tanks jeopardize structural stability under continuous hydrostatic and thermal loading. Implementing rigorous Level 2 assessments verifies mechanical safety parameters, preventing unplanned outages, operational derating, or hazardous liquid product containment failures.",
+        "future_impact": "Over the next one to three months, mandatory integrity testing and remedial engineering on aging terminal tanks will limit immediate active storage availability at select regional distribution terminals. This temporary structural constraint could increase regional terminal throughput pressure, slightly elevating regional handling premiums until repairs conclude.",
+        "demand_signal": "unclear",
+        "price_signal": "bullish",
+        "source_url": "https://www.tcreng.com/post/storage-tank-peaking-banding-fitness-for-service-api-579-level-2",
+        "published_date": "Wed, 18 Nov 2026 04:00:00 GMT",
+        "retrieved_at": "2026-12-08T12:10:06.396849+00:00"
+      },
+      {
+        "headline": "Global Liquid Storage Terminal Capacity Accelerates with Hub Connectivity Investments",
+        "device_or_infrastructure_type": "Heated Port Tankage Terminal",
+        "what": "Market intelligence from BioAxis indicates the liquid storage terminal sector is projected to expand at a 10.6 percent growth rate through 2033, led by mega-storage investments in the Middle East and hub connectivity developments involving international operators like Vopak, Royal Vopak, Oiltanking, and national champions including Indian Oil and Sinopec.",
+        "how": "Midstream bulk terminals provide essential supply buffers and blending capabilities against geopolitical volatility and refinery outages. Scale investments in automated, low-carbon, and heated tankage lower vessel turnaround times, reduce storage demurrage, and enable strategic inventory accumulation across primary distribution hubs.",
+        "future_impact": "As large-scale commercial storage hubs expand across key export and transit nodes, international trade of liquid bitumen will become less prone to sudden supply shocks. Over the 1M to 3M horizon, sustained midstream capital expenditure guarantees greater parcel absorption capacity, dampening landed cargo price volatility.",
+        "demand_signal": "positive",
+        "price_signal": "bearish",
+        "source_url": "https://www.linkedin.com/pulse/oil-storage-terminal-market-size-current-development-apnte",
+        "published_date": "Sun, 06 Dec 2026 14:00:58 GMT",
+        "retrieved_at": "2026-12-08T12:10:06.396849+00:00"
+      }
+    ],
+    "evidence": [
+      {
+        "claim": "Agarwal Industrial Corporation Limited established bitumen processing plants across highway hubs in Maharashtra, Gujarat, Karnataka, Telangana, Assam, Kerala, and Rajasthan, scaling port-linked bulk terminal capacity to mitigate domestic refinery shortages across VG-10, VG-30, VG-40, PMB, CRMB, and emulsions.",
+        "source_url": "https://indiancompanies.in/agarwal-industrial",
+        "published_date": "Wed, 18 Nov 2026 13:35:25 GMT",
+        "retrieved_at": "2026-12-08T12:10:06.396849+00:00"
+      },
+      {
+        "claim": "Astec Industries developed the EmulTronic automated control system designed for emulsion and modified bitumen plant operations, regulating storing, heating, and loadout functions.",
+        "source_url": "https://astecindustries.com/product/emultronic",
+        "published_date": "Thu, 03 Dec 2026 11:00:00 GMT",
+        "retrieved_at": "2026-12-08T12:10:01.338540+00:00"
+      },
+      {
+        "claim": "Marini MAC 240 asphalt plant configurations incorporate five 50 MT bitumen tanks, two 25 KL fuel tanks, a 600,000 calorie boiler, hot storage, and liquid/fiber additive systems with 35% RAP handling capacity.",
+        "source_url": "https://www.facebook.com/groups/1599912976920844/posts/4240203996225049",
+        "published_date": "unknown",
+        "retrieved_at": "2026-12-08T12:10:01.338540+00:00"
+      },
+      {
+        "claim": "An oil marketing company storage terminal in India underwent API 579-1/ASME FFS-1 Level 2 assessment for weld misalignment, shell peaking, and banding distortions concentrated on the third shell course.",
+        "source_url": "https://www.tcreng.com/post/storage-tank-peaking-banding-fitness-for-service-api-579-level-2",
+        "published_date": "Wed, 18 Nov 2026 04:00:00 GMT",
+        "retrieved_at": "2026-12-08T12:10:06.396849+00:00"
+      },
+      {
+        "claim": "The bulk oil storage terminal sector is forecast to expand at a 10.6% rate through 2033, driven by mega-storage projects and digital low-carbon tankage by operators including Vopak, Oiltanking, Indian Oil, and Sinopec.",
+        "source_url": "https://www.linkedin.com/pulse/oil-storage-terminal-market-size-current-development-apnte",
+        "published_date": "Sun, 06 Dec 2026 14:00:58 GMT",
+        "retrieved_at": "2026-12-08T12:10:06.396849+00:00"
+      },
+      {
+        "claim": "Indian paving bitumen specifications are standardized under IS 73:2013 across Viscosity Grades VG-10, VG-20, VG-30, and VG-40, with IRC:120-2015 governing reclaimed asphalt pavement recycling.",
+        "source_url": "https://home-run.co/bytes/what-is-asphalt",
+        "published_date": "Mon, 07 Dec 2026 06:00:00 GMT",
+        "retrieved_at": "2026-12-08T12:10:06.396849+00:00"
+      }
+    ],
+    "data_gaps": [
+      "Quantitative storage capacity in metric tons and mechanical operational metrics were missing for the Marini MAC 240 deployment post, which was undated and omitted project location details.",
+      "Specific throughput figures, active heated tank shell dimensions, and terminal-specific storage tariffs for Indian Oil and international terminal operators (Vopak, Oiltanking) were not disclosed in the high-level storage market report.",
+      "Empirical landed bitumen commodity price quotes (e.g., INR/MT or USD/MT for VG-30/VG-40) were absent across the retrieved terminal infrastructure filings and news excerpts, precluding quantitative price-level econometric forecasting."
+    ]
+  },
+  "commodity_impact": {
+    "horizon": "1M",
+    "demand_bias": "increasing",
+    "demand_outlook_summary": "Over the one-month horizon through early January 2027, bitumen demand is structurally supported by the scaling of midstream heated tankage and automated binder handling systems across primary paving corridors. Port-linked bulk terminal expansions across major Indian highway states—including Maharashtra, Gujarat, Karnataka, Telangana, Assam, Kerala, and Rajasthan—directly alleviate domestic refinery allocation bottlenecks by enabling continuous marine parcel discharge and regional dispatch of Viscosity Grade (VG-10, VG-30, VG-40), polymer modified bitumen (PMB), crumb rubber modified bitumen (CRMB), and industrial emulsions. By holding strategic liquid buffer stocks at port-proximate hubs and forwarding via heated bulk tankers, integrated operators insulate road construction contractors from refinery turnaround disruptions and sustain elevated paving execution rates during peak dry-season construction schedules. Concurrently, the commercialization of automated thermal and agitation control architectures such as EmulTronic mitigates polymer phase separation and emulsion breaking inside storage vessels, preserving binder viscosity compliance and lowering the operational barrier for contractors adopting higher-specification modified grades. While aging oil marketing company (OMC) terminal tank farms face localized integrity inspections under API 579-1/ASME FFS-1 standards that may constrain specific regional racks, net aggregate consumption elasticity remains positive as bulk heated storage capacity expands contractor reach and extends uninterrupted hot-mix plant batching cycles.",
+    "demand_mechanisms": [
+      "1. Port-to-Corridor Buffer Absorption: Heated port tankage enables direct marine vessel discharge of liquid bitumen parcels, smoothing inland bulk tanker dispatch and sustaining continuous contractor offtake across VG-10, VG-30, and VG-40 even when domestic refineries enter turnaround maintenance.",
+      "2. Engineered Binder Preservation via Automated Agitation and Heating: Automated storage control systems governing thermal schedules and mixing prevent polymer separation, emulsion breaking, and thermal oxidation, expanding contractor willingness to procure and hold PMB and emulsions without risking off-spec batch losses.",
+      "3. Bulk Liquid Displacement of Drummed Handling: Scaled heated terminal and plant-level storage eliminates intermediate drum decanting, reducing heel waste and thermal reheating delays while accelerating working-capital turnover for high-throughput highway paving contractors.",
+      "4. Multi-Grade Segregation and Hot-Mix Plant Continuity: Multi-tank heated storage configurations paired with dedicated thermal-fluid boilers (documented in structural equipment specifications, though undated as a market event) allow hot-mix facilities to hold distinct binder grades at 150-165 degrees Celsius simultaneously, supporting continuous batching and up to 35 percent reclaimed asphalt pavement (RAP) blending."
+    ],
+    "commodity_price_bias": "mixed",
+    "commodity_price_what": "Observed evidence contains zero verified spot, refinery-gate, or import-parity commodity price benchmarks (in Rs/MT or USD/MT) for VG-10, VG-30, VG-40, PMB, CRMB, or bulk-versus-drum spreads. Accordingly, observed reference pricing is grounded strictly in documented physical infrastructure and cost-driver markers from late 2026: (1) dated November 18, 2026 expansion of port-linked heated bulk terminals and regional processing assets across seven Indian states buffering import supply chains; (2) dated December 3, 2026 deployment of Astec Industries' EmulTronic automated thermal and loadout controls for emulsion and modified bitumen storage; (3) dated November 18, 2026 API 579-1/ASME FFS-1 Level 2 fitness-for-service evaluations on distorted vertical hydrocarbon storage shell courses (peaking and banding on the third shell course) at an Indian OMC terminal; and (4) dated December 6, 2026 market intelligence projecting a 10.6 percent growth rate through 2033 in global liquid storage terminal capacity led by Middle East and hub-connectivity investments. An undated equipment specification referencing a Marini MAC 240 asphalt plant configuration (five 50 MT bitumen tanks, two 25 KL fuel tanks, and a 600,000 calorie boiler) is noted strictly as engineering context and excluded from inferring current commodity price direction.",
+    "commodity_price_how": "Heated storage infrastructure transmits into refinery-gate and landed bitumen commodity prices through four primary physical-economic channels. First, port-linked bulk heated tankage enables direct discharge from specialized marine bitumen carriers, eliminating vessel waiting times, curbing marine demurrage costs, and bypassing expensive drum-decanting logistics; these efficiencies compress landed import-parity thresholds and cap domestic spot scarcity premiums during refinery outages. Second, automated thermal-fluid circulation and agitation control systems minimize prolonged overheating, oxidation, and phase separation in PMB and emulsions, reducing off-spec material write-offs and lowering unit storage-handling overheads. Third, wider adoption of heated bulk storage relative to packed steel drums shifts contractor procurement toward bulk liquid arbitrage, eliminating residual drum heel losses and reheating fuel expenditures. Fourth, structural integrity constraints—specifically shell distortion, verticality deviations, peaking, and banding on aging vertical OMC terminal tanks—force Level 2 fitness-for-service remediation and temporary operational derating, creating localized rack bottlenecks that transmit upward pressure into regional handling premiums.",
+    "commodity_price_future_impact": "Separating empirical observations from forward-looking inference over the 1M horizon (December 2026 to January 2027), outright bitumen commodity prices are projected to exhibit mixed, regionally bifurcated behavior rather than a uniform directional breakout. In coastal and major Indian highway corridors served by expanded port-linked heated tankage, steady imported bulk parcel absorption across VG-30 and VG-40 is expected to dampen extreme localized price spikes and compress import-parity volatility even during peak highway paving activity. Conversely, inland zones reliant on aging OMC terminals undergoing API 579-1 structural integrity assessments face transient throughput tightness, which may support modest upward regional basis differentials and handling premiums until tank repairs conclude. Across product forms, the bulk-versus-drum economic spread is projected to favor bulk liquid procurement as automated plant-level heating and port bulk racks preserve viscosity without decanting waste, while specialty PMB and emulsion spreads remain balanced as improved storage automation curbs batch losses alongside firm paving demand.",
+    "observed_reference_prices": [],
+    "scenario_bear": "If elevated marine bitumen parcel arrivals saturate newly expanded port-linked heated tankage concurrently with unseasonal weather delays, slower highway contractor lifting, or higher-than-expected domestic refinery utilization, coastal and inland terminals would face acute inventory overhang. Under this excess-buffer regime, importers and midstream distributors competing to preserve tank turnover would discount bulk VG-10, VG-30, and VG-40 rack offers, compressing regional basis premiums and driving outright landed prices lower over the 1M window.",
+    "scenario_base": "Steady dry-season highway paving execution across key Indian corridors absorbs port-linked imported parcels at a balanced pace, allowing expanded bulk heated terminals to offset routine refinery allocations without inventory congestion. Localized throughput pressure at OMC terminals undergoing API 579-1 shell-course assessments generates minor, contained regional handling premiums while automated PMB and emulsion controls curb specialty binder losses, keeping overall bitumen commodity prices range-bound with continued bulk-over-drum procurement preference.",
+    "scenario_bull": "If mandatory API 579-1 fitness-for-service evaluations uncover widespread shell distortion requiring simultaneous unplanned outages or derating across multiple regional OMC terminals while domestic refineries undergo unplanned turnarounds during peak highway paving demand, immediate liquid storage availability would tighten sharply. Such terminal rack bottlenecks would constrain prompt bulk tanker dispatches, forcing contractors into higher-cost alternative supply or drummed procurement and driving upward spot price pressure across VG-30, VG-40, and modified binder grades.",
+    "confidence": 52,
+    "key_catalysts": [
+      "Monthly marine bulk bitumen import parcel arrivals and turnaround cadence at expanded Indian port-linked terminals across Gujarat, Maharashtra, and southern hubs.",
+      "Completion timelines, repair scopes, or operational derating notices arising from API 579-1/ASME FFS-1 Level 2 integrity assessments at Indian OMC storage terminals.",
+      "Highway paving execution rates and national road-building procurement tenders driving prompt VG-30, VG-40, and PMB bulk tanker lifting during the December-January dry window.",
+      "Refinery turnaround schedules and domestic viscosity-grade allocation circulars from primary oil marketing companies."
+    ],
+    "invalidation_triggers": [
+      "Confirmed unplanned multi-tank shutdowns or permanent capacity derating across major Indian OMC distribution terminals following structural peaking and banding inspections.",
+      "Sudden macroeconomic, fiscal, or meteorological disruptions that halt highway asphalt batching and trigger sharp inventory accumulation at port heated tankage.",
+      "Verified refinery-gate or import-parity price circulars showing an abrupt, sustained directional spike or collapse across VG-30 and bulk-drum spreads contradicting mixed terminal signals.",
+      "Marine logistics disruptions or sharp freight/demurrage spikes that block bitumen tanker discharge at port-proximate bulk storage terminals."
+    ],
+    "contradictions": [
+      "Port-linked terminal expansion in India (Nov 18, 2026) and global liquid terminal capacity growth (Dec 6, 2026) transmit bearish/dampening signals on landed cargo volatility and refinery-shortage spikes, directly conflicting with the bullish localized supply-bottleneck signal from API 579-1 structural distortion assessments at an Indian OMC terminal (Nov 18, 2026).",
+      "Automated PMB/emulsion storage controls (Dec 3, 2026) simultaneously support positive demand pull for higher-value engineered binders and reduce operational batch losses/overheads, producing a mixed net price signal against uniformly positive infrastructure demand indicators.",
+      "Strong physical demand signals across storage infrastructure developments lack corroborating spot transaction price confirmation in the supplied evidence."
+    ],
+    "data_gaps": [
+      "Absence of explicit spot, fortnightly refinery-gate, or import-parity bitumen prices (Rs/MT or USD/MT) for VG-10, VG-30, VG-40, PMB, CRMB, or packed drum spreads, preventing quantitative price level modeling.",
+      "Undated specification item for the Marini MAC 240 multi-tank asphalt plant configuration (published_date listed as unknown from a social media group post), which cannot be used to infer current 1M commodity price direction.",
+      "Missing quantitative storage capacity figures (MT or KL), inventory utilization percentages, and terminal throughput rates for expanded Indian port-linked terminals and the Indian OMC terminal under API 579-1 evaluation.",
+      "Truncation of the retrieved_at metadata string on the December 6, 2026 BioAxis global liquid storage terminal intelligence item.",
+      "Lack of quantitative thermal fuel costs, boiler operating expenses, and marine bitumen carrier demurrage rates needed to calculate exact bulk-versus-drum arbitrage margins."
+    ]
+  },
+  "timings_sec": {
+    "evidence_search": 9.53,
+    "storage_research": 435.84,
+    "commodity_impact": 31.01,
+    "pdf_report": 0.04
+  },
+  "errors": [
+    "storage_devices (https://astecindustries.com/product/emultronic): SCRAPE_ERROR: 403 Client Error: Forbidden for url: https://astecindustries.com/product/emultronic",
+    "storage_devices (https://www.homedepot.com/p/CAMPLUX-2-64-GPM-68-000-BTU-Outdoor-Portable-Propane-Tankless-Water-Heater-with-LED-Display-BW264-N1/317138801): SCRAPE_ERROR: 403 Client Error: Forbidden for url: https://www.homedepot.com/p/CAMPLUX-2-64-GPM-68-000-BTU-Outdoor-Portable-Propane-Tankless-Water-Heater-with-LED-Display-BW264-N1/317138801",
+    "terminal_tankage (https://www.tcreng.com/post/storage-tank-peaking-banding-fitness-for-service-api-579-level-2): SCRAPE_ERROR: 403 Client Error: Forbidden for url: https://www.tcreng.com/post/storage-tank-peaking-banding-fitness-for-service-api-579-level-2"
+  ],
+  "artifact_path": "D:\\Internship\\bitumen research agent\\research_agent\\runs\\2026-12-08_174001.json",
+  "pdf_path": "D:\\Internship\\bitumen research agent\\research_agent\\runs\\2026-12-08.pdf"
+}

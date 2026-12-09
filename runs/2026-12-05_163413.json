@@ -1,0 +1,176 @@
+{
+  "started_at": "2026-12-05T11:00:47.820521+00:00",
+  "as_of_date": "2026-12-05",
+  "horizon": "1M",
+  "pillars": {
+    "bitumen_petroleum": {
+      "pillar": "bitumen_petroleum",
+      "bias": "unclear",
+      "summary": "Current market direction as of early December 2026 is unclear due to conflicting and incomplete data. While PetroBazaar reports a price increase for Indian bitumen on 16 November 2026 at Vizag alongside crude closing at $92.57/bbl, the published table shows identical depot prices between 01-11-2026 and 16-11-2026 across VG-10, VG-30, and VG-40 grades. Concurrently, HPCL furnace oil prices dropped by Rs. 8,810/KL to Rs. 77,941.54/KL. Revisions for 1 December 2026 and broader macroeconomic drivers remain unavailable.",
+      "evidence": [
+        {
+          "claim": "PetroBazaar reported that Indian bitumen prices recorded an increase on 16 November 2026, though the published depot table shows unchanged figures from 1 November 2026 (VG-10 Bulk at Rs. 85,540/MT, VG-30 Bulk at Rs. 85,440/MT, VG-40 Bulk at Rs. 92,490/MT, VG-10 Packed at Rs. 93,990/MT, and VG-30 Packed at Rs. 94,790/MT). Crude oil was reported up over 3.4% to settle at $92.57/bbl, while HPCL furnace oil at Visakhapatnam decreased by Rs. 8,810/KL to Rs. 77,941.54/KL.",
+          "source_url": "https://petrobazaar.com/2026/12",
+          "published_date": "Wed, 02 Dec 2026 11:00:00 GMT",
+          "retrieved_at": "2026-12-05T11:00:47.820521+00:00"
+        }
+      ],
+      "data_gaps": [
+        "Official Indian PSU bitumen revision data for 01 December 2026 is missing.",
+        "INR/USD exchange rate data, WTI crude benchmarks, and high-sulfur fuel oil refinery crack spreads are not reported.",
+        "The Big News Network report regarding Brent crude at USD 94 is undated and was excluded from current direction inference.",
+        "IndiaMART pricing from Dravyam Industries Private Limited is undated and was excluded from current direction inference."
+      ]
+    },
+    "logistics_freight": {
+      "pillar": "logistics_freight",
+      "bias": "unclear",
+      "summary": "The available records mention general infrastructure and draft capabilities at major Indian ports including JNPT, Mundra, and Kandla, but provide no specific market intelligence on dirty-tanker or bitumen vessel charter rates, port handling charges, demurrage, or heated road-tanker haulage costs. Due to the absence of direct freight and logistics pricing data, the directional bias for the logistics and freight pillar is unclear.",
+      "evidence": [
+        {
+          "claim": "JNPT, Mundra, and Chennai serve as critical trade gateways, with port draft depth establishing maximum vessel size and cargo throughput constraints for Indian ports including Kandla.",
+          "source_url": "https://nhsjs.com/wp-content/uploads/2026/11/Evaluating-cost-effective-and-sustainable-marine-fuels-to-decarbonize-Indias-shipping-sector.pdf",
+          "published_date": "Sun, 15 Nov 2026 01:00:00 GMT",
+          "retrieved_at": "2026-12-05T11:01:16.646406+00:00"
+        },
+        {
+          "claim": "Port infrastructure contractors have developed cargo and multipurpose berths at key gateways including Kandla and Mundra.",
+          "source_url": "https://desimachines.com/blog/port-construction-companies-in-india",
+          "published_date": "Thu, 12 Nov 2026 20:41:20 GMT",
+          "retrieved_at": "2026-12-05T11:01:16.646406+00:00"
+        }
+      ],
+      "data_gaps": [
+        "No freight rate data for dirty tankers or specialized bitumen vessels servicing Indian ports.",
+        "Lack of port handling, storage, and turnaround data for bitumen at Mundra, Kandla, JNPT, Karwar, and Haldia.",
+        "Absence of pricing and availability metrics for diesel and heated road-tanker haulage.",
+        "Undated trade notices regarding agricultural exports from Mundra/Kandla/JNPT and metal scrap import offers to Kandla omit freight rate specifics and lack verification dates."
+      ]
+    },
+    "geopolitics_policy": {
+      "pillar": "geopolitics_policy",
+      "bias": "bullish",
+      "summary": "Geopolitical friction and shipping disruptions in the Strait of Hormuz have created significant upstream supply security risks and elevated feedstock costs for India. Domestically, policy responses reflect this sustained cost pressure: MoRTH extended the validity of its bitumen cost escalation compensation mechanism through December 31, 2026, explicitly citing persistent high bitumen prices. These factors collectively exert upward pressure on domestic bitumen procurement and landed costs.",
+      "evidence": [
+        {
+          "claim": "MoRTH extended the validity of its bitumen cost escalation compensation mechanism until December 31, 2026, under Circular No. NH-24028/03/2026-H dated October 8, 2026, due to continued high bitumen prices for works executed between April 1 and December 31, 2026.",
+          "source_url": "https://foxmandal.in/news/nhai-extends-cost-escalation-compensation-mechanism-for-bitumen-price-increases",
+          "published_date": "Tue, 17 Nov 2026 00:00:00 GMT",
+          "retrieved_at": "2026-12-05T11:01:33.662746+00:00"
+        },
+        {
+          "claim": "Disruptions and closure impacts in the Strait of Hormuz from late February 2026 raised India's crude basket to approximately $115 in April 2026, significantly affecting Indian crude supplies where approximately 40% typically transit Hormuz.",
+          "source_url": "https://clatgurukul.com/wp-content/uploads/gk-compendium/clat-2027-master-coverage-list-phone.pdf",
+          "published_date": "Sun, 08 Nov 2026 00:00:00 GMT",
+          "retrieved_at": "2026-12-05T11:01:33.662746+00:00"
+        },
+        {
+          "claim": "IMO reported 65 confirmed vessel incidents and 17 seafarer deaths in the Strait of Hormuz and the wider Middle East by August 11, 2026, highlighting severe regional maritime security risks.",
+          "source_url": "https://professoracademy.com/wp-content/uploads/TNPSC-Jan-to-sep-English-Current-Affairs-final.pdf",
+          "published_date": "Wed, 11 Nov 2026 21:00:00 GMT",
+          "retrieved_at": "2026-12-05T11:01:33.662746+00:00"
+        }
+      ],
+      "data_gaps": [
+        "No verified data provided regarding MoRTH or NHAI FY2026 highway awarding numbers, construction milestones, or budget disbursement levels.",
+        "Lack of evidence regarding specific import duty revisions or custom tariff changes on bulk or drummed bitumen.",
+        "Specific cargo volumes of Iranian or Middle Eastern bitumen cargoes directly halted by sanctions versus maritime transit disruptions are not detailed in the available records."
+      ]
+    },
+    "storage_supply_demand": {
+      "pillar": "storage_supply_demand",
+      "bias": "unclear",
+      "summary": "Data regarding Indian bitumen storage, supply, and paving demand remains critically limited. While October 2026 transport fuel indicators show robust diesel consumption (+11.69% YoY) and national highway sustainability initiatives report cumulative utilization of 80 lakh tonnes of alternative materials including bio-bitumen, there is no direct evidence regarding heated port tankage levels, refinery turnaround schedules, or active NHAI bitumen consumption. Market bias is therefore unclear.",
+      "evidence": [
+        {
+          "claim": "Road projects have reused 80 lakh tonnes of materials, including bio-bitumen, under government initiatives promoting municipal waste utilization in road construction by 2027.",
+          "source_url": "https://dokumen.pub/adda247-yearbook-2026.html",
+          "published_date": "Thu, 26 Nov 2026 01:00:00 GMT",
+          "retrieved_at": "2026-12-05T11:01:58.427228+00:00"
+        },
+        {
+          "claim": "India October 2026 fuel consumption showed diesel demand rising 11.69% YoY, petrol increasing 3.11% YoY, and jet fuel declining 1.34% YoY.",
+          "source_url": "https://www.facebook.com/kotakneo/posts/indias-fuel-consumption-is-moving-in-different-directions-heres-the-october-2026/1699778048859556",
+          "published_date": "Tue, 17 Nov 2026 11:26:45 GMT",
+          "retrieved_at": "2026-12-05T11:01:58.427228+00:00"
+        }
+      ],
+      "data_gaps": [
+        "No reported data on heated port tankage capacity, inventory utilization, or coastal discharge congestion at key Indian ports.",
+        "No data on Indian refinery turnarounds, crude runs, or domestic refinery bitumen production volumes for late 2026.",
+        "Absence of state and NHAI road paving procurement volumes, post-monsoon project resumption rates, and current bitumen offtake figures."
+      ]
+    }
+  },
+  "synthesis": {
+    "net_bitumen_bias": "unclear",
+    "contradictions": [
+      "PetroBazaar (published 02 Dec 2026) reports an Indian bitumen price increase on 16 November 2026, yet its published depot table shows identical prices between 01 November 2026 and 16 November 2026 across VG-10 Bulk (Rs. 85,540/MT), VG-30 Bulk (Rs. 85,440/MT), VG-40 Bulk (Rs. 92,490/MT), VG-10 Packed (Rs. 93,990/MT), and VG-30 Packed (Rs. 94,790/MT).",
+      "Upstream crude and geopolitical signals diverge from domestic residual fuel pricing: crude oil rose over 3.4% to settle at $92.57/bbl alongside bullish Strait of Hormuz security risks, whereas HPCL furnace oil at Visakhapatnam dropped by Rs. 8,810/KL to Rs. 77,941.54/KL.",
+      "MoRTH extended its bitumen cost escalation compensation mechanism through 31 December 2026 citing continued high bitumen prices, while observed PSU depot table figures were flat from 01 November 2026 to 16 November 2026 and the 01 December 2026 revision is missing.",
+      "October 2026 diesel demand rose 11.69% YoY indicating strong transport activity, whereas government highway initiatives report cumulative reuse of 80 lakh tonnes of alternative materials including bio-bitumen, leaving net conventional bitumen demand unclear."
+    ],
+    "crude_to_bitumen_lag": "Observed facts show PSU depot bitumen tables updated on fortnightly dates (01-11-2026 and 16-11-2026) with no verified 01-12-2026 PSU revision available as of 2026-12-05, while crude oil settled up over 3.4% at $92.57/bbl (reported 02 Dec 2026) and HPCL furnace oil at Visakhapatnam fell Rs. 8,810/KL to Rs. 77,941.54/KL. Inference: Because PSU bitumen revisions operate on lagged fortnightly cycles and key intermediate drivers (01-12-2026 revision, INR/USD rate, and HSFO refinery crack spreads) are missing, pass-through from the $92.57/bbl crude move into Indian PSU bitumen prices cannot be confirmed over the 1M horizon.",
+    "data_gaps": [
+      "Official Indian PSU bitumen revision data for 01 December 2026 is missing.",
+      "Undated Big News Network report regarding Brent crude at USD 94 and undated IndiaMART pricing from Dravyam Industries Private Limited were excluded from directional inference.",
+      "INR/USD exchange rate data, WTI crude benchmarks, and high-sulfur fuel oil refinery crack spreads are not reported.",
+      "No freight rate data for dirty tankers or specialized bitumen vessels servicing Indian ports, nor port handling, storage, turnaround, heated road-tanker haulage, or diesel haulage pricing at Mundra, Kandla, JNPT, Karwar, and Haldia.",
+      "Undated trade notices regarding agricultural exports from Mundra/Kandla/JNPT and metal scrap import offers to Kandla lack freight specifics and verification dates.",
+      "No verified MoRTH or NHAI FY2026 highway awarding numbers, construction milestones, budget disbursements, road paving procurement volumes, post-monsoon resumption rates, or current bitumen offtake figures.",
+      "No data on import duty revisions, custom tariff changes on bulk or drummed bitumen, or specific Iranian and Middle Eastern bitumen cargo volumes halted by sanctions versus maritime disruptions.",
+      "No reported data on heated port tankage capacity, inventory utilization, coastal discharge congestion, Indian refinery turnarounds, crude runs, or domestic refinery bitumen production volumes for late 2026."
+    ]
+  },
+  "outlooks": [
+    {
+      "ticker": "AGARIND.NS",
+      "group": "pure_play",
+      "sensitivity": "high",
+      "last_close": 388.95,
+      "direction": "unclear",
+      "bear_band": "345-372",
+      "base_band": "372-412",
+      "bull_band": "412-450",
+      "confidence": 38,
+      "catalysts": [
+        "Delayed release or confirmation of the 01 December 2026 Indian PSU fortnightly bitumen price revision",
+        "Pass-through of $92.57/bbl crude oil and Strait of Hormuz maritime risks versus lower Visakhapatnam furnace oil pricing (Rs. 77,941.54/KL)",
+        "Post-monsoon NHAI and MoRTH road paving offtake alongside the bitumen cost escalation compensation mechanism valid through 31 December 2026",
+        "Dirty-tanker/bitumen vessel freight rate shifts and heated port tankage utilization at Mundra, Kandla, JNPT, Karwar, and Haldia"
+      ],
+      "invalidation_trigger": "Illiquid/small-cap volume risk (last_volume of 6,996 shares can cause sharp price gaps and unreliable technical signals); scenario invalidated on a decisive close below 372 (breaking MA50 at 380.59) following an unexpected PSU bitumen price cut, or a high-volume breakout above 412 (clearing MA20 at 404.84) on confirmed upward PSU price revisions.",
+      "name": "Agarwal Industrial Corp"
+    },
+    {
+      "ticker": "IOC.NS",
+      "group": "psu_refiner",
+      "sensitivity": "low",
+      "last_close": 144.31,
+      "direction": "range",
+      "bear_band": "132.00 - 138.00",
+      "base_band": "139.00 - 149.00",
+      "bull_band": "150.00 - 157.00",
+      "confidence": 55,
+      "catalysts": [
+        "October 2026 diesel demand rose 11.69% YoY and petrol grew 3.11% YoY, supporting core fuels and refining throughput.",
+        "Crude rising over 3.4% to $92.57/bbl amid Strait of Hormuz security risks introduces mixed inventory gain versus retail marketing margin pressure.",
+        "Missing 01 Dec 2026 PSU bitumen price revision and flat Nov depot tables have minimal direct impact as fuels and refining dominate IOC earnings."
+      ],
+      "invalidation_trigger": "A sustained daily close below the 50-day moving average of 137.08 driven by further crude spikes compressing marketing margins, or a high-volume breakout above 150.00 on strong crack spreads. (Fuels & refining dominate)",
+      "name": "Indian Oil Corp"
+    }
+  ],
+  "timings_sec": {
+    "bitumen_petroleum": 26.82,
+    "logistics_freight": 15.02,
+    "geopolitics_policy": 22.76,
+    "storage_supply_demand": 17.62,
+    "synthesis": 61.17,
+    "AGARIND.NS": 19.77,
+    "IOC.NS": 28.02
+  },
+  "errors": [
+    "storage_supply_demand (https://dokumen.pub/adda247-yearbook-2026.html): SCRAPE_ERROR: 403 Client Error: Forbidden for url: https://dokumen.pub/adda247-yearbook-2026.html"
+  ]
+}

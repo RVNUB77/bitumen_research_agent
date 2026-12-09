@@ -1,0 +1,178 @@
+{
+  "started_at": "2026-12-08T04:37:48.864753+00:00",
+  "as_of_date": "2026-12-08",
+  "horizon": "1M",
+  "pillars": {
+    "bitumen_petroleum": {
+      "pillar": "bitumen_petroleum",
+      "bias": "mixed",
+      "summary": "Indian PSU bulk bitumen prices at IOCL locations (Mathura and Panipat) saw minor downward adjustments effective December 1, 2026, with VG-10 and VG-30 dropping by ₹330/MT and VG-40 remaining unchanged. Internationally, Brent crude futures rose to approximately $96.30/bbl alongside firmer Singapore HSFO 380 bunker prices ($602.50/mt), while FOB Bandar Abbas export prices eased despite severe Strait of Hormuz shipping route risks.",
+      "evidence": [
+        {
+          "claim": "Bitumen prices effective 01.12.2026 for bulk supplies at IOCL locations Mathura & Panipat are VG-10 at ₹84,322/MT (change: -₹330), VG-30 at ₹84,822/MT (change: -₹330), and VG-40 at ₹91,002/MT (change: -)",
+          "source_url": "https://www.instagram.com/p/DgZc8b9DZp9",
+          "published_date": "Tue, 01 Dec 2026 07:33:24 GMT",
+          "retrieved_at": "2026-12-08T04:37:48.864753+00:00"
+        },
+        {
+          "claim": "HOMAN FOB Bandar Abbas indicative price for bitumen 60/70 bulk is 315 USD/mt for the week of 30 November 2026",
+          "source_url": "https://homancorp.com/articles/bitumen-market-report-2026-12-03.html",
+          "published_date": "Thu, 03 Dec 2026 00:00:00 GMT",
+          "retrieved_at": "2026-12-08T04:37:48.864753+00:00"
+        },
+        {
+          "claim": "Brent crude front-month futures were up at 96.30 USD/bbl on 2 December 2026",
+          "source_url": "https://homancorp.com/articles/bitumen-market-report-2026-12-03.html",
+          "published_date": "Thu, 03 Dec 2026 00:00:00 GMT",
+          "retrieved_at": "2026-12-08T04:37:48.864753+00:00"
+        },
+        {
+          "claim": "Singapore HSFO 380 bunker price was up at 602.50 USD/mt on 1 December 2026",
+          "source_url": "https://homancorp.com/articles/bitumen-market-report-2026-12-03.html",
+          "published_date": "Thu, 03 Dec 2026 00:00:00 GMT",
+          "retrieved_at": "2026-12-08T04:37:48.864753+00:00"
+        }
+      ],
+      "data_gaps": [
+        "Specific INR/USD daily exchange rate values used for calculation during the December 1, 2026 price revisions",
+        "Detailed pricing updates for drum bitumen supplies across all major Indian PSU refineries"
+      ]
+    },
+    "logistics_freight": {
+      "pillar": "logistics_freight",
+      "bias": "mixed",
+      "summary": "Hapag-Lloyd has announced a service rotation shift replacing Mundra with Kandla for its Middle East India Africa Express (MIAX) container service effective January 11, 2027, to improve operating reliability and efficiency. Meanwhile, specific data regarding dirty-tanker and bitumen vessel freight rates, JNPT, Karwar, Haldia operations, and diesel or heated road-tanker haulage are absent from current evidence.",
+      "evidence": [
+        {
+          "claim": "Hapag-Lloyd will replace Mundra with Kandla on its Middle East India Africa Express (MIAX) container service from 11 January 2027.",
+          "source_url": "https://www.maritimegateway.com/hapag-lloyd-shifts-miax-call-from-mundra-to-kandla-from-11-january",
+          "published_date": "Fri, 04 Dec 2026 03:31:25 GMT",
+          "retrieved_at": "2026-12-08T04:38:40.860095+00:00"
+        },
+        {
+          "claim": "Yokohama Star is scheduled to make the final Mundra call on 5 January 2027, and Kartika is scheduled as the first vessel to call at Kandla on 11 January 2027.",
+          "source_url": "https://www.hapag-lloyd.com/zh/services-information/news/2026/12/here-s-an-update-about-our-miax-service--our-port-call-moves-fro.html",
+          "published_date": "Wed, 02 Dec 2026 10:15:00 GMT",
+          "retrieved_at": "2026-12-08T04:38:40.860095+00:00"
+        }
+      ],
+      "data_gaps": [
+        "No data on dirty-tanker and bitumen vessel freight rates or availability.",
+        "No operational updates or volume details for JNPT, Karwar, and Haldia ports regarding bitumen handling.",
+        "No information on diesel and heated road-tanker haulage rates or conditions."
+      ]
+    },
+    "geopolitics_policy": {
+      "pillar": "geopolitics_policy",
+      "bias": "bullish",
+      "summary": "Geopolitical tensions in the Middle East and the Strait of Hormuz, including US-Iran confrontations, maritime incidents, and vessel risks, present potential supply chain disruptions for petroleum and bitumen imports. However, no direct data on Indian import duties or MoRTH/NHAI budget releases were provided.",
+      "evidence": [
+        {
+          "claim": "Bilateral maritime negotiations started around June 18, 2026 regarding the Strait of Hormuz, and IMO data reported 65 confirmed vessel incidents and 17 seafarer deaths in the Strait of Hormuz and broader Middle East by August 11, 2026.",
+          "source_url": "https://professoracademy.com/wp-content/uploads/TNPSC-Jan-to-sep-English-Current-Affairs-final.pdf",
+          "published_date": "Wed, 11 Nov 2026 21:00:00 GMT",
+          "retrieved_at": "2026-12-08T04:39:26.092403+00:00"
+        },
+        {
+          "claim": "A US Air Force F-16 fighter jet went down near the Strait of Hormuz, and its pilot was rescued off the coast of Oman, highlighting ongoing military tensions.",
+          "source_url": "https://www.facebook.com/groups/1675560869389145/posts/4882564002022133",
+          "published_date": "Sun, 06 Dec 2026 05:25:45 GMT",
+          "retrieved_at": "2026-12-08T04:39:26.092403+00:00"
+        }
+      ],
+      "data_gaps": [
+        "No specific data found regarding Indian import duties on bitumen.",
+        "No specific data found on recent MoRTH or NHAI highway awarding and budget releases."
+      ]
+    },
+    "storage_supply_demand": {
+      "pillar": "storage_supply_demand",
+      "bias": "mixed",
+      "summary": "India's road infrastructure and paving demand involves targets for material reuse and municipal waste integration by 2027, while diesel consumption rose 11.69% YoY in October 2026 reflecting general transport and logistics activity. Specific data points regarding heated port tankage and refinery turnarounds are currently absent.",
+      "evidence": [
+        {
+          "claim": "India has reused 80 lakh tonnes, including bio-bitumen, and aims to use municipal waste in road projects by 2027.",
+          "source_url": "https://dokumen.pub/adda247-yearbook-2026.html",
+          "published_date": "Thu, 26 Nov 2026 01:00:00 GMT",
+          "retrieved_at": "2026-12-08T04:40:04.003468+00:00"
+        },
+        {
+          "claim": "India's diesel consumption was up 11.69% YoY in October 2026.",
+          "source_url": "https://www.facebook.com/kotakneo/posts/indias-fuel-consumption-is-moving-in-different-directions-heres-the-october-2026/1699778048859556",
+          "published_date": "Tue, 17 Nov 2026 11:26:45 GMT",
+          "retrieved_at": "2026-12-08T04:40:04.003468+00:00"
+        }
+      ],
+      "data_gaps": [
+        "Heated port tankage operational status and inventory levels",
+        "Refinery turnaround schedules and capacity impacts",
+        "Granular state and NHAI paving demand figures"
+      ]
+    }
+  },
+  "synthesis": {
+    "net_bitumen_bias": "mixed",
+    "contradictions": [
+      "Bullish upstream energy benchmarks (Brent crude up at $96.30/bbl on 2 Dec 2026; Singapore HSFO 380 up at $602.50/mt on 1 Dec 2026) and Strait of Hormuz military tensions conflict with bearish near-term physical bitumen pricing (IOCL Mathura and Panipat VG-10 and VG-30 cut by ₹330/MT on 1 Dec 2026, VG-40 unchanged).",
+      "Geopolitics pillar flags severe Strait of Hormuz maritime risks (65 vessel incidents and 17 seafarer deaths by 11 Aug 2026; US F-16 incident reported 6 Dec 2026), yet the bitumen_petroleum summary notes FOB Bandar Abbas bulk 60/70 indicative prices eased to $315/mt for the week of 30 Nov 2026.",
+      "Strong domestic transport fuel demand signaled by India's October 2026 diesel consumption (+11.69% YoY) contrasts with slight downward domestic PSU bitumen price adjustments on 1 Dec 2026 and road-sector material reuse targets (80 lakh tonnes reused including bio-bitumen, plus 2027 municipal waste integration targets)."
+    ],
+    "crude_to_bitumen_lag": "Observed facts: IOCL Mathura and Panipat bulk bitumen prices were revised down by ₹330/MT for VG-10 and VG-30 (VG-40 unchanged) effective 1 Dec 2026, coinciding with Singapore HSFO 380 rising to $602.50/mt on 1 Dec 2026 and preceding Brent futures reaching $96.30/bbl on 2 Dec 2026. Inference: Because Indian PSU bitumen revisions reflect prior-period reference benchmarks rather than real-time spot moves, the 1 Dec 2026 cut does not yet capture the early-December strength in Brent and HSFO 380; if elevated crude, HSFO, and Strait of Hormuz risk persist, upward pass-through to PSU bitumen prices would materialize with a lag in subsequent revision cycles, though the exact magnitude and timing cannot be quantified without prior-period crude/HSFO baselines and INR/USD exchange rate data.",
+    "data_gaps": [
+      "Specific INR/USD daily exchange rate values used during the 1 Dec 2026 Indian PSU price revisions",
+      "Prior-period Brent crude, HSFO 380, and FOB Bandar Abbas baseline prices needed to quantify the exact crude-to-PSU revision lag and magnitude of easing",
+      "Drum bitumen pricing updates and bulk revisions across other major Indian PSU refineries beyond Mathura and Panipat",
+      "Dirty-tanker and bitumen vessel freight rates, charter availability, and heated road-tanker or diesel haulage costs",
+      "Operational, volume, and heated port tankage inventory updates for JNPT, Karwar, Haldia, Mundra, and Kandla (noting the Hapag-Lloyd Mundra-to-Kandla shift applies to a container service from 11 Jan 2027 rather than bulk bitumen tankers)",
+      "Refinery turnaround schedules and domestic bitumen production capacity impacts",
+      "Granular state and MoRTH/NHAI highway awarding, budget releases, and paving demand figures, as well as Indian bitumen import duty changes"
+    ]
+  },
+  "outlooks": [
+    {
+      "ticker": "UNVERIFIED",
+      "name": "Nexxus Petro Industries",
+      "group": "pure_play",
+      "sensitivity": "high",
+      "last_close": null,
+      "direction": "unclear",
+      "bear_band": "N/A",
+      "base_band": "N/A",
+      "bull_band": "N/A",
+      "confidence": 0,
+      "catalysts": [],
+      "invalidation_trigger": "Confirm NSE/BSE SME symbol"
+    },
+    {
+      "ticker": "BPCL.NS",
+      "group": "psu_refiner",
+      "sensitivity": "low",
+      "last_close": 295.9,
+      "direction": "range",
+      "bear_band": "275-285",
+      "base_band": "290-305",
+      "bull_band": "310-325",
+      "confidence": 60,
+      "catalysts": [
+        "Crude oil benchmark fluctuations (Brent near $96/bbl)",
+        "Domestic retail fuel demand and refining margins",
+        "PSU bitumen price revision cycles and lag"
+      ],
+      "invalidation_trigger": "A sustained break below 270 or above 330 driven by sharp unexpected regulatory shifts in core PSU petroleum product pricing policies. (Includes Tiki Tar & Shell India JV context)",
+      "name": "BPCL"
+    }
+  ],
+  "timings_sec": {
+    "bitumen_petroleum": 49.99,
+    "logistics_freight": 43.23,
+    "geopolitics_policy": 35.91,
+    "storage_supply_demand": 36.94,
+    "synthesis": 124.1,
+    "BPCL.NS": 39.42
+  },
+  "errors": [
+    "logistics_freight (https://www.hapag-lloyd.com/zh/services-information/news/2026/12/here-s-an-update-about-our-miax-service--our-port-call-moves-fro.html): SCRAPE_ERROR: 403 Client Error: Forbidden for url: https://www.hapag-lloyd.com/zh/services-information/news/2026/12/here-s-an-update-about-our-miax-service--our-port-call-moves-fro.html",
+    "logistics_freight (https://www.hapag-lloyd.com/en/services-information/news/2026/12/here-s-an-update-about-our-miax-service--our-port-call-moves-fro.headless.html): SCRAPE_ERROR: 403 Client Error: Forbidden for url: https://www.hapag-lloyd.com/en/services-information/news/2026/12/here-s-an-update-about-our-miax-service--our-port-call-moves-fro.headless.html",
+    "storage_supply_demand (https://dokumen.pub/adda247-yearbook-2026.html): SCRAPE_ERROR: 403 Client Error: Forbidden for url: https://dokumen.pub/adda247-yearbook-2026.html"
+  ]
+}

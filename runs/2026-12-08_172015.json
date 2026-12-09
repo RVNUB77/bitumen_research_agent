@@ -1,0 +1,137 @@
+{
+  "started_at": "2026-12-08T11:50:15.554593+00:00",
+  "as_of_date": "2026-12-08",
+  "horizon": "1M",
+  "custom_focus": "",
+  "storage_research": {
+    "topic": "Bitumen Storage Devices, Terminal Tankage, and Commodity Market Dynamics",
+    "executive_summary": "Recent developments across bitumen storage and handling infrastructure highlight technological upgrades in heated storage control systems, integrity management of terminal tanks, and wholesale refinery price revisions. Astec showcased EmulTronic for automated heating and storage of modified bitumen and emulsions, while terminal integrity assessments in India addressed shell distortions in storage tanks. Concurrently, Indian state refiners instituted price cuts of $4 to $10 per metric ton effective December 1, 2026, directly influencing terminal inventory economics and import parity.",
+    "what_summary": "Observed events include the deployment and marketing of integrated storage and heating control systems (Astec EmulTronic) for modified bitumen and emulsions, Level 2 fitness-for-service integrity assessments on peaking and banding in storage terminal tanks in India by TCR Engineering, and an official downward price revision of $4-$10/MT by Indian refiners (IOCL, BPCL, HPCL) starting December 1, 2026. Additionally, regional equipment configurations were highlighted via asphalt plant installations incorporating vertical heated bitumen storage tanks.",
+    "how_summary": "The physical and financial transmission mechanisms operate via storage efficiency and pricing differentials. Automated heating and storage controls optimize thermal management, preventing bitumen degradation and reducing energy overhead in storage units. Terminal tank integrity issues (such as shell distortion) constrain active bulk tankage capacity, risking distribution bottlenecks. Economically, wholesale price reductions by major refiners alter benchmark pricing against seaborne imports, affecting terminal holding costs and incentivizing domestic road contractors to procure bitumen for storage and hot-mix plant integration.",
+    "future_impact_summary": "Observed facts indicate refiners have cut prices by $4-$10/MT and storage operators are assessing tank structural fitness. Forward-looking inference indicates that over the next month, lower domestic acquisition prices may prompt asphalt plant operators to replenish on-site vertical storage tanks ahead of peak paving schedules. However, terminal maintenance requirements and structural scrutiny could temporarily limit available bulk liquid storage throughput at select import or marketing terminals, creating regional supply divergences.",
+    "news_items": [
+      {
+        "headline": "Astec EmulTronic System Targets Automated Storage and Heating for Modified Bitumen",
+        "device_or_infrastructure_type": "Automated heating and storage control system for bitumen emulsion and polymer-modified bitumen tanks",
+        "what": "Astec presented the EmulTronic control system designed specifically for storing, heating, loading out, and managing modified bitumen and emulsion plants.",
+        "how": "Automates temperature regulation and transfer across storage tanks and production units, minimizing thermal degradation of specialized bitumen binders and improving terminal loadout efficiency.",
+        "future_impact": "Observed fact: System controls storing, heating, and loading out. Forward-looking inference: Broader deployment of automated heating controls will reduce thermal loss and product degradation in storage, supporting tighter quality compliance and steady off-take for modified bitumen.",
+        "demand_signal": "positive",
+        "price_signal": "unclear",
+        "source_url": "https://astecindustries.com/product/emultronic",
+        "published_date": "Thu, 03 Dec 2026 11:00:00 GMT",
+        "retrieved_at": "2026-12-08T11:50:15.554593+00:00"
+      },
+      {
+        "headline": "Terminal Storage Tank Shell Distortion Addressed via API 579 Fitness-For-Service Assessment",
+        "device_or_infrastructure_type": "Bulk liquid hydrocarbon and bitumen terminal storage tanks",
+        "what": "TCR Engineering performed an API 579-1/ASME FFS-1 Level 2 assessment on severe shell distortion, peaking, and banding on storage terminal tanks for an oil marketing company in India.",
+        "how": "Mechanical defects in terminal storage shells jeopardize structural integrity, requiring derating or temporary decommissioning of storage volume, which can disrupt local terminal throughput.",
+        "future_impact": "Observed fact: Storage terminal experienced severe third-shell course distortion requiring Level 2 fitness assessment. Forward-looking inference: Increased inspection-driven outages may temporarily tighten regional available tankage capacity, raising short-term tank storage premiums or diverting local deliveries.",
+        "demand_signal": "mixed",
+        "price_signal": "unclear",
+        "source_url": "https://www.tcreng.com/post/storage-tank-peaking-banding-fitness-for-service-api-579-level-2",
+        "published_date": "Wed, 18 Nov 2026 04:00:00 GMT",
+        "retrieved_at": "2026-12-08T11:50:19.564300+00:00"
+      },
+      {
+        "headline": "Indian Refiners Implement Bitumen Price Reductions Effective December 1",
+        "device_or_infrastructure_type": "Refinery storage dispatch and terminal rack loading infrastructure",
+        "what": "Major Indian oil refiners (IOCL, BPCL, HPCL) reduced prices across primary bitumen grades by approximately $4 to $10 per metric ton effective December 1, 2026.",
+        "how": "The price cut alters the spread against imported cargoes entering terminal heated storage and shifts immediate inventory carrying costs for bulk storage operators and hot-mix asphalt plants.",
+        "future_impact": "Observed fact: Bitumen prices fell $4-$10/MT on December 1, 2026. Forward-looking inference: Lower procurement costs are expected to encourage road construction contractors to lift bulk volume into on-site storage tanks, while putting margin pressure on import-dependent coastal storage terminals.",
+        "demand_signal": "positive",
+        "price_signal": "bearish",
+        "source_url": "https://www.instagram.com/p/DgesZbkjQxJ",
+        "published_date": "Thu, 03 Dec 2026 08:24:28 GMT",
+        "retrieved_at": "2026-12-08T11:50:22.891334+00:00"
+      }
+    ],
+    "evidence": [
+      {
+        "claim": "EmulTronic provides an advanced control system for modified bitumen and emulsion plant storage, heating, and loadout.",
+        "source_url": "https://astecindustries.com/product/emultronic",
+        "published_date": "Thu, 03 Dec 2026 11:00:00 GMT",
+        "retrieved_at": "2026-12-08T11:50:15.554593+00:00"
+      },
+      {
+        "claim": "TCR Engineering conducted an API 579-1/ASME FFS-1 Level 2 assessment for peaking and banding shell distortions on a storage terminal tank in India.",
+        "source_url": "https://www.tcreng.com/post/storage-tank-peaking-banding-fitness-for-service-api-579-level-2",
+        "published_date": "Wed, 18 Nov 2026 04:00:00 GMT",
+        "retrieved_at": "2026-12-08T11:50:19.564300+00:00"
+      },
+      {
+        "claim": "Indian refiners IOCL, BPCL, and HPCL reduced bitumen prices across major grades by approximately $4 to $10 per metric ton effective December 1, 2026.",
+        "source_url": "https://www.instagram.com/p/DgesZbkjQxJ",
+        "published_date": "Thu, 03 Dec 2026 08:24:28 GMT",
+        "retrieved_at": "2026-12-08T11:50:22.891334+00:00"
+      },
+      {
+        "claim": "Asphalt production requires bitumen to be heated and mixed with aggregates before being transferred to heated silos and dispatch trucks.",
+        "source_url": "https://home-run.co/bytes/what-is-asphalt",
+        "published_date": "Mon, 07 Dec 2026 06:00:00 GMT",
+        "retrieved_at": "2026-12-08T11:50:19.564300+00:00"
+      }
+    ],
+    "data_gaps": [
+      "An undated Facebook post referenced a Marini MAC 240 asphalt plant featuring five 50 MT bitumen tanks and a 600,000 calorie boiler; lack of publication date precludes verification of current operational timing.",
+      "An undated Facebook listing quoted Grade 60/70 bitumen at KK6,200/Drum and $300-$330/MT; logged as an undated circular and excluded from price trend determinations.",
+      "Evidence regarding Camplux 2.64 GPM propane tankless water heater was excluded as it pertains to domestic consumer water heating rather than industrial bitumen tank heating.",
+      "Specific volumetric capacity and exact crude or bitumen product allocation for the damaged Indian storage terminal tank assessed by TCR Engineering were not detailed in the source."
+    ]
+  },
+  "commodity_impact": {
+    "horizon": "1M",
+    "demand_bias": "increasing",
+    "demand_outlook_summary": "Over the 1M horizon, aggregate bitumen demand is biased toward increasing as Indian state refiners reduced wholesale prices by $4 to $10 per metric ton effective December 1, 2026, lowering procurement costs and incentivizing road contractors and hot-mix asphalt plants to replenish on-site heated storage tanks. Automated heating and storage controls (Astec EmulTronic) further support steady off-take of modified bitumen and emulsions by reducing thermal degradation, although API 579-1 structural distortion assessments at Indian terminal tankage introduce potential localized bulk dispatch friction.",
+    "demand_mechanisms": [
+      "Refinery wholesale price cuts of $4 to $10 per metric ton effective December 1, 2026 reduce inventory carrying costs and encourage road contractors to lift bulk volumes into on-site vertical heated storage tanks.",
+      "Automated storage, heating, and loadout control systems (EmulTronic) prevent thermal degradation and lower energy overhead for modified bitumen and emulsions, supporting consistent binder quality and plant off-take.",
+      "Hot-mix asphalt production requires continuous thermally managed bitumen inventory transferred from heated storage into aggregate mixers and heated silos ahead of paving schedules.",
+      "Fitness-for-service Level 2 inspections for shell peaking and banding at Indian terminal tanks may constrain active bulk storage throughput locally, shifting lifting demand toward alternative terminals or suppliers."
+    ],
+    "commodity_price_bias": "bearish",
+    "commodity_price_what": "Observed dated baseline facts show major Indian refiners (IOCL, BPCL, HPCL) cut wholesale bitumen prices across primary grades by approximately $4 to $10 per metric ton effective December 1, 2026. Concurrently, an Indian oil marketing company underwent an API 579-1/ASME FFS-1 Level 2 fitness-for-service assessment for severe shell distortion on terminal storage tanks, and Astec showcased its EmulTronic automated heating and storage control system. No dated absolute spot reference prices (in Rs/MT or USD/MT) for VG-10, VG-30, VG-40, or bulk-versus-drum differentials were present in the verified evidence.",
+    "commodity_price_how": "Storage infrastructure transmits pricing pressure through inventory carrying economics, import parity, and active terminal tankage capacity. Domestic refinery rack price reductions narrow import-parity spreads for seaborne cargoes held in coastal heated terminal tanks, pressuring wholesale realizations downward while lowering replacement costs for asphalt plant on-site tanks. Conversely, shell distortion and potential derating or maintenance outages at bulk terminals can restrict regional throughput and create localized storage premiums, while automated heated tank controls reduce thermal energy overhead and binder spoilage costs.",
+    "commodity_price_future_impact": "Forward-looking inference over the 1M horizon indicates domestic bitumen benchmark realizations and coastal import-terminal margins will remain under downward pressure following the December 1 refinery cut as market participants reprice bulk inventory downward into a lower qualitative trading band. Contractor restocking into on-site heated storage tanks should absorb volumes and cushion against deeper price erosion, though prolonged inspection-driven capacity outages at Indian bulk terminals could generate localized bulk-versus-drum or regional ex-terminal basis support.",
+    "observed_reference_prices": [],
+    "scenario_bear": "Refiners extend post-December 1 wholesale price discounts beyond the initial $4-$10/MT reduction to clear refinery tankage, while tepid paving off-take and coastal import-terminal margin competition compress bulk and drum realizations across VG-10, VG-30, and VG-40 grades.",
+    "scenario_base": "Bitumen benchmark prices settle into a moderately lower band reflecting the December 1 $4-$10/MT refinery cut, with import-dependent coastal heated terminals absorbing margin pressure as road contractors steadily replenish on-site vertical storage tanks and terminal integrity inspections cause only minor regional dispatch friction.",
+    "scenario_bull": "Inspection-driven derating or temporary decommissioning of distorted Indian terminal storage tanks coincides with rapid contractor restocking into on-site heated plant tanks, tightening regional bulk tankage availability and driving localized storage premiums and upward wholesale price revisions.",
+    "confidence": 55,
+    "key_catalysts": [
+      "Subsequent bi-monthly pricing revisions by Indian refiners (IOCL, BPCL, HPCL) following the Dec 1 $4-$10/MT cut (source_url: https://www.instagram.com/p/DgesZbkjQxJ, published_date: Thu, 03 Dec 2026 08:24:28 GMT, retrieved_at: 2026-12-08T11:50:22.891334+00:00).",
+      "Remediation outcomes from the API 579-1 Level 2 fitness-for-service assessment on distorted Indian terminal tanks determining whether bulk storage capacity is derated or offline (source_url: https://www.tcreng.com/post/storage-tank-peaking-banding-fitness-for-service-api-579-level-2, published_date: Wed, 18 Nov 2026 04:00:00 GMT, retrieved_at: 2026-12-08T11:50:19.564300+00:00).",
+      "Pace of contractor bulk lifting into asphalt plant heated storage and deployment of automated heated storage controls such as EmulTronic (source_url: https://astecindustries.com/product/emultronic, published_date: Thu, 03 Dec 2026 11:00:00 GMT, retrieved_at: 2026-12-08T11:50:15.554593+00:00; source_url: https://home-run.co/bytes/what-is-asphalt, published_date: Mon, 07 Dec 2026 06:00:00 GMT, retrieved_at: 2026-12-08T11:50:19.564300+00:00)."
+    ],
+    "invalidation_triggers": [
+      "Indian state refiners reverse the December 1 price reduction with an upward price revision within the 1M window.",
+      "Mandatory decommissioning of multiple regional heated terminal tanks in India causes acute bulk bitumen supply bottlenecks.",
+      "Delayed road paving schedules halt hot-mix asphalt plant lifting and prevent on-site storage tank replenishment despite lower prices."
+    ],
+    "contradictions": [
+      "Refinery wholesale price cuts of $4-$10/MT reflect downward pricing pressure and competitive supply, whereas shell distortion assessments at Indian terminal storage tanks point to potential localized tankage constraints and upward storage premium risk."
+    ],
+    "data_gaps": [
+      "Exact dated spot benchmark commodity prices (in Rs/MT or USD/MT) for VG-10, VG-30, VG-40, and explicit bulk-versus-drum price spreads are missing from the verified evidence; only a $4-$10/MT price reduction is cited.",
+      "Undated Facebook listing quoting Grade 60/70 bitumen at KK6,200/Drum and $300-$330/MT was excluded from commodity price trend determination due to missing publication date.",
+      "Undated Facebook post referencing a Marini MAC 240 asphalt plant with five 50 MT bitumen tanks and a 600,000 calorie boiler lacked a publication date and could not be verified for current operational timing.",
+      "Specific volumetric capacity, heating configuration, and exact product allocation (bitumen versus crude or other hydrocarbons) for the Indian terminal storage tank assessed by TCR Engineering were not detailed.",
+      "Grade-by-grade breakdown of the December 1 Indian refiner price cut and coastal import terminal tank utilization rates were absent from the evidence.",
+      "Domestic consumer water heater listing (Camplux 2.64 GPM propane tankless water heater) was excluded as irrelevant to industrial bitumen storage."
+    ]
+  },
+  "timings_sec": {
+    "evidence_search": 9.03,
+    "storage_research": 267.95,
+    "commodity_impact": 29.77,
+    "pdf_report": 0.01
+  },
+  "errors": [
+    "storage_devices (https://astecindustries.com/product/emultronic): SCRAPE_ERROR: 403 Client Error: Forbidden for url: https://astecindustries.com/product/emultronic",
+    "storage_devices (https://www.homedepot.com/p/CAMPLUX-2-64-GPM-68-000-BTU-Outdoor-Portable-Propane-Tankless-Water-Heater-with-LED-Display-BW264-N1/317138801): SCRAPE_ERROR: 403 Client Error: Forbidden for url: https://www.homedepot.com/p/CAMPLUX-2-64-GPM-68-000-BTU-Outdoor-Portable-Propane-Tankless-Water-Heater-with-LED-Display-BW264-N1/317138801",
+    "terminal_tankage (https://www.tcreng.com/post/storage-tank-peaking-banding-fitness-for-service-api-579-level-2): SCRAPE_ERROR: 403 Client Error: Forbidden for url: https://www.tcreng.com/post/storage-tank-peaking-banding-fitness-for-service-api-579-level-2"
+  ],
+  "artifact_path": "D:\\Internship\\bitumen research agent\\research_agent\\runs\\2026-12-08_172015.json",
+  "pdf_path": "D:\\Internship\\bitumen research agent\\research_agent\\runs\\2026-12-08.pdf"
+}
