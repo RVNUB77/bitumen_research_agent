@@ -1,0 +1,1846 @@
+{
+  "run_id": "2026-12-10_122536",
+  "schema_version": "v2_report_contract",
+  "status": "completed",
+  "started_at": "2026-12-10T06:55:36.017137+00:00",
+  "as_of_date": "2026-12-10",
+  "question": "How are US dollar (USD/INR) movements and crude oil prices affecting Indian bitumen prices and demand over the next 1M?",
+  "horizon": "1M",
+  "artifact_path": "/Volumes/Siddh-63536/bitumen_research_agent/runs/2026-12-10_122536.json",
+  "pdf_filename": "us-dollar-usd-inr-movements-crude-oi_2026-12-10_1225.pdf",
+  "pdf_path": "/Volumes/Siddh-63536/bitumen_research_agent/runs/us-dollar-usd-inr-movements-crude-oi_2026-12-10_1225.pdf",
+  "collected_sources": [
+    {
+      "id": "S1",
+      "title": "Crude oil prices crash over 10% in a week! Brent hits 10-week low - What does it mean for India?",
+      "publisher": "zeebiz.com",
+      "url": "https://www.zeebiz.com/market-news/news-crude-oil-prices-crash-over-10-in-a-week-brent-hits-10-week-low-what-does-it-mean-for-india-405397/amp",
+      "published_at": "unknown",
+      "accessed_at": "2026-12-10T06:55:36.019893+00:00",
+      "query_group": "question_direct",
+      "snippet": "Title: Crude oil prices crash over 10% in a week! Brent hits 10-week low - What does it mean for India?\n* /Crude oil prices crash over 10% in a week! ## Brent crude futures were trading at around USD 92.33 per barrel on Wednesday, up 0.92 per cent in the latest session but down 10.41 per cent over the past week. International crude oil prices have declined sharply over the past week amid signs of easing geopolitical tensions between the United States and Iran, raising expectations of further strengthening in the Indian rupee against the US dollar. Economists believe lower oil prices, improving",
+      "cleaned_text": "",
+      "content_hash": "a260f833444c8caf",
+      "fetch_status": "blocked",
+      "error": "SCRAPE_ERROR: 403 Client Error: Forbidden for url: https://www.zeebiz.com/market-news/news-crude-oil-prices-crash-over-10-in-a-week-brent-hits-10-week-low-what-does-it-mean-for-india-405397/amp"
+    },
+    {
+      "id": "S2",
+      "title": "Indian Stocks Open Higher as Rupee Strengthens and Oil Prices Ease By Investing.com",
+      "publisher": "in.investing.com",
+      "url": "https://in.investing.com/news/stock-market-news/indian-stocks-open-higher-as-rupee-strengthens-and-oil-prices-e-5708593",
+      "published_at": "Tue, 17 Nov 2026 04:01:28 GMT",
+      "accessed_at": "2026-12-10T06:55:36.019893+00:00",
+      "query_group": "question_direct",
+      "snippet": "The USD/INR traded at 93.703, down 0.23%. The rupee strengthened against the US dollar, offering some relief on the import-cost front, particularly as crude oil prices also moved lower.\n\nCommodity markets edged lower. WTI Crude Oil traded at $83.67 per barrel, down 0.94%, while Brent Crude declined 0.93% to $91.58 per barrel. The retreat in oil prices could help ease pressure on India’s import bill, inflation outlook and current account. [...] \n# Commodities & Currency Outlook\nLower crude prices may also provide some relief to companies with significant energy and transportation costs. The 0.2",
+      "cleaned_text": "",
+      "content_hash": "3ce725d9e12e982a",
+      "fetch_status": "blocked",
+      "error": "SCRAPE_ERROR: 403 Client Error: Forbidden for url: https://in.investing.com/news/stock-market-news/indian-stocks-open-higher-as-rupee-strengthens-and-oil-prices-e-5708593"
+    },
+    {
+      "id": "S3",
+      "title": "USD INR Rate: Rupee Falls 20 Paise to 92.40 Against US Dollar as Crude Oil Prices Rise and Tariff Concerns Mount",
+      "publisher": "kotakneo.com",
+      "url": "https://www.kotakneo.com/news/global-markets/usd-inr-exchange-rate-rupee-falls-against-us-dollar-crude-oil-prices-tariff-concerns",
+      "published_at": "Thu, 26 Nov 2026 06:52:30 GMT",
+      "accessed_at": "2026-12-10T06:55:36.019893+00:00",
+      "query_group": "question_direct",
+      "snippet": "# USD INR Rate: Rupee Falls 20 Paise to 92.40 Against US Dollar as Crude Oil Prices Rise and Tariff Concerns Mount\nAdd Preferred News SourceAdd Preferred News SourceUSD INR Rate: Rupee Falls 20 Paise to 92.40 Against US Dollar as Crude Oil Prices Rise and Tariff Concerns Mount\n\nThe rupee reversed part of Wednesday's 65-paise gain after the US proposed fresh tariffs on Indian imports. A recovery in Brent crude above $95 per barrel added to the pressure, despite continued foreign fund inflows. [...] \n## Why Is the Rupee Falling Against the US Dollar?\n1. Rising crude oil prices: Brent crude oil f",
+      "cleaned_text": "USD INR Rate: Rupee Falls 20 Paise to 92.40 Against US Dollar as Crude Oil Prices Rise and Tariff Concerns Mount Skip to main content Skip to search Skip to footer USD INR Rate: Rupee Falls 20 Paise to 92.40 Against US Dollar as Crude Oil Prices Rise and Tariff Concerns Mount By Rochelle Britto Posted: 26 Nov 2026 , 12:22 PM IST | 3 Min. Read Add Preferred News Source Rupee Falls 20 Paise to 92.40 Against the US Dollar As Rising Crude Oil Prices and Tariff Concerns Weigh on Sentiment.  | Image source: AI-generated visual representation. Summary The rupee reversed part of Wednesday's 65-paise gain after the US proposed fresh tariffs on Indian imports. A recovery in Brent crude above $95 per barrel added to the pressure, despite continued foreign fund inflows. The Indian rupee fell 20 paise to 92.40 against the US dollar in early trade on Thursday, November 26, as rising crude oil prices and a proposed 25% US tariff on Indian imports increased demand for the American currency, PTI reported. At the interbank foreign exchange market, the rupee opened at 92.50 against the US dollar, recovered to 92.39 and subsequently slipped to 92.40. The domestic currency had gained 65 paise on Wednesday to close at 92.20, its strongest closing level so far this financial year. The fall in the rupee comes after nearly seven weeks of recovery. The Indian currency has appreciated nearly 5% from its record closing low of 96.88 against the US dollar on October 8. Wednesday's closing rate was also stronger than the 92.28 recorded on March 16. Why Is the Rupee Falling Against the US Dollar? 1. Rising crude oil prices: Brent crude oil futures rose 0.77% to $95.34 per barrel on Thursday. Higher crude oil prices have increased concerns over India's import bill, while rising dollar demand from oil importers has put pressure on the dollar to rupee exchange rate. 2. Fresh US tariff concerns: The Donald Trump administration on Wednesday proposed a 25% tariff on imports from India, with a provision to cap the rate at 17% if the two countries reach a bilateral trade agreement. The proposal follows investigations by the US Trade Representative (USTR) into 16 economic jurisdictions, alleging that India's policies and practices contributed to structural excess production capacity. India has rejected the allegations and reiterated its commitment to an early conclusion of the bilateral trade agreement. 3. Stronger US dollar: The dollar index, which measures the strength of the American currency against a basket of six major currencies, rose 0.17% to 103.79 in early trade, adding to the pressure on the rupee. 4. Mixed domestic equity markets: The Sensex gained 138.54 points, or 0.17%, to 84,076.82, while the Nifty 50 declined 26.05 points, or 0.10%, to 25,793.20 in early trade. Meanwhile, foreign fund inflows continued to offer some support to the Indian currency. Foreign institutional investors (FIIs) bought Indian equities worth ₹4,479.08 crore on a net basis on Wednesday, according to exchange data. USD INR Rate Outlook According to Anindya Banerjee of Kotak Neo, foreign portfolio inflows, dollar selling by exporters and the recent decline in crude oil prices have supported the rupee. Foreign portfolio inflows in November have approached $15 billion. “For USD/INR, 92 remains the immediate support. A sustained break below this level could open 91.50. On the upside, 92.60 and 93 are the important resistance levels,” Banerjee said. However, he cautioned that the recovery in crude oil prices needs close monitoring. A sustained rise in Brent crude above $100 per barrel could increase India's import costs and revive inflation concerns, putting pressure on the rupee. Besides developments surrounding the India-US trade agreement, the November 29 OPEC+ meeting and the US Federal Reserve's December 8-9 monetary policy meeting will remain important for the dollar to rupee exchange rate. Also Read - Brent Crude Oil Prices Near $95 per Barrel Amid Middle East Tensions Ahead of November 29 OPEC+ Meeting This article is for informational purposes only and should not be considered investment advice from Kotak Neo. For compliance T&C and disclaimers, Visit www.kotakneo.com/disclaimer About the Author Rochelle Britto Rochelle Britto is a business journalist with more than 8 years of experience reporting on financial markets and the economy. Her coverage spans equity markets, corporate earnings, IPOs, commodities, and macroeconomic trends. Rochelle holds a bachelor’s degre",
+      "content_hash": "c8f9cbe594252c0a",
+      "fetch_status": "ok",
+      "error": ""
+    },
+    {
+      "id": "S4",
+      "title": "USD to INR Today - Good Returnz",
+      "publisher": "goodreturnz.com",
+      "url": "https://goodreturnz.com/usd-to-inr",
+      "published_at": "Sun, 06 Dec 2026 06:00:00 GMT",
+      "accessed_at": "2026-12-10T06:55:38.021080+00:00",
+      "query_group": "usd_inr_fx",
+      "snippet": "# USD to INR Today\n## What moves the rupee\nThe trade balance -- India imports more than it exports, which is a standing source of demand for dollars. Foreign investment flows into and out of Indian shares and bonds. The interest rate gap between the RBI and the US Federal Reserve. The crude price, because oil is the largest import. And RBI intervention, which smooths moves rather than setting a level. [...] \n\n## Why a weaker rupee is not simply bad\nIt raises the cost of everything imported -- oil, electronics, edible oil, foreign education -- and makes dollar debt more expensive to service. It",
+      "cleaned_text": "USD to INR Today - Good Returnz Choose your city for fuel rates Delhi Mumbai Kolkata Chennai Bengaluru Hyderabad Pune Ahmedabad Jaipur Lucknow Chandigarh Kochi Visakhapatnam Vijayawada Coimbatore Madurai Mysuru Mangaluru Thiruvananthapuram Bhopal Indore Patna Bhubaneswar Guwahati Nagpur 22k Gold ₹ 13,880/gm Silver ₹ 1,80,782/kg Petrol ₹ 115.69 Diesel ₹ 104.23 LPG ₹ 994.00 Crude Oil $ 88.11 USD ₹ 92.67 Sensex 84,492.79 ▲ +1.35% Nifty 25,963.35 ▲ +1.23% Skip to content Independent money journalism for Indian investors Calculators Search for: Search Trending SIP vs Lumpsum: Which Investment Method Is Better in 2026? Best Mid Cap Mutual Funds in India for 2027 - Top 10 Funds to Research for SIP Investment Best Flexi Cap Mutual Funds in India 2027: Top 10 Funds for Long-Term SIP Investment 10 Major Financial Changes in December 2026: Bank Charges, Credit Card Rules, NPS, GST and Tax Deadlines Top 10 Mutual Funds for SIP Investment in 2027: Best Funds in India for Long-Term Wealth Creation Upcoming IPOs in December 2026: Full List, Opening Dates, Price Band, Lot Size and GMP Search for: Search Join the WhatsApp channel Thursday, 10 December 2026 USD to INR Today Today’s US dollar to Indian rupee rate, with the daily move and a history of the pair. US Dollar ₹ 92.67 one US dollar in rupees Change today ▼ -0.14 against yesterday Last updated 9 hours ago Today’s US Dollar Price in India Measure Today Yesterday Change one US dollar in rupees ₹ 92.67 ₹ 92.82 -0.14 US Dollar Rate in India for the Last 10 Days Date Price Change 9 Dec 2026 ₹ 92.67 -0.14 8 Dec 2026 ₹ 92.82 -0.34 7 Dec 2026 ₹ 93.16 +0.06 6 Dec 2026 ₹ 93.10 +0.03 5 Dec 2026 ₹ 93.07 -0.02 4 Dec 2026 ₹ 93.09 +0.01 3 Dec 2026 ₹ 93.08 +0.49 2 Dec 2026 ₹ 92.59 +0.21 1 Dec 2026 ₹ 92.38 -0.77 30 Nov 2026 ₹ 93.15 +0.21 Historical US Dollar Price, Month by Month Month Opened Closed High Low Trend December 2026 ₹ 92.38 ₹ 92.67 ₹ 93.16 ₹ 92.38 Rising (+0.31%) November 2026 ₹ 95.05 ₹ 93.15 ₹ 95.08 ₹ 92.35 Falling (-1.99%) October 2026 ₹ 96.83 ₹ 95.07 ₹ 96.96 ₹ 94.59 Falling (-1.81%) What moves the rupee The trade balance -- India imports more than it exports, which is a standing source of demand for dollars. Foreign investment flows into and out of Indian shares and bonds. The interest rate gap between the RBI and the US Federal Reserve. The crude price, because oil is the largest import. And RBI intervention, which smooths moves rather than setting a level. Why a weaker rupee is not simply bad It raises the cost of everything imported -- oil, electronics, edible oil, foreign education -- and makes dollar debt more expensive to service. It also makes Indian exports and services cheaper abroad, which helps IT, pharmaceuticals and textiles, and it raises the rupee value of inward remittances. The rate you are quoted is not this rate This is the interbank reference rate. A bank or exchange selling you dollars adds a spread, and a card issuer adds a foreign transaction fee on top. For a remittance, compare the all-in rate rather than the headline one -- the difference on a large transfer is usually larger than the stated fee. Frequently asked questions Why is the bank’s rate worse than this one? Banks quote a buying and a selling rate with a margin either side of the interbank rate, and add fees. Does a falling rupee cause inflation? It contributes to it, chiefly through imported fuel, and that feeds into transport and food costs. Can I hold dollars in India? Residents can hold foreign currency within the limits of the Liberalised Remittance Scheme and the rules on resident foreign currency accounts. Share WhatsApp X Facebook LinkedIn Telegram Copy link How to read these rates This figure comes from a live market feed and is for information only. It is not a quote you can trade on, and it is not investment advice. Other rates today See all Gold ₹ 15,142 Silver ₹ 180.78 Platinum ₹ 4,173 Palladium ₹ 2,829 Petrol ₹ 115.69 Diesel ₹ 104.23 LPG ₹ 994.00 Crude Oil 88.11 Sensex ₹ 84,493 Nifty 50 ₹ 25,963 Join our WhatsApp channel",
+      "content_hash": "6dc5947d0994b4dc",
+      "fetch_status": "ok",
+      "error": ""
+    },
+    {
+      "id": "S5",
+      "title": "Rupee Strengthens To 92.89 Against US Dollar, Can RBI’s Rate Hike Sustain The Recovery Amid Rising Oil Prices?",
+      "publisher": "freepressjournal.in",
+      "url": "https://www.freepressjournal.in/business/rupee-strengthens-to-9289-against-us-dollar-can-rbis-rate-hike-sustain-the-recovery-amid-rising-oil-prices",
+      "published_at": "Mon, 07 Dec 2026 04:58:28 GMT",
+      "accessed_at": "2026-12-10T06:55:38.021080+00:00",
+      "query_group": "usd_inr_fx",
+      "snippet": "Mumbai: The Indian rupee strengthened by 14 paise to 92.89 against the US dollar in early trade on Monday, December 7, supported by the Reserve Bank of India’s (RBI) surprise interest rate hike and positive momentum in domestic equity markets.\n\nHowever, rising crude oil prices and a stronger American currency restricted further gains, keeping investors cautious ahead of the upcoming US Federal Reserve monetary policy decision. [...] \n# RBI Rate Hike Supports Currency\nAnalysts believe the central bank’s tighter monetary policy could strengthen the rupee by supporting price stability and improvi",
+      "cleaned_text": "Rupee Strengthens To 92.89 Against US Dollar, Can RBI’s Rate Hike Sustain The Recovery Amid Rising Oil Prices? Free Press Journal e-Paper Get App Home Business Rupee Strengthens To 92.89 Against US Dollar, Can RBI’s Rate Hike Sustain The Recovery Amid Rising Oil Prices? Rupee Strengthens To 92.89 Against US Dollar, Can RBI’s Rate Hike Sustain The Recovery Amid Rising Oil Prices? The rupee gains 14 paise to 92.89 against the US dollar as RBI’s rate hike and firm equities boost sentiment, while rising crude oil prices and dollar strength limit further gains. Tejas Koli Updated: Monday, December 07, 2026, 10:28 AM IST Rupee | Mumbai: The Indian rupee strengthened by 14 paise to 92.89 against the US dollar in early trade on Monday, December 7, supported by the Reserve Bank of India’s (RBI) surprise interest rate hike and positive momentum in domestic equity markets. However, rising crude oil prices and a stronger American currency restricted further gains, keeping investors cautious ahead of the upcoming US Federal Reserve monetary policy decision. Read Also Rupee Finds Support In RBI’s Policy Push, Could Repo Rate Climb To 6.5% By April? Rupee Opens Stronger At the interbank foreign exchange market, the rupee opened at 92.96 against the US dollar, compared with Friday’s closing level of 93.03. The domestic currency touched an intraday high of 92.86 before trading at 92.89 during morning deals. Positive sentiment across domestic equity markets also supported the Indian currency. The Sensex climbed 297.77 points to 84,094.71, while the Nifty advanced 91.55 points to 25,790.45. RBI Rate Hike Supports Currency The RBI raised its benchmark repo rate by 50 basis points to 6% on Friday, surprising market participants. Analysts believe the central bank’s tighter monetary policy could strengthen the rupee by supporting price stability and improving investor confidence. The RBI’s robust GDP growth projection of 7.5% for FY27 also reinforced optimism surrounding India’s economic fundamentals. Read Also Rupee Takes A 55-Paise Hit Ahead Of RBI Policy, Can The Indian Currency Withstand The Crude Oil... US Fed Decision In Focus Investors are now closely monitoring the US Federal Reserve’s interest rate decision scheduled for December 9. VK Vijayakumar, Chief Investment Strategist at Geojit Investments, indicated that persistent inflation and resilient economic growth could prompt the US central bank to raise interest rates by 25 basis points. Expectations of higher US interest rates have kept Treasury yields elevated, potentially limiting the rupee’s appreciation. Crude Oil Prices Rise Meanwhile, the dollar index gained 0.10% to 105.01, reflecting renewed strength in the American currency. Brent crude oil prices surged 1.47% to $92.98 per barrel, raising concerns over India’s import expenditure. Foreign institutional investors sold Indian equities worth ₹456.31 crore on Friday. Going forward, global monetary policy developments, crude oil movements and foreign capital flows are expected to influence the rupee’s near-term trajectory. Level up your brain the fun way. Play daily games and quizzes on FPJ Smart ! Follow us on Add FPJ As a Trusted Source",
+      "content_hash": "a349fdc71598f3f5",
+      "fetch_status": "ok",
+      "error": ""
+    },
+    {
+      "id": "S6",
+      "title": "US Dollar (USD) to Indian Rupee (INR) Exchange Rates for December 3, 2026",
+      "publisher": "exchange-rates.org",
+      "url": "https://www.exchange-rates.org/exchange-rate-history/usd-inr-2026-12-03",
+      "published_at": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "accessed_at": "2026-12-10T06:55:38.021080+00:00",
+      "query_group": "usd_inr_fx",
+      "snippet": "This chart shows USD/INR exchange rate history data for 2026. The average USD/INR exchange rate for 2026 is 94.038 Indian Rupees per US Dollar.\n\nThe highest USD/INR exchange rate in 2026 was 96.877 Indian Rupees per US Dollar on July 23, 2026.\n\nThe lowest USD/INR exchange rate in 2026 was 89.866 Indian Rupees per US Dollar on January 7, 2026.\n\nThe USD/INR rate was up +2.87% in 2026. This means the US Dollar increased in value compared to the Indian Rupee.",
+      "cleaned_text": "",
+      "content_hash": "0afa64a05dc5f60e",
+      "fetch_status": "blocked",
+      "error": "SCRAPE_ERROR: 403 Client Error: Forbidden for url: https://www.exchange-rates.org/exchange-rate-history/usd-inr-2026-12-03"
+    },
+    {
+      "id": "S7",
+      "title": "Crude Oil Prices Rise as Brent Tops $93 on Middle East Tensions. What Lies Ahead? - Best Stock Market Blogs & Investment Insights | Equentis",
+      "publisher": "equentis.com",
+      "url": "https://www.equentis.com/blog/crude-oil-prices-rise-as-brent-tops-93-on-middle-east-tensions-what-lies-ahead",
+      "published_at": "Mon, 07 Dec 2026 10:06:46 GMT",
+      "accessed_at": "2026-12-10T06:55:38.297177+00:00",
+      "query_group": "petroleum_crude",
+      "snippet": "# Frequently Asked Questions\n## 4. What is the Indian crude basket?\nThe Indian crude basket is a reference price compiled by the Petroleum Planning and Analysis Cell. It combines prices for higher-sulphur crude, represented by Oman and Dubai, and lower-sulphur crude, represented by Brent Dated. This mix makes it a useful indicator of the types of crude processed by Indian refineries.",
+      "cleaned_text": "Crude Oil Prices Rise as Brent Tops $93 on Middle East Tensions. What Lies Ahead? - Best Stock Market Blogs & Investment Insights | Equentis Skip To Main Content Login 📞 Call us +91 80629 16290 Skip to content Crude Oil Prices Rise as Brent Tops $93 on Middle East Tensions. What Lies Ahead? Jaspreet Singh Arora December 7, 2026 0 ( 0 ) Brent crude futures climbed above $93 a barrel on 7 December 2026 as fresh tanker attacks near the United Arab Emirates renewed concerns about Middle East oil shipments. Brent was up 1.8% at $93.29 a barrel at 2:25 p.m. IST, Reuters reported. For India, the key risk is a sustained rise that makes crude imports and transport more expensive. Whether this rebound lasts will depend on how much oil reaches buyers and how quickly shipping conditions improve. Why Are Crude Oil Prices Rising? Brent had fallen 1.4% on Friday before rebounding on Monday. Reports of fresh attacks on tankers off the UAE coast, including an incident involving an Indian-flagged vessel near Fujairah, brought the security of oil shipments back into focus. US West Texas Intermediate, or WTI, also rose 1.8% to $84.67 a barrel at the same time. The rebound reflects what traders call a risk premium , the extra amount buyers are willing to pay when future deliveries look less certain. A tanker incident can push prices up before any decline in exports shows up in the data. Shipowners may reassess routes, insurers may charge more for coverage, and refiners may seek replacement cargoes. The longer those costs and delays last, the greater the chance that the price increase sticks. Why Fujairah and the Strait of Hormuz Matter The Strait of Hormuz connects the Persian Gulf to the Gulf of Oman and is a major route for global oil shipments. The UAE can send some crude through a pipeline to Fujairah, an export hub outside the strait. Attacks near Fujairah matter because they raise concerns around a route that helps keep oil moving when passage through Hormuz becomes riskier. There are also signs that exporters have found ways to keep shipments moving. The US Energy Information Administration reported that oil shipments through key Middle Eastern chokepoints rose 19% in the third quarter of 2026 from the second, when flows were severely constrained. Producers made greater use of alternative infrastructure and ship-to-ship transfers. That recovery gives the market some flexibility, though another round of shipping delays could slow it. What Higher Brent Crude Prices Mean for India Import bills, the rupee and inflation India depends heavily on imported crude, which is generally priced in US dollars. If oil stays expensive, importers need more dollars to pay for the same volume. A weaker rupee can add to that cost. For example, even if Brent holds steady in dollar terms, an Indian buyer can still end up paying more in rupees for the same barrel. A sustained increase can also filter through to freight and the cost of moving goods. How much households eventually pay depends on how much of the increase businesses and fuel retailers pass on. Petrol and diesel prices take account of international prices for the finished fuels, the exchange rate, taxes and freight, so a move in Brent alone gives only part of the picture. Airlines, refiners and oil producers Airlines are exposed through jet fuel costs, while road transport operators are sensitive to diesel prices. The impact on earnings depends on how much of the extra cost a company can recover through fares, freight rates or fuel surcharges, and how quickly it can make those changes. For refiners, the important measure is the refining margin , the difference between the value of the fuels they produce and the cost of the crude they process, before other costs. If petrol, diesel and jet fuel prices rise faster than crude costs, margins can improve. Oil producers may benefit from higher selling prices, depending on their contracts, costs and taxes. What Lies Ahead for Brent Crude? Brent could remain elevated if fewer tankers load, voyages take longer or shipping insurance gets more expensive. Higher freight and insurance can raise the cost of delivering a barrel even when production is steady. On the other hand, a recovery in exports, rising inventories or weaker fuel demand could take some heat out of the market. Reuters reported that concerns about US economic growth were in focus alongside the Middle East supply risks. The clearest signals over the next few sessions will come from actual t",
+      "content_hash": "5ab75a544e4a7e2d",
+      "fetch_status": "ok",
+      "error": ""
+    },
+    {
+      "id": "S8",
+      "title": "Brent Crude Oil Price Falls Below $93: What’s Driving the Decline? - Best Stock Market Blogs & Investment Insights | Equentis",
+      "publisher": "equentis.com",
+      "url": "https://www.equentis.com/blog/brent-crude-oil-price-falls-below-93-whats-driving-the-decline",
+      "published_at": "Fri, 04 Dec 2026 08:54:14 GMT",
+      "accessed_at": "2026-12-10T06:55:38.297177+00:00",
+      "query_group": "petroleum_crude",
+      "snippet": "# What does cheaper Brent mean for India?\nMotorists may see a different result from importers. Petrol and diesel are refined products, and pump prices include central and state taxes and dealer commissions. The Indian crude basket also combines Dated Brent with Dubai and Oman benchmarks, so a move in one Brent futures contract captures only part of the change in India’s crude costs. [...] \n# Frequently Asked Questions\n## 6. What is the Indian crude basket?\nThe Indian crude basket is a benchmark the Petroleum Planning and Analysis Cell uses to track crude prices relevant to India. It combines D",
+      "cleaned_text": "Brent Crude Oil Price Falls Below $93: What’s Driving the Decline? - Best Stock Market Blogs & Investment Insights | Equentis Skip To Main Content Login 📞 Call us +91 80629 16290 Skip to content Brent Crude Oil Price Falls Below $93: What’s Driving the Decline? Jaspreet Singh Arora December 4, 2026 0 ( 0 ) Brent crude oil futures fell to $92.10 a barrel in early trade on 4 December 2026 as rising US crude and fuel inventories and a partial recovery in Gulf exports eased concerns about global supply. Brent had already fallen 2.5% the previous day. For India, a sustained decline could soften the oil import bill, while the rupee, shipping costs and domestic fuel pricing will determine how much relief reaches businesses and households. How much did the Brent crude oil price fall? Reuters quoted February Brent futures at $92.10 a barrel at 9:51 a.m. IST on Friday, down 0.9% from Thursday’s settlement of $92.94. US West Texas Intermediate, or WTI, traded at $83.58 a barrel after a 3% decline in the previous session. Both figures were intraday prices. The weekly comparison depends on which contract you track. The January Brent contract settled at $95.44 on 27 November before expiring on 30 November. Comparing that settlement with Friday morning’s February quote gives a drop of roughly 3.5%, and part of that difference reflects the change in delivery month. Comparing February with February gives a different picture. The contract was about 1.4% above its $90.84 settlement a week earlier, despite the sharp decline since Thursday. Why did crude oil prices fall below $93? US crude and fuel inventories rose US commercial crude inventories increased by 3.3 million barrels to 422.2 million barrels in the week ended 27 November, according to the US Energy Information Administration. It was the fourth consecutive weekly increase. Gasoline stocks also rose by 1.1 million barrels. A build in both crude and fuel stocks suggests there is more supply on hand to meet near-term needs, which can ease the urgency to secure fresh cargoes. An export recovery eased some fears about Gulf supplies Reuters reported that shipments of crude, condensate and refined products from the Gulf remained above 80% of pre-war levels in November. The International Energy Agency also attributed a rise in global oil supply in October partly to stronger Gulf exports. That recovery helped ease immediate supply concerns, even as attacks on tankers and energy infrastructure kept the risk of fresh disruption in focus. What does cheaper Brent mean for India? India’s crude oil import dependence has been around 88% in recent financial years, according to the Ministry of Petroleum and Natural Gas. Lower dollar prices can therefore reduce what India pays for imported oil if the decline lasts. The exchange rate matters because the bill is paid in dollars. For example, a $93 barrel costs ₹8,649 at ₹93 to the dollar and ₹8,835 at ₹95, before shipping and other costs. A weaker rupee can absorb part of the saving from cheaper crude. Motorists may see a different result from importers. Petrol and diesel are refined products, and pump prices include central and state taxes and dealer commissions. The Indian crude basket also combines Dated Brent with Dubai and Oman benchmarks, so a move in one Brent futures contract captures only part of the change in India’s crude costs. For businesses, the effect depends on what they buy or sell. Airlines and road transport operators benefit if aviation fuel and diesel costs ease. Oil producers can face lower selling prices, while refiners’ margins depend on the gap between their crude costs and the prices they receive for petrol, diesel and other products. That gap can narrow if finished fuel prices fall faster than crude. Could the oil price decline continue? Further US stock builds and steady Gulf exports would support the case for softer prices. The main risk is a renewed shipping disruption. Even when the benchmark falls, higher freight and insurance costs can keep delivered oil expensive for Asian buyers. OPEC+ members flagged those costs at their 29 November meeting, and the wider alliance left decisions on subsequent production levels for a later review. Conclusion Brent’s move below $93 followed a sharp daily sell-off as US inventories grew and recovering Gulf exports eased immediate supply concerns. For India, any lasting benefit will depend on the price of the crude it buys, the rupee and the cost of delivering that oil. The next US ",
+      "content_hash": "c6c27dfd7f43cdaa",
+      "fetch_status": "ok",
+      "error": ""
+    }
+  ],
+  "errors": [
+    "S1 (https://www.zeebiz.com/market-news/news-crude-oil-prices-crash-over-10-in-a-week-brent-hits-10-week-low-what-does-it-mean-for-india-405397/amp): SCRAPE_ERROR: 403 Client Error: Forbidden for url: https://www.zeebiz.com/market-news/news-crude-oil-prices-crash-over-10-in-a-week-brent-hits-10-week-low-what-does-it-mean-for-india-405397/amp",
+    "S2 (https://in.investing.com/news/stock-market-news/indian-stocks-open-higher-as-rupee-strengthens-and-oil-prices-e-5708593): SCRAPE_ERROR: 403 Client Error: Forbidden for url: https://in.investing.com/news/stock-market-news/indian-stocks-open-higher-as-rupee-strengthens-and-oil-prices-e-5708593",
+    "S6 (https://www.exchange-rates.org/exchange-rate-history/usd-inr-2026-12-03): SCRAPE_ERROR: 403 Client Error: Forbidden for url: https://www.exchange-rates.org/exchange-rate-history/usd-inr-2026-12-03"
+  ],
+  "timings_sec": {
+    "collect_sources": 11.55,
+    "extract_facts": 65.69,
+    "write_analysis": 4.54,
+    "build_report": 0.0
+  },
+  "token_usage": [
+    {
+      "task": "extract_S1",
+      "model": "openai/gpt-oss-20b",
+      "estimated_prompt_tokens": 844,
+      "max_tokens": 1400,
+      "prompt_tokens": 1191,
+      "completion_tokens": 148,
+      "total_tokens": 1339,
+      "limit_tokens_per_min": 8000,
+      "remaining_tokens_per_min": 6639,
+      "limit_requests_per_day": 1000,
+      "remaining_requests_per_day": 999
+    },
+    {
+      "task": "extract_S2",
+      "model": "openai/gpt-oss-20b",
+      "estimated_prompt_tokens": 857,
+      "max_tokens": 1400,
+      "prompt_tokens": 1202,
+      "completion_tokens": 264,
+      "total_tokens": 1466,
+      "limit_tokens_per_min": 8000,
+      "remaining_tokens_per_min": 5402,
+      "limit_requests_per_day": 1000,
+      "remaining_requests_per_day": 998
+    },
+    {
+      "task": "extract_S3",
+      "model": "openai/gpt-oss-20b",
+      "estimated_prompt_tokens": 1548,
+      "max_tokens": 1400,
+      "prompt_tokens": 1888,
+      "completion_tokens": 552,
+      "total_tokens": 2440,
+      "limit_tokens_per_min": 8000,
+      "remaining_tokens_per_min": 3384,
+      "limit_requests_per_day": 1000,
+      "remaining_requests_per_day": 997
+    },
+    {
+      "task": "extract_S4",
+      "model": "openai/gpt-oss-20b",
+      "estimated_prompt_tokens": 1680,
+      "max_tokens": 1400,
+      "prompt_tokens": 2006,
+      "completion_tokens": 122,
+      "total_tokens": 2128,
+      "limit_tokens_per_min": 8000,
+      "remaining_tokens_per_min": 991,
+      "limit_requests_per_day": 1000,
+      "remaining_requests_per_day": 996
+    },
+    {
+      "task": "extract_S5",
+      "model": "openai/gpt-oss-20b",
+      "estimated_prompt_tokens": 1424,
+      "max_tokens": 1400,
+      "prompt_tokens": 1762,
+      "completion_tokens": 318,
+      "total_tokens": 2080,
+      "limit_tokens_per_min": 8000,
+      "remaining_tokens_per_min": 5888,
+      "limit_requests_per_day": 1000,
+      "remaining_requests_per_day": 995
+    },
+    {
+      "task": "extract_S6",
+      "model": "openai/gpt-oss-20b",
+      "estimated_prompt_tokens": 858,
+      "max_tokens": 1400,
+      "prompt_tokens": 1205,
+      "completion_tokens": 451,
+      "total_tokens": 1656,
+      "limit_tokens_per_min": 8000,
+      "remaining_tokens_per_min": 4503,
+      "limit_requests_per_day": 1000,
+      "remaining_requests_per_day": 994
+    },
+    {
+      "task": "extract_S7",
+      "model": "openai/gpt-oss-20b",
+      "estimated_prompt_tokens": 1466,
+      "max_tokens": 1400,
+      "prompt_tokens": 1813,
+      "completion_tokens": 372,
+      "total_tokens": 2185,
+      "limit_tokens_per_min": 8000,
+      "remaining_tokens_per_min": 2606,
+      "limit_requests_per_day": 1000,
+      "remaining_requests_per_day": 993
+    },
+    {
+      "task": "extract_S8",
+      "model": "openai/gpt-oss-20b",
+      "estimated_prompt_tokens": 1481,
+      "max_tokens": 1400,
+      "prompt_tokens": 1820,
+      "completion_tokens": 580,
+      "total_tokens": 2400,
+      "limit_tokens_per_min": 8000,
+      "remaining_tokens_per_min": 563,
+      "limit_requests_per_day": 1000,
+      "remaining_requests_per_day": 992
+    },
+    {
+      "task": "write_analysis",
+      "model": "openai/gpt-oss-120b",
+      "estimated_prompt_tokens": 3469,
+      "max_tokens": 2800,
+      "prompt_tokens": 4592,
+      "completion_tokens": 1785,
+      "total_tokens": 6377,
+      "limit_tokens_per_min": 8000,
+      "remaining_tokens_per_min": 3072,
+      "limit_requests_per_day": 1000,
+      "remaining_requests_per_day": 999
+    }
+  ],
+  "daily_token_usage": {
+    "date": "2026-12-10",
+    "total_tokens": 22071,
+    "calls": 9,
+    "by_model": {
+      "openai/gpt-oss-20b": {
+        "prompt_tokens": 12887,
+        "completion_tokens": 2807,
+        "total_tokens": 15694,
+        "calls": 8
+      },
+      "openai/gpt-oss-120b": {
+        "prompt_tokens": 4592,
+        "completion_tokens": 1785,
+        "total_tokens": 6377,
+        "calls": 1
+      }
+    },
+    "published_daily_limit": 200000,
+    "remaining_estimated": 177929
+  },
+  "extracted_facts": [
+    {
+      "id": "F1",
+      "source_id": "S1",
+      "metric": "brent_crude",
+      "value": "92.33",
+      "numeric_value": 92.33,
+      "unit": "USD/bbl",
+      "date": "unknown",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "Brent crude futures were trading at around USD 92.33 per barrel on Wednesday.",
+      "quote": "Brent crude futures were trading at around USD 92.33 per barrel on Wednesday",
+      "kind": "reported"
+    },
+    {
+      "id": "F2",
+      "source_id": "S2",
+      "metric": "usd_inr",
+      "value": "93.703",
+      "numeric_value": 93.703,
+      "unit": "INR/USD",
+      "date": "2026-11-17",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "The USD/INR traded at 93.703.",
+      "quote": "The USD/INR traded at 93.703, down 0.23%.",
+      "kind": "reported"
+    },
+    {
+      "id": "F3",
+      "source_id": "S2",
+      "metric": "wti_crude",
+      "value": "83.67",
+      "numeric_value": 83.67,
+      "unit": "USD/bbl",
+      "date": "2026-11-17",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "WTI Crude Oil traded at $83.67 per barrel.",
+      "quote": "WTI Crude Oil traded at $83.67 per barrel, down 0.94%",
+      "kind": "reported"
+    },
+    {
+      "id": "F4",
+      "source_id": "S2",
+      "metric": "brent_crude",
+      "value": "91.58",
+      "numeric_value": 91.58,
+      "unit": "USD/bbl",
+      "date": "2026-11-17",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "Brent Crude declined to $91.58 per barrel.",
+      "quote": "Brent Crude declined 0.93% to $91.58 per barrel.",
+      "kind": "reported"
+    },
+    {
+      "id": "F5",
+      "source_id": "S3",
+      "metric": "usd_inr",
+      "value": "92.40",
+      "numeric_value": 92.4,
+      "unit": "INR/USD",
+      "date": "2026-11-26",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "The Indian rupee fell 20 paise to 92.40 against the US dollar on 26 November 2026.",
+      "quote": "The Indian rupee fell 20 paise to 92.40 against the US dollar in early trade on Thursday, November 26",
+      "kind": "reported"
+    },
+    {
+      "id": "F6",
+      "source_id": "S3",
+      "metric": "brent_crude",
+      "value": "95.34",
+      "numeric_value": 95.34,
+      "unit": "USD/bbl",
+      "date": "2026-11-26",
+      "basis": "futures",
+      "location_or_grade": "",
+      "statement": "Brent crude oil futures rose to $95.34 per barrel on 26 November 2026.",
+      "quote": "Brent crude oil futures rose 0.77% to $95.34 per barrel on Thursday",
+      "kind": "reported"
+    },
+    {
+      "id": "F7",
+      "source_id": "S3",
+      "metric": "dollar_index",
+      "value": "103.79",
+      "numeric_value": 103.79,
+      "unit": "index",
+      "date": "2026-11-26",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "The dollar index rose to 103.79 on 26 November 2026.",
+      "quote": "The dollar index, which measures the strength of the American currency against a basket of six major currencies, rose 0.17% to 103.79 in early trade",
+      "kind": "reported"
+    },
+    {
+      "id": "F8",
+      "source_id": "S3",
+      "metric": "usd_inr",
+      "value": "92",
+      "numeric_value": 92.0,
+      "unit": "INR/USD",
+      "date": "2026-11-26",
+      "basis": "forecast",
+      "location_or_grade": "",
+      "statement": "Analyst forecasts 92 as immediate support for USD/INR.",
+      "quote": "For USD/INR, 92 remains the immediate support",
+      "kind": "forecast"
+    },
+    {
+      "id": "F9",
+      "source_id": "S3",
+      "metric": "usd_inr",
+      "value": "92.60",
+      "numeric_value": 92.6,
+      "unit": "INR/USD",
+      "date": "2026-11-26",
+      "basis": "forecast",
+      "location_or_grade": "",
+      "statement": "Analyst forecasts 92.60 as a resistance level for USD/INR.",
+      "quote": "On the upside, 92.60 and 93 are the important resistance levels",
+      "kind": "forecast"
+    },
+    {
+      "id": "F10",
+      "source_id": "S3",
+      "metric": "usd_inr",
+      "value": "93",
+      "numeric_value": 93.0,
+      "unit": "INR/USD",
+      "date": "2026-11-26",
+      "basis": "forecast",
+      "location_or_grade": "",
+      "statement": "Analyst forecasts 93 as a resistance level for USD/INR.",
+      "quote": "On the upside, 92.60 and 93 are the important resistance levels",
+      "kind": "forecast"
+    },
+    {
+      "id": "F11",
+      "source_id": "S4",
+      "metric": "usd_inr",
+      "value": "92.67",
+      "numeric_value": 92.67,
+      "unit": "INR/USD",
+      "date": "2026-12-06",
+      "basis": "interbank reference rate",
+      "location_or_grade": "",
+      "statement": "The interbank reference rate for one US dollar in rupees is ₹92.67.",
+      "quote": "US Dollar ₹ 92.67 one US dollar in rupees",
+      "kind": "reported"
+    },
+    {
+      "id": "F12",
+      "source_id": "S5",
+      "metric": "usd_inr",
+      "value": "92.89",
+      "numeric_value": 92.89,
+      "unit": "INR/USD",
+      "date": "2026-12-07",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "The Indian rupee strengthened to 92.89 against the US dollar.",
+      "quote": "The rupee gains 14 paise to 92.89 against the US dollar",
+      "kind": "reported"
+    },
+    {
+      "id": "F13",
+      "source_id": "S5",
+      "metric": "rbi_policy",
+      "value": "6%",
+      "numeric_value": 6.0,
+      "unit": "%",
+      "date": "2026-12-07",
+      "basis": "repo rate",
+      "location_or_grade": "",
+      "statement": "The RBI raised its benchmark repo rate to 6%.",
+      "quote": "The RBI raised its benchmark repo rate by 50 basis points to 6%",
+      "kind": "reported"
+    },
+    {
+      "id": "F14",
+      "source_id": "S5",
+      "metric": "brent_crude",
+      "value": "92.98",
+      "numeric_value": 92.98,
+      "unit": "USD/bbl",
+      "date": "2026-12-07",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "Brent crude oil prices surged to $92.98 per barrel.",
+      "quote": "Brent crude oil prices surged 1.47% to $92.98 per barrel",
+      "kind": "reported"
+    },
+    {
+      "id": "F15",
+      "source_id": "S5",
+      "metric": "dollar_index",
+      "value": "105.01",
+      "numeric_value": 105.01,
+      "unit": "index",
+      "date": "2026-12-07",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "The dollar index gained to 105.01.",
+      "quote": "the dollar index gained 0.10% to 105.01",
+      "kind": "reported"
+    },
+    {
+      "id": "F16",
+      "source_id": "S6",
+      "metric": "usd_inr",
+      "value": "94.038",
+      "numeric_value": 94.038,
+      "unit": "INR/USD",
+      "date": "2026-12-04",
+      "basis": "average",
+      "location_or_grade": "",
+      "statement": "The average USD/INR exchange rate for 2026 was 94.038 Indian Rupees per US Dollar.",
+      "quote": "The average USD/INR exchange rate for 2026 is 94.038 Indian Rupees per US Dollar.",
+      "kind": "reported"
+    },
+    {
+      "id": "F17",
+      "source_id": "S6",
+      "metric": "usd_inr",
+      "value": "96.877",
+      "numeric_value": 96.877,
+      "unit": "INR/USD",
+      "date": "2026-07-23",
+      "basis": "high",
+      "location_or_grade": "",
+      "statement": "The highest USD/INR exchange rate in 2026 was 96.877 Indian Rupees per US Dollar on July 23, 2026.",
+      "quote": "The highest USD/INR exchange rate in 2026 was 96.877 Indian Rupees per US Dollar on July 23, 2026.",
+      "kind": "reported"
+    },
+    {
+      "id": "F18",
+      "source_id": "S6",
+      "metric": "usd_inr",
+      "value": "89.866",
+      "numeric_value": 89.866,
+      "unit": "INR/USD",
+      "date": "2026-01-07",
+      "basis": "low",
+      "location_or_grade": "",
+      "statement": "The lowest USD/INR exchange rate in 2026 was 89.866 Indian Rupees per US Dollar on January 7, 2026.",
+      "quote": "The lowest USD/INR exchange rate in 2026 was 89.866 Indian Rupees per US Dollar on January 7, 2026.",
+      "kind": "reported"
+    },
+    {
+      "id": "F19",
+      "source_id": "S6",
+      "metric": "usd_inr",
+      "value": "+2.87%",
+      "numeric_value": 2.87,
+      "unit": "%",
+      "date": "2026-12-04",
+      "basis": "annual change",
+      "location_or_grade": "",
+      "statement": "The USD/INR rate was up +2.87% in 2026.",
+      "quote": "The USD/INR rate was up +2.87% in 2026.",
+      "kind": "reported"
+    },
+    {
+      "id": "F20",
+      "source_id": "S7",
+      "metric": "brent_crude",
+      "value": "93.29",
+      "numeric_value": 93.29,
+      "unit": "USD/bbl",
+      "date": "2026-12-07",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "Brent crude futures climbed above $93 a barrel, reaching $93.29 a barrel at 2:25 p.m. IST on 7 December 2026.",
+      "quote": "Brent was up 1.8% at $93.29 a barrel at 2:25 p.m. IST, Reuters reported.",
+      "kind": "reported"
+    },
+    {
+      "id": "F21",
+      "source_id": "S7",
+      "metric": "wti_crude",
+      "value": "84.67",
+      "numeric_value": 84.67,
+      "unit": "USD/bbl",
+      "date": "2026-12-07",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "West Texas Intermediate (WTI) crude rose 1.8% to $84.67 a barrel at the same time as Brent on 7 December 2026.",
+      "quote": "US West Texas Intermediate, or WTI, also rose 1.8% to $84.67 a barrel at the same time.",
+      "kind": "reported"
+    },
+    {
+      "id": "F22",
+      "source_id": "S7",
+      "metric": "import_parity",
+      "value": "19%",
+      "numeric_value": 19.0,
+      "unit": "%",
+      "date": "2026-12-07",
+      "basis": "reported",
+      "location_or_grade": "",
+      "statement": "Oil shipments through key Middle Eastern chokepoints rose 19% in the third quarter of 2026 compared to the second quarter.",
+      "quote": "oil shipments through key Middle Eastern chokepoints rose 19% in the third quarter of 2026 from the second, when flows were severely constrained.",
+      "kind": "reported"
+    },
+    {
+      "id": "F23",
+      "source_id": "S8",
+      "metric": "brent_crude",
+      "value": "92.10",
+      "numeric_value": 92.1,
+      "unit": "USD/bbl",
+      "date": "2026-12-04",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "Brent crude oil futures fell to $92.10 a barrel in early trade on 4 December 2026.",
+      "quote": "Brent crude oil futures fell to $92.10 a barrel in early trade on 4 December 2026",
+      "kind": "reported"
+    },
+    {
+      "id": "F24",
+      "source_id": "S8",
+      "metric": "wti_crude",
+      "value": "83.58",
+      "numeric_value": 83.58,
+      "unit": "USD/bbl",
+      "date": "2026-12-04",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "US West Texas Intermediate traded at $83.58 a barrel after a 3% decline in the previous session.",
+      "quote": "US West Texas Intermediate, or WTI, traded at $83.58 a barrel after a 3% decline in the previous session",
+      "kind": "reported"
+    },
+    {
+      "id": "F25",
+      "source_id": "S8",
+      "metric": "us_crude_inventories",
+      "value": "3.3 million barrels",
+      "numeric_value": 3.3,
+      "unit": "barrels",
+      "date": "2026-11-27",
+      "basis": "reported",
+      "location_or_grade": "",
+      "statement": "US commercial crude inventories increased by 3.3 million barrels to 422.2 million barrels in the week ended 27 November.",
+      "quote": "US commercial crude inventories increased by 3.3 million barrels to 422.2 million barrels in the week ended 27 November",
+      "kind": "reported"
+    },
+    {
+      "id": "F26",
+      "source_id": "S8",
+      "metric": "us_gasoline_inventories",
+      "value": "1.1 million barrels",
+      "numeric_value": 1.1,
+      "unit": "barrels",
+      "date": "2026-11-27",
+      "basis": "reported",
+      "location_or_grade": "",
+      "statement": "Gasoline stocks also rose by 1.1 million barrels.",
+      "quote": "Gasoline stocks also rose by 1.1 million barrels",
+      "kind": "reported"
+    },
+    {
+      "id": "F27",
+      "source_id": "S8",
+      "metric": "gulf_exports",
+      "value": "80%",
+      "numeric_value": 80.0,
+      "unit": "%",
+      "date": "2026-12-04",
+      "basis": "reported",
+      "location_or_grade": "",
+      "statement": "Shipments of crude, condensate and refined products from the Gulf remained above 80% of pre-war levels in November.",
+      "quote": "shipments of crude, condensate and refined products from the Gulf remained above 80% of pre-war levels in November",
+      "kind": "reported"
+    },
+    {
+      "id": "F28",
+      "source_id": "S8",
+      "metric": "india_crude_import_dependence",
+      "value": "88%",
+      "numeric_value": 88.0,
+      "unit": "%",
+      "date": "2026-12-04",
+      "basis": "reported",
+      "location_or_grade": "",
+      "statement": "India’s crude oil import dependence has been around 88% in recent financial years.",
+      "quote": "India’s crude oil import dependence has been around 88% in recent financial years",
+      "kind": "reported"
+    }
+  ],
+  "dropped_facts": [],
+  "merged_facts": [
+    {
+      "id": "F1",
+      "source_id": "S6",
+      "metric": "usd_inr",
+      "value": "89.866",
+      "numeric_value": 89.866,
+      "unit": "INR/USD",
+      "date": "2026-01-07",
+      "basis": "low",
+      "location_or_grade": "",
+      "statement": "The lowest USD/INR exchange rate in 2026 was 89.866 Indian Rupees per US Dollar on January 7, 2026.",
+      "quote": "The lowest USD/INR exchange rate in 2026 was 89.866 Indian Rupees per US Dollar on January 7, 2026.",
+      "kind": "reported"
+    },
+    {
+      "id": "F2",
+      "source_id": "S6",
+      "metric": "usd_inr",
+      "value": "96.877",
+      "numeric_value": 96.877,
+      "unit": "INR/USD",
+      "date": "2026-07-23",
+      "basis": "high",
+      "location_or_grade": "",
+      "statement": "The highest USD/INR exchange rate in 2026 was 96.877 Indian Rupees per US Dollar on July 23, 2026.",
+      "quote": "The highest USD/INR exchange rate in 2026 was 96.877 Indian Rupees per US Dollar on July 23, 2026.",
+      "kind": "reported"
+    },
+    {
+      "id": "F3",
+      "source_id": "S2",
+      "metric": "usd_inr",
+      "value": "93.703",
+      "numeric_value": 93.703,
+      "unit": "INR/USD",
+      "date": "2026-11-17",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "The USD/INR traded at 93.703.",
+      "quote": "The USD/INR traded at 93.703, down 0.23%.",
+      "kind": "reported"
+    },
+    {
+      "id": "F4",
+      "source_id": "S3",
+      "metric": "usd_inr",
+      "value": "92.40",
+      "numeric_value": 92.4,
+      "unit": "INR/USD",
+      "date": "2026-11-26",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "The Indian rupee fell 20 paise to 92.40 against the US dollar on 26 November 2026.",
+      "quote": "The Indian rupee fell 20 paise to 92.40 against the US dollar in early trade on Thursday, November 26",
+      "kind": "reported"
+    },
+    {
+      "id": "F5",
+      "source_id": "S3",
+      "metric": "usd_inr",
+      "value": "92",
+      "numeric_value": 92.0,
+      "unit": "INR/USD",
+      "date": "2026-11-26",
+      "basis": "forecast",
+      "location_or_grade": "",
+      "statement": "Analyst forecasts 92 as immediate support for USD/INR.",
+      "quote": "For USD/INR, 92 remains the immediate support",
+      "kind": "forecast"
+    },
+    {
+      "id": "F6",
+      "source_id": "S3",
+      "metric": "usd_inr",
+      "value": "92.60",
+      "numeric_value": 92.6,
+      "unit": "INR/USD",
+      "date": "2026-11-26",
+      "basis": "forecast",
+      "location_or_grade": "",
+      "statement": "Analyst forecasts 92.60 as a resistance level for USD/INR.",
+      "quote": "On the upside, 92.60 and 93 are the important resistance levels",
+      "kind": "forecast"
+    },
+    {
+      "id": "F7",
+      "source_id": "S3",
+      "metric": "usd_inr",
+      "value": "93",
+      "numeric_value": 93.0,
+      "unit": "INR/USD",
+      "date": "2026-11-26",
+      "basis": "forecast",
+      "location_or_grade": "",
+      "statement": "Analyst forecasts 93 as a resistance level for USD/INR.",
+      "quote": "On the upside, 92.60 and 93 are the important resistance levels",
+      "kind": "forecast"
+    },
+    {
+      "id": "F8",
+      "source_id": "S6",
+      "metric": "usd_inr",
+      "value": "94.038",
+      "numeric_value": 94.038,
+      "unit": "INR/USD",
+      "date": "2026-12-04",
+      "basis": "average",
+      "location_or_grade": "",
+      "statement": "The average USD/INR exchange rate for 2026 was 94.038 Indian Rupees per US Dollar.",
+      "quote": "The average USD/INR exchange rate for 2026 is 94.038 Indian Rupees per US Dollar.",
+      "kind": "reported"
+    },
+    {
+      "id": "F9",
+      "source_id": "S6",
+      "metric": "usd_inr",
+      "value": "+2.87%",
+      "numeric_value": 2.87,
+      "unit": "%",
+      "date": "2026-12-04",
+      "basis": "annual change",
+      "location_or_grade": "",
+      "statement": "The USD/INR rate was up +2.87% in 2026.",
+      "quote": "The USD/INR rate was up +2.87% in 2026.",
+      "kind": "reported"
+    },
+    {
+      "id": "F10",
+      "source_id": "S4",
+      "metric": "usd_inr",
+      "value": "92.67",
+      "numeric_value": 92.67,
+      "unit": "INR/USD",
+      "date": "2026-12-06",
+      "basis": "interbank reference rate",
+      "location_or_grade": "",
+      "statement": "The interbank reference rate for one US dollar in rupees is ₹92.67.",
+      "quote": "US Dollar ₹ 92.67 one US dollar in rupees",
+      "kind": "reported"
+    },
+    {
+      "id": "F11",
+      "source_id": "S5",
+      "metric": "usd_inr",
+      "value": "92.89",
+      "numeric_value": 92.89,
+      "unit": "INR/USD",
+      "date": "2026-12-07",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "The Indian rupee strengthened to 92.89 against the US dollar.",
+      "quote": "The rupee gains 14 paise to 92.89 against the US dollar",
+      "kind": "reported"
+    },
+    {
+      "id": "F12",
+      "source_id": "S2",
+      "metric": "brent_crude",
+      "value": "91.58",
+      "numeric_value": 91.58,
+      "unit": "USD/bbl",
+      "date": "2026-11-17",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "Brent Crude declined to $91.58 per barrel.",
+      "quote": "Brent Crude declined 0.93% to $91.58 per barrel.",
+      "kind": "reported"
+    },
+    {
+      "id": "F13",
+      "source_id": "S3",
+      "metric": "brent_crude",
+      "value": "95.34",
+      "numeric_value": 95.34,
+      "unit": "USD/bbl",
+      "date": "2026-11-26",
+      "basis": "futures",
+      "location_or_grade": "",
+      "statement": "Brent crude oil futures rose to $95.34 per barrel on 26 November 2026.",
+      "quote": "Brent crude oil futures rose 0.77% to $95.34 per barrel on Thursday",
+      "kind": "reported"
+    },
+    {
+      "id": "F14",
+      "source_id": "S8",
+      "metric": "brent_crude",
+      "value": "92.10",
+      "numeric_value": 92.1,
+      "unit": "USD/bbl",
+      "date": "2026-12-04",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "Brent crude oil futures fell to $92.10 a barrel in early trade on 4 December 2026.",
+      "quote": "Brent crude oil futures fell to $92.10 a barrel in early trade on 4 December 2026",
+      "kind": "reported"
+    },
+    {
+      "id": "F15",
+      "source_id": "S5",
+      "metric": "brent_crude",
+      "value": "92.98",
+      "numeric_value": 92.98,
+      "unit": "USD/bbl",
+      "date": "2026-12-07",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "Brent crude oil prices surged to $92.98 per barrel.",
+      "quote": "Brent crude oil prices surged 1.47% to $92.98 per barrel",
+      "kind": "reported"
+    },
+    {
+      "id": "F16",
+      "source_id": "S7",
+      "metric": "brent_crude",
+      "value": "93.29",
+      "numeric_value": 93.29,
+      "unit": "USD/bbl",
+      "date": "2026-12-07",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "Brent crude futures climbed above $93 a barrel, reaching $93.29 a barrel at 2:25 p.m. IST on 7 December 2026.",
+      "quote": "Brent was up 1.8% at $93.29 a barrel at 2:25 p.m. IST, Reuters reported.",
+      "kind": "reported"
+    },
+    {
+      "id": "F17",
+      "source_id": "S1",
+      "metric": "brent_crude",
+      "value": "92.33",
+      "numeric_value": 92.33,
+      "unit": "USD/bbl",
+      "date": "unknown",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "Brent crude futures were trading at around USD 92.33 per barrel on Wednesday.",
+      "quote": "Brent crude futures were trading at around USD 92.33 per barrel on Wednesday",
+      "kind": "reported"
+    },
+    {
+      "id": "F18",
+      "source_id": "S2",
+      "metric": "wti_crude",
+      "value": "83.67",
+      "numeric_value": 83.67,
+      "unit": "USD/bbl",
+      "date": "2026-11-17",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "WTI Crude Oil traded at $83.67 per barrel.",
+      "quote": "WTI Crude Oil traded at $83.67 per barrel, down 0.94%",
+      "kind": "reported"
+    },
+    {
+      "id": "F19",
+      "source_id": "S8",
+      "metric": "wti_crude",
+      "value": "83.58",
+      "numeric_value": 83.58,
+      "unit": "USD/bbl",
+      "date": "2026-12-04",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "US West Texas Intermediate traded at $83.58 a barrel after a 3% decline in the previous session.",
+      "quote": "US West Texas Intermediate, or WTI, traded at $83.58 a barrel after a 3% decline in the previous session",
+      "kind": "reported"
+    },
+    {
+      "id": "F20",
+      "source_id": "S7",
+      "metric": "wti_crude",
+      "value": "84.67",
+      "numeric_value": 84.67,
+      "unit": "USD/bbl",
+      "date": "2026-12-07",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "West Texas Intermediate (WTI) crude rose 1.8% to $84.67 a barrel at the same time as Brent on 7 December 2026.",
+      "quote": "US West Texas Intermediate, or WTI, also rose 1.8% to $84.67 a barrel at the same time.",
+      "kind": "reported"
+    },
+    {
+      "id": "F21",
+      "source_id": "S7",
+      "metric": "import_parity",
+      "value": "19%",
+      "numeric_value": 19.0,
+      "unit": "%",
+      "date": "2026-12-07",
+      "basis": "reported",
+      "location_or_grade": "",
+      "statement": "Oil shipments through key Middle Eastern chokepoints rose 19% in the third quarter of 2026 compared to the second quarter.",
+      "quote": "oil shipments through key Middle Eastern chokepoints rose 19% in the third quarter of 2026 from the second, when flows were severely constrained.",
+      "kind": "reported"
+    },
+    {
+      "id": "F22",
+      "source_id": "S5",
+      "metric": "rbi_policy",
+      "value": "6%",
+      "numeric_value": 6.0,
+      "unit": "%",
+      "date": "2026-12-07",
+      "basis": "repo rate",
+      "location_or_grade": "",
+      "statement": "The RBI raised its benchmark repo rate to 6%.",
+      "quote": "The RBI raised its benchmark repo rate by 50 basis points to 6%",
+      "kind": "reported"
+    },
+    {
+      "id": "F23",
+      "source_id": "S3",
+      "metric": "dollar_index",
+      "value": "103.79",
+      "numeric_value": 103.79,
+      "unit": "index",
+      "date": "2026-11-26",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "The dollar index rose to 103.79 on 26 November 2026.",
+      "quote": "The dollar index, which measures the strength of the American currency against a basket of six major currencies, rose 0.17% to 103.79 in early trade",
+      "kind": "reported"
+    },
+    {
+      "id": "F24",
+      "source_id": "S8",
+      "metric": "us_crude_inventories",
+      "value": "3.3 million barrels",
+      "numeric_value": 3.3,
+      "unit": "barrels",
+      "date": "2026-11-27",
+      "basis": "reported",
+      "location_or_grade": "",
+      "statement": "US commercial crude inventories increased by 3.3 million barrels to 422.2 million barrels in the week ended 27 November.",
+      "quote": "US commercial crude inventories increased by 3.3 million barrels to 422.2 million barrels in the week ended 27 November",
+      "kind": "reported"
+    },
+    {
+      "id": "F25",
+      "source_id": "S8",
+      "metric": "us_gasoline_inventories",
+      "value": "1.1 million barrels",
+      "numeric_value": 1.1,
+      "unit": "barrels",
+      "date": "2026-11-27",
+      "basis": "reported",
+      "location_or_grade": "",
+      "statement": "Gasoline stocks also rose by 1.1 million barrels.",
+      "quote": "Gasoline stocks also rose by 1.1 million barrels",
+      "kind": "reported"
+    },
+    {
+      "id": "F26",
+      "source_id": "S8",
+      "metric": "gulf_exports",
+      "value": "80%",
+      "numeric_value": 80.0,
+      "unit": "%",
+      "date": "2026-12-04",
+      "basis": "reported",
+      "location_or_grade": "",
+      "statement": "Shipments of crude, condensate and refined products from the Gulf remained above 80% of pre-war levels in November.",
+      "quote": "shipments of crude, condensate and refined products from the Gulf remained above 80% of pre-war levels in November",
+      "kind": "reported"
+    },
+    {
+      "id": "F27",
+      "source_id": "S8",
+      "metric": "india_crude_import_dependence",
+      "value": "88%",
+      "numeric_value": 88.0,
+      "unit": "%",
+      "date": "2026-12-04",
+      "basis": "reported",
+      "location_or_grade": "",
+      "statement": "India’s crude oil import dependence has been around 88% in recent financial years.",
+      "quote": "India’s crude oil import dependence has been around 88% in recent financial years",
+      "kind": "reported"
+    },
+    {
+      "id": "F28",
+      "source_id": "S5",
+      "metric": "dollar_index",
+      "value": "105.01",
+      "numeric_value": 105.01,
+      "unit": "index",
+      "date": "2026-12-07",
+      "basis": "spot",
+      "location_or_grade": "",
+      "statement": "The dollar index gained to 105.01.",
+      "quote": "the dollar index gained 0.10% to 105.01",
+      "kind": "reported"
+    }
+  ],
+  "conflicts": [
+    {
+      "metric": "brent_crude",
+      "unit": "USD/bbl",
+      "description": "5 sources (equentis.com, freepressjournal.in, in.investing.com, zeebiz.com) report differing brent_crude (spot) values from 91.58 to 93.29 USD/bbl (1.9% spread).",
+      "fact_ids": [
+        "F12",
+        "F14",
+        "F15",
+        "F16",
+        "F17"
+      ]
+    }
+  ],
+  "analysis_narrative": {
+    "title": "USD/INR near 92‑94 and Brent around $92‑93 shape bitumen import cost outlook",
+    "answer": "The rupee is trading near 92‑94 per dollar and Brent crude hovers around $92‑93, keeping landed bitumen costs relatively stable but sensitive to any USD/INR swing or crude price move [F3][F4][F8][F10][F11][F12][F13][F14][F15][F16].",
+    "price_direction": "Mixed",
+    "demand_direction": "Unclear",
+    "key_findings": [
+      {
+        "headline": "USD/INR steadies around low‑90s after recent volatility",
+        "detail": "Spot rates moved from 93.703 to 92.40 and interbank reference sits at 92.67, with forecasts pointing to 92‑93 support/resistance [F3][F4][F5][F6][F7][F10][F11].",
+        "fact_ids": [
+          "F3",
+          "F4",
+          "F5",
+          "F6",
+          "F7",
+          "F10",
+          "F11"
+        ]
+      },
+      {
+        "headline": "Brent crude price clusters near $92‑93 per barrel",
+        "detail": "Recent reports show Brent at $91.58, $92.10, $92.98, $93.29 and around $92.33, indicating a narrow band despite source spread [F12][F14][F15][F16][F17].",
+        "fact_ids": [
+          "F12",
+          "F14",
+          "F15",
+          "F16",
+          "F17"
+        ]
+      },
+      {
+        "headline": "High import dependence amplifies cost sensitivity",
+        "detail": "India’s crude import dependence remains about 88%, meaning USD/INR and Brent moves directly affect bitumen import parity [F27].",
+        "fact_ids": [
+          "F27"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "section_id": "usd-inr",
+        "heading": "USD/INR hovering near 92‑94 raises import cost volatility",
+        "takeaway": "A rupee near 92‑94 per dollar keeps landed bitumen costs stable but leaves little buffer for further depreciation.",
+        "narrative": "Spot rates on 17 November were 93.703 and slipped to 92.40 on 26 November, while the interbank reference on 6 December was 92.67. Forecasts place immediate support at 92 and resistance near 92.60‑93, suggesting a tight range that could tighten cost forecasts for bitumen imports [F3][F4][F5][F6][F7][F10].",
+        "fact_ids": [
+          "F3",
+          "F4",
+          "F5",
+          "F6",
+          "F7",
+          "F10"
+        ]
+      },
+      {
+        "section_id": "crude",
+        "heading": "Brent crude stabilising around $92‑93 limits feedstock price swings",
+        "takeaway": "Brent’s narrow band curtails major feedstock cost swings for bitumen producers.",
+        "narrative": "Brent prices reported from 91.58 to 93.29 across five sources show a limited spread, with the latest spot at $92.10 and futures at $95.34 on 26 November, then back to $92.98 and $93.29 on 7 December, indicating modest upward pressure but overall stability [F12][F13][F14][F15][F16][F17].",
+        "fact_ids": [
+          "F12",
+          "F13",
+          "F14",
+          "F15",
+          "F16",
+          "F17"
+        ]
+      }
+    ],
+    "process_notes": [
+      {
+        "step": "usd_inr_fx",
+        "summary": "USD/INR moves between 92 and 94 set the conversion factor for imported crude and bitumen costs [F3][F4][F10][F11].",
+        "fact_ids": [
+          "F3",
+          "F4",
+          "F10",
+          "F11"
+        ]
+      },
+      {
+        "step": "crude_feedstock",
+        "summary": "Brent price around $92‑93 defines the baseline feedstock cost for bitumen production [F12][F14][F15][F16].",
+        "fact_ids": [
+          "F12",
+          "F14",
+          "F15",
+          "F16"
+        ]
+      },
+      {
+        "step": "import_refinery_cost",
+        "summary": "India’s 88% crude import dependence means FX and Brent shifts directly affect landed bitumen parity [F27].",
+        "fact_ids": [
+          "F27"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "case": "Bear",
+        "direction": "Rising",
+        "conditions": "If USD/INR breaks above 96 and Brent falls below $91, landed bitumen costs rise sharply due to weaker rupee and lower feedstock price offsetting cost savings [F2][F12].",
+        "price_range": "Not found",
+        "fact_ids": [
+          "F2",
+          "F12"
+        ]
+      },
+      {
+        "case": "Base",
+        "direction": "Steady",
+        "conditions": "If USD/INR stays within 92‑94 and Brent remains in the $92‑93 band, bitumen import costs stay relatively flat over the next month [F3][F4][F10][F12][F14][F15].",
+        "price_range": "Not found",
+        "fact_ids": [
+          "F3",
+          "F4",
+          "F10",
+          "F12",
+          "F14",
+          "F15"
+        ]
+      },
+      {
+        "case": "Bull",
+        "direction": "Falling",
+        "conditions": "If rupee strengthens below 90 and Brent climbs above $95, landed costs could fall as a stronger rupee offsets higher crude prices [F1][F13].",
+        "price_range": "Not found",
+        "fact_ids": [
+          "F1",
+          "F13"
+        ]
+      }
+    ],
+    "recommendations": [],
+    "watch_items": [
+      {
+        "date": "2026-12-07",
+        "event": "RBI repo rate hike to 6%",
+        "why_it_matters": "Higher rates may support rupee strength, moderating import cost pressure [F22].",
+        "fact_ids": [
+          "F22"
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "event": "Dollar index rises to 105.01",
+        "why_it_matters": "A stronger dollar can push USD/INR higher, raising landed costs [F28].",
+        "fact_ids": [
+          "F28"
+        ]
+      },
+      {
+        "date": "2026-11-26",
+        "event": "USD/INR support level at 92 identified",
+        "why_it_matters": "Testing this support could signal near‑term cost stability or breakout risk [F5].",
+        "fact_ids": [
+          "F5"
+        ]
+      }
+    ],
+    "invalidation_triggers": [
+      "USD/INR moves outside 90‑96 range",
+      "Brent price deviates beyond $90‑$95",
+      "Significant change in RBI policy"
+    ],
+    "additional_gaps": [
+      "No current Indian bitumen price data to quantify cost impact",
+      "No explicit demand metrics for road construction or bitumen consumption"
+    ]
+  },
+  "report": {
+    "title": "USD/INR near 92-94 and Brent around $92-93 shape bitumen import cost outlook",
+    "question": "How are US dollar (USD/INR) movements and crude oil prices affecting Indian bitumen prices and demand over the next 1M?",
+    "horizon": "1M",
+    "generated_at": "2026-12-10T06:56:57.813111+00:00",
+    "answer": "The rupee is trading near 92-94 per dollar and Brent crude hovers around $92-93, keeping landed bitumen costs relatively stable but sensitive to any USD/INR swing or crude price move [2][3][6][4][5][8][7].",
+    "price_direction": "Mixed",
+    "demand_direction": "Unclear",
+    "confidence": {
+      "level": "Medium",
+      "reason": "Medium: 7 independent sources, 6 recent, 1 metric disagreement, no reported Indian bitumen price",
+      "independent_sources": 7,
+      "recent_sources": 6,
+      "disagreement_count": 1
+    },
+    "key_findings": [
+      {
+        "headline": "USD/INR steadies around low-90s after recent volatility",
+        "detail": "Spot rates moved from 93.703 to 92.40 and interbank reference sits at 92.67, with forecasts pointing to 92-93 support/resistance [2][3][4][5].",
+        "source_ids": [
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "fact_ids": [
+          "F3",
+          "F4",
+          "F5",
+          "F6",
+          "F7",
+          "F10",
+          "F11"
+        ]
+      },
+      {
+        "headline": "Brent crude price clusters near $92-93 per barrel",
+        "detail": "Recent reports show Brent at $91.58, $92.10, $92.98, $93.29 and around $92.33, indicating a narrow band despite source spread [2][8][5][7][1].",
+        "source_ids": [
+          "S2",
+          "S8",
+          "S5",
+          "S7",
+          "S1"
+        ],
+        "fact_ids": [
+          "F12",
+          "F14",
+          "F15",
+          "F16",
+          "F17"
+        ]
+      },
+      {
+        "headline": "High import dependence amplifies cost sensitivity",
+        "detail": "India’s crude import dependence remains about 88%, meaning USD/INR and Brent moves directly affect bitumen import parity [8].",
+        "source_ids": [
+          "S8"
+        ],
+        "fact_ids": [
+          "F27"
+        ]
+      }
+    ],
+    "key_numbers": [
+      {
+        "value": "92.89",
+        "unit": "INR/USD",
+        "label": "USD / INR exchange rate (spot)",
+        "as_of": "2026-12-07",
+        "source_ids": [
+          "S5"
+        ],
+        "fact_id": "F11",
+        "kind": "reported",
+        "forecast_source": ""
+      },
+      {
+        "value": "92.33",
+        "unit": "USD/bbl",
+        "label": "Brent crude benchmark (spot)",
+        "as_of": "unknown",
+        "source_ids": [
+          "S1"
+        ],
+        "fact_id": "F17",
+        "kind": "reported",
+        "forecast_source": ""
+      },
+      {
+        "value": "84.67",
+        "unit": "USD/bbl",
+        "label": "WTI crude benchmark (spot)",
+        "as_of": "2026-12-07",
+        "source_ids": [
+          "S7"
+        ],
+        "fact_id": "F20",
+        "kind": "reported",
+        "forecast_source": ""
+      },
+      {
+        "value": "6%",
+        "unit": "%",
+        "label": "RBI policy move (repo rate)",
+        "as_of": "2026-12-07",
+        "source_ids": [
+          "S5"
+        ],
+        "fact_id": "F22",
+        "kind": "reported",
+        "forecast_source": ""
+      }
+    ],
+    "sections": [
+      {
+        "id": "how-it-connects",
+        "heading": "How dollar and crude shifts transmit into Indian bitumen costs",
+        "takeaway": "Import parity and PSU gate pricing transmit USD/INR and crude moves to road EPC margins.",
+        "blocks": [
+          {
+            "type": "process",
+            "title": "Macro-to-Indian-Bitumen Transmission Chain",
+            "unit": "",
+            "as_of": "2026-12-10",
+            "source_ids": [
+              "S5",
+              "S2",
+              "S8",
+              "S7",
+              "S3",
+              "S4"
+            ],
+            "fact_ids": [
+              "F15",
+              "F12",
+              "F14",
+              "F16",
+              "F11",
+              "F3",
+              "F4",
+              "F10",
+              "F21",
+              "F27"
+            ],
+            "data": {
+              "steps": [
+                {
+                  "step": "crude_feedstock",
+                  "title": "Crude & feedstock",
+                  "figure": "92.98 USD/bbl",
+                  "kind": "reported",
+                  "note": "Brent price around $92-93 defines the baseline feedstock cost for bitumen production [2][8][5][7].",
+                  "source_ids": [
+                    "S5",
+                    "S2",
+                    "S8",
+                    "S7"
+                  ]
+                },
+                {
+                  "step": "usd_inr_fx",
+                  "title": "USD / INR exchange rate",
+                  "figure": "92.89 INR/USD",
+                  "kind": "reported",
+                  "note": "USD/INR moves between 92 and 94 set the conversion factor for imported crude and bitumen costs [2][3][4][5].",
+                  "source_ids": [
+                    "S5",
+                    "S2",
+                    "S3",
+                    "S4"
+                  ]
+                },
+                {
+                  "step": "import_refinery_cost",
+                  "title": "Import & refinery cost",
+                  "figure": "19%",
+                  "kind": "reported",
+                  "note": "India’s 88% crude import dependence means FX and Brent shifts directly affect landed bitumen parity [8].",
+                  "source_ids": [
+                    "S7",
+                    "S8"
+                  ]
+                },
+                {
+                  "step": "indian_bitumen_price",
+                  "title": "Indian bitumen price",
+                  "figure": "Not found",
+                  "kind": "none",
+                  "note": "No direct figure reported in retrieved sources.",
+                  "source_ids": []
+                },
+                {
+                  "step": "road_demand",
+                  "title": "Road paving demand",
+                  "figure": "Not found",
+                  "kind": "none",
+                  "note": "No direct figure reported in retrieved sources.",
+                  "source_ids": []
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "usd-inr",
+        "heading": "USD/INR hovering near 92‑94 raises import cost volatility",
+        "takeaway": "A rupee near 92‑94 per dollar keeps landed bitumen costs stable but leaves little buffer for further depreciation.",
+        "blocks": [
+          {
+            "type": "line",
+            "title": "USD/INR fell from 93.703 to 92.89 INR/USD",
+            "unit": "INR/USD",
+            "as_of": "2026-12-07",
+            "source_ids": [
+              "S2",
+              "S3",
+              "S5"
+            ],
+            "fact_ids": [
+              "F3",
+              "F4",
+              "F11"
+            ],
+            "data": {
+              "basis": "spot",
+              "points": [
+                {
+                  "date": "2026-11-17",
+                  "value": 93.703,
+                  "label": "93.703",
+                  "kind": "reported",
+                  "source_id": "S2",
+                  "fact_id": "F3"
+                },
+                {
+                  "date": "2026-11-26",
+                  "value": 92.4,
+                  "label": "92.40",
+                  "kind": "reported",
+                  "source_id": "S3",
+                  "fact_id": "F4"
+                },
+                {
+                  "date": "2026-12-07",
+                  "value": 92.89,
+                  "label": "92.89",
+                  "kind": "reported",
+                  "source_id": "S5",
+                  "fact_id": "F11"
+                }
+              ],
+              "delta": -0.813,
+              "pct_change": -0.87
+            }
+          },
+          {
+            "type": "text",
+            "title": "USD/INR hovering near 92‑94 raises import cost volatility",
+            "unit": "",
+            "as_of": "2026-12-10",
+            "source_ids": [
+              "S2",
+              "S3",
+              "S4"
+            ],
+            "fact_ids": [
+              "F3",
+              "F4",
+              "F5",
+              "F6",
+              "F7",
+              "F10"
+            ],
+            "data": {
+              "paragraphs": [
+                "Spot rates on 17 November were 93.703 and slipped to 92.40 on 26 November, while the interbank reference on 6 December was 92.67. Forecasts place immediate support at 92 and resistance near 92.60-93, suggesting a tight range that could tighten cost forecasts for bitumen imports [2][3][4]."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "crude",
+        "heading": "Brent crude stabilising around $92‑93 limits feedstock price swings",
+        "takeaway": "Brent’s narrow band curtails major feedstock cost swings for bitumen producers.",
+        "blocks": [
+          {
+            "type": "bar",
+            "title": "Crude & fuel benchmarks benchmarks range from 83.58 to 95.34 USD/bbl",
+            "unit": "USD/bbl",
+            "as_of": "2026-12-07",
+            "source_ids": [
+              "S3",
+              "S7",
+              "S5",
+              "S1",
+              "S8",
+              "S2"
+            ],
+            "fact_ids": [
+              "F13",
+              "F16",
+              "F15",
+              "F17",
+              "F14",
+              "F12",
+              "F20",
+              "F18",
+              "F19"
+            ],
+            "data": {
+              "bars": [
+                {
+                  "label": "BRENT CRUDE (futures, 2026-11-26)",
+                  "value": 95.34,
+                  "display_value": "95.34",
+                  "kind": "reported",
+                  "source_label": "kotakneo.com",
+                  "source_id": "S3",
+                  "fact_id": "F13",
+                  "highlight": true
+                },
+                {
+                  "label": "BRENT CRUDE (spot, 2026-12-07)",
+                  "value": 93.29,
+                  "display_value": "93.29",
+                  "kind": "reported",
+                  "source_label": "equentis.com",
+                  "source_id": "S7",
+                  "fact_id": "F16",
+                  "highlight": false
+                },
+                {
+                  "label": "BRENT CRUDE (spot, 2026-12-07) - freepressjournal.in",
+                  "value": 92.98,
+                  "display_value": "92.98",
+                  "kind": "reported",
+                  "source_label": "freepressjournal.in",
+                  "source_id": "S5",
+                  "fact_id": "F15",
+                  "highlight": false
+                },
+                {
+                  "label": "BRENT CRUDE (spot, unknown)",
+                  "value": 92.33,
+                  "display_value": "92.33",
+                  "kind": "reported",
+                  "source_label": "zeebiz.com",
+                  "source_id": "S1",
+                  "fact_id": "F17",
+                  "highlight": false
+                },
+                {
+                  "label": "BRENT CRUDE (spot, 2026-12-04)",
+                  "value": 92.1,
+                  "display_value": "92.10",
+                  "kind": "reported",
+                  "source_label": "equentis.com",
+                  "source_id": "S8",
+                  "fact_id": "F14",
+                  "highlight": false
+                },
+                {
+                  "label": "BRENT CRUDE (spot, 2026-11-17)",
+                  "value": 91.58,
+                  "display_value": "91.58",
+                  "kind": "reported",
+                  "source_label": "in.investing.com",
+                  "source_id": "S2",
+                  "fact_id": "F12",
+                  "highlight": false
+                }
+              ],
+              "spread": 11.76
+            }
+          },
+          {
+            "type": "text",
+            "title": "Brent crude stabilising around $92‑93 limits feedstock price swings",
+            "unit": "",
+            "as_of": "2026-12-10",
+            "source_ids": [
+              "S2",
+              "S3",
+              "S8",
+              "S5",
+              "S7",
+              "S1"
+            ],
+            "fact_ids": [
+              "F12",
+              "F13",
+              "F14",
+              "F15",
+              "F16",
+              "F17"
+            ],
+            "data": {
+              "paragraphs": [
+                "Brent prices reported from 91.58 to 93.29 across five sources show a limited spread, with the latest spot at $92.10 and futures at $95.34 on 26 November, then back to $92.98 and $93.29 on 7 December, indicating modest upward pressure but overall stability [2][3][8][5][7][1]."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "scenarios",
+        "heading": "1M price and demand scenarios",
+        "takeaway": "Conditional paths tied to rupee stability, Brent direction, and PSU revision cadence.",
+        "blocks": [
+          {
+            "type": "comparison",
+            "title": "Bear, Base and Bull paths (1M horizon)",
+            "unit": "",
+            "as_of": "2026-12-10",
+            "source_ids": [
+              "S6",
+              "S2",
+              "S3",
+              "S4",
+              "S8",
+              "S5"
+            ],
+            "fact_ids": [
+              "F2",
+              "F12",
+              "F3",
+              "F4",
+              "F10",
+              "F14",
+              "F15",
+              "F1",
+              "F13"
+            ],
+            "data": {
+              "scenarios": [
+                {
+                  "case": "Bear",
+                  "direction": "Rising",
+                  "conditions": "If USD/INR breaks above 96 and Brent falls below $91, landed bitumen costs rise sharply due to weaker rupee and lower feedstock price offsetting cost savings [6][2].",
+                  "price_range": "Not found"
+                },
+                {
+                  "case": "Base",
+                  "direction": "Steady",
+                  "conditions": "If USD/INR stays within 92-94 and Brent remains in the $92-93 band, bitumen import costs stay relatively flat over the next month [2][3][4][8][5].",
+                  "price_range": "Not found"
+                },
+                {
+                  "case": "Bull",
+                  "direction": "Falling",
+                  "conditions": "If rupee strengthens below 90 and Brent climbs above $95, landed costs could fall as a stronger rupee offsets higher crude prices [6][3].",
+                  "price_range": "Not found"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "what-to-watch",
+        "heading": "Key dates and view-changing triggers to watch",
+        "takeaway": "Monitor RBI FX actions, Brent support/resistance, and PSU 1st/16th circulars.",
+        "blocks": [
+          {
+            "type": "timeline",
+            "title": "Upcoming catalysts and dated signposts",
+            "unit": "",
+            "as_of": "2026-12-10",
+            "source_ids": [
+              "S5",
+              "S3"
+            ],
+            "fact_ids": [
+              "F22",
+              "F28",
+              "F5"
+            ],
+            "data": {
+              "events": [
+                {
+                  "date": "2026-12-07",
+                  "event": "RBI repo rate hike to 6%",
+                  "detail": "Higher rates may support rupee strength, moderating import cost pressure [5]."
+                },
+                {
+                  "date": "2026-12-07",
+                  "event": "Dollar index rises to 105.01",
+                  "detail": "A stronger dollar can push USD/INR higher, raising landed costs [5]."
+                },
+                {
+                  "date": "2026-11-26",
+                  "event": "USD/INR support level at 92 identified",
+                  "detail": "Testing this support could signal near-term cost stability or breakout risk [3]."
+                }
+              ]
+            }
+          },
+          {
+            "type": "callout",
+            "title": "What would change this view",
+            "unit": "",
+            "as_of": "2026-12-10",
+            "source_ids": [
+              "S5",
+              "S3"
+            ],
+            "fact_ids": [],
+            "data": {
+              "items": [
+                "USD/INR moves outside 90-96 range",
+                "Brent price deviates beyond $90-$95",
+                "Significant change in RBI policy"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "recommendations": [],
+    "gaps": [
+      "No current Indian bitumen price data to quantify cost impact",
+      "No explicit demand metrics for road construction or bitumen consumption",
+      "No dated Indian bitumen spot or PSU depot prices were found in the retrieved sources; bitumen price is not estimated from crude.",
+      "Sources disagree: 5 sources (equentis.com, freepressjournal.in, in.investing.com, zeebiz.com) report differing brent_crude (spot) values from 91.58 to 93.29 USD/bbl (1.9% spread)."
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Crude oil prices crash over 10% in a week! Brent hits 10-week low - What does it mean for India?",
+        "publisher": "zeebiz.com",
+        "url": "https://www.zeebiz.com/market-news/news-crude-oil-prices-crash-over-10-in-a-week-brent-hits-10-week-low-what-does-it-mean-for-india-405397/amp",
+        "published_at": "unknown",
+        "accessed_at": "2026-12-10T06:55:36.019893+00:00"
+      },
+      {
+        "id": "S2",
+        "title": "Indian Stocks Open Higher as Rupee Strengthens and Oil Prices Ease By Investing.com",
+        "publisher": "in.investing.com",
+        "url": "https://in.investing.com/news/stock-market-news/indian-stocks-open-higher-as-rupee-strengthens-and-oil-prices-e-5708593",
+        "published_at": "2026-11-17",
+        "accessed_at": "2026-12-10T06:55:36.019893+00:00"
+      },
+      {
+        "id": "S3",
+        "title": "USD INR Rate: Rupee Falls 20 Paise to 92.40 Against US Dollar as Crude Oil Prices Rise and Tariff Concerns Mount",
+        "publisher": "kotakneo.com",
+        "url": "https://www.kotakneo.com/news/global-markets/usd-inr-exchange-rate-rupee-falls-against-us-dollar-crude-oil-prices-tariff-concerns",
+        "published_at": "2026-11-26",
+        "accessed_at": "2026-12-10T06:55:36.019893+00:00"
+      },
+      {
+        "id": "S4",
+        "title": "USD to INR Today - Good Returnz",
+        "publisher": "goodreturnz.com",
+        "url": "https://goodreturnz.com/usd-to-inr",
+        "published_at": "2026-12-06",
+        "accessed_at": "2026-12-10T06:55:38.021080+00:00"
+      },
+      {
+        "id": "S5",
+        "title": "Rupee Strengthens To 92.89 Against US Dollar, Can RBI’s Rate Hike Sustain The Recovery Amid Rising Oil Prices?",
+        "publisher": "freepressjournal.in",
+        "url": "https://www.freepressjournal.in/business/rupee-strengthens-to-9289-against-us-dollar-can-rbis-rate-hike-sustain-the-recovery-amid-rising-oil-prices",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-10T06:55:38.021080+00:00"
+      },
+      {
+        "id": "S6",
+        "title": "US Dollar (USD) to Indian Rupee (INR) Exchange Rates for December 3, 2026",
+        "publisher": "exchange-rates.org",
+        "url": "https://www.exchange-rates.org/exchange-rate-history/usd-inr-2026-12-03",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-10T06:55:38.021080+00:00"
+      },
+      {
+        "id": "S7",
+        "title": "Crude Oil Prices Rise as Brent Tops $93 on Middle East Tensions. What Lies Ahead? - Best Stock Market Blogs & Investment Insights | Equentis",
+        "publisher": "equentis.com",
+        "url": "https://www.equentis.com/blog/crude-oil-prices-rise-as-brent-tops-93-on-middle-east-tensions-what-lies-ahead",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-10T06:55:38.297177+00:00"
+      },
+      {
+        "id": "S8",
+        "title": "Brent Crude Oil Price Falls Below $93: What’s Driving the Decline? - Best Stock Market Blogs & Investment Insights | Equentis",
+        "publisher": "equentis.com",
+        "url": "https://www.equentis.com/blog/brent-crude-oil-price-falls-below-93-whats-driving-the-decline",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-10T06:55:38.297177+00:00"
+      }
+    ]
+  },
+  "completed_at": "2026-12-10T06:56:57.815221+00:00"
+}

@@ -1,4 +1,4 @@
-from typing import Literal
+from typing import Any, Literal
 from pydantic import BaseModel, Field
 
 
@@ -15,25 +15,11 @@ class EvidenceItem(BaseModel):
 
 
 class MacroPricingNewsItem(BaseModel):
-    headline: str = Field(
-        description="Concise, publication-grade analytical headline describing the USD/INR, petroleum, or Indian bitumen pricing development."
-    )
-    driver_category: str = Field(
-        description=(
-            "Primary macro/pricing driver category (e.g., 'USD/INR Exchange Rate', 'Crude Oil & Brent Benchmark', "
-            "'HSFO / Feedstock Crack', 'PSU Fortnightly Bitumen Revision', 'Import Parity & Landed Cost', "
-            "'Downstream Highway & Paving Demand')."
-        )
-    )
-    what: str = Field(
-        description="WHAT: Rigorous factual account (2-4 sentences) of the FX move, crude/HSFO price shift, PSU revision, or policy/import event observed in the source, citing exact numbers, currencies, and dates where available."
-    )
-    how: str = Field(
-        description="HOW: Macroeconomic and refining transmission mechanism (2-4 sentences) explaining how the FX or petroleum movement affects Indian bitumen import-parity cost (INR/MT), PSU refinery gate pricing (1st/16th revisions), bulk-vs-drum economics, or EPC contractor procurement."
-    )
-    future_impact: str = Field(
-        description="FUTURE IMPACT: Forward-looking analysis (2-4 sentences) of the 1M-3M implications for Indian bitumen demand, domestic refinery vs import share, and VG-10/VG-30/VG-40 commodity pricing dynamics, noting key enabling conditions or risks."
-    )
+    headline: str
+    driver_category: str
+    what: str
+    how: str
+    future_impact: str
     demand_signal: Literal["positive", "negative", "mixed", "unclear"]
     price_signal: Literal["bullish", "bearish", "mixed", "unclear"]
     source_url: str
@@ -43,79 +29,266 @@ class MacroPricingNewsItem(BaseModel):
 
 class FxPetroleumResearchBrief(BaseModel):
     topic: str = "usd_inr_petroleum_indian_bitumen"
-    executive_summary: str = Field(
-        description="Formal research abstract (1-2 cohesive paragraphs, ~130-190 words) summarizing current USD/INR exchange rate dynamics, crude oil and petroleum feedstock pricing, and their transmission into Indian bitumen demand, import parity, and PSU/spot prices."
-    )
-    usd_inr_snapshot: str = Field(
-        description="Concise empirical summary (2-3 sentences) of observed USD/INR exchange rate levels, recent rupee trend, and RBI/FX drivers strictly present in the retrieved evidence; explicitly state if exact spot quotes are absent."
-    )
-    petroleum_benchmark_snapshot: str = Field(
-        description="Concise empirical summary (2-3 sentences) of observed Brent/WTI crude, Indian crude basket, HSFO/fuel oil, or FOB bitumen benchmarks strictly present in the retrieved evidence; explicitly state if missing."
-    )
-    what_summary: str = Field(
-        description="Comprehensive synthesis (1-2 detailed paragraphs) of WHAT is occurring across USD/INR currency movements, global/Indian petroleum pricing, and domestic PSU or imported bitumen revisions based strictly on dated evidence."
-    )
-    how_summary: str = Field(
-        description="Deep analytical explanation (1-2 detailed paragraphs) of HOW dollar strength/weakness and crude/HSFO pricing transmit into India's bitumen market—covering IOC/BPCL/HPCL fortnightly pricing formulas, import-parity landed costs in INR/MT, working-capital financing, and road EPC contractor offtake."
-    )
-    future_impact_summary: str = Field(
-        description="Forward-looking assessment (1-2 detailed paragraphs) of the FUTURE IMPACT of FX and petroleum trajectories on Indian bitumen consumption elasticity, domestic vs import competitiveness, and commodity price volatility over the target horizon."
-    )
-    news_items: list[MacroPricingNewsItem] = Field(
-        default_factory=list,
-        description="Structured analytical briefs for each distinct FX, petroleum, or Indian bitumen pricing development found in the evidence.",
-    )
+    executive_summary: str
+    usd_inr_snapshot: str
+    petroleum_benchmark_snapshot: str
+    what_summary: str
+    how_summary: str
+    future_impact_summary: str
+    news_items: list[MacroPricingNewsItem] = Field(default_factory=list)
     evidence: list[EvidenceItem] = Field(default_factory=list)
-    data_gaps: list[str] = Field(
-        default_factory=list,
-        description="Explicit inventory of missing FX/crude/bitumen price quotes, undated circulars excluded from directional inference, or unverified revision figures.",
-    )
+    data_gaps: list[str] = Field(default_factory=list)
 
 
 class CommodityImpactOutlook(BaseModel):
     horizon: Literal["1M", "3M"]
     demand_bias: Literal["increasing", "decreasing", "mixed", "unclear"]
-    demand_outlook_summary: str = Field(
-        description="Institutional-grade analysis (1-2 paragraphs) of how USD/INR volatility and petroleum/crude price moves affect aggregate Indian bitumen paving demand, pre-monsoon/post-monsoon stocking, and EPC execution pace."
-    )
-    demand_mechanisms: list[str] = Field(
-        default_factory=list,
-        description="3-5 concrete, distinct demand transmission channels linking USD/INR and petroleum pricing to Indian bitumen consumption.",
-    )
+    demand_outlook_summary: str
+    demand_mechanisms: list[str] = Field(default_factory=list)
     commodity_price_bias: Literal["bullish", "bearish", "mixed", "unclear"]
-    commodity_price_what: str = Field(
-        description="WHAT (Observed FX, Crude & Bitumen Price Baseline): Detailed account of observed USD/INR rate, Brent/HSFO benchmarks, and Indian bitumen prices (VG-10, VG-30, VG-40; bulk vs packed drum; PSU revisions) strictly present in the evidence; explicitly note missing benchmarks without fabricating figures."
-    )
-    commodity_price_how: str = Field(
-        description="HOW (Dollar & Petroleum-to-Bitumen Price Transmission): Analytical explanation of how USD/INR exchange-rate pass-through, crude/HSFO crack spreads, ocean freight in USD, and PSU 1st/16th fortnightly revision lags transmit into Indian refinery-gate and landed bitumen commodity prices."
-    )
-    commodity_price_future_impact: str = Field(
-        description="FUTURE IMPACT (Indian Bitumen Price & Spread Trajectory): Forward-looking assessment over the chosen horizon covering outright INR/MT price direction, import-parity vs domestic PSU basis, bulk-vs-drum spreads, and FX sensitivity."
-    )
-    observed_reference_prices: list[str] = Field(
-        default_factory=list,
-        description="Only FX rates, crude/HSFO benchmarks, or bitumen prices explicitly observed in retrieved evidence with metric, unit, source, and date. Leave empty if none verified.",
-    )
-    scenario_bear: str = Field(
-        description="Detailed Bear Case (2-3 sentences) specifying crude/HSFO selloff or rupee appreciation triggers, PSU downward revisions, destocking dynamics, and Indian bitumen INR/MT direction."
-    )
-    scenario_base: str = Field(
-        description="Detailed Base Case (2-3 sentences) specifying baseline USD/INR range, range-bound crude/HSFO, steady MoRTH/NHAI paving demand, and Indian bitumen price behavior."
-    )
-    scenario_bull: str = Field(
-        description="Detailed Bull Case (2-3 sentences) specifying crude/HSFO spike or INR depreciation triggers, higher landed import-parity costs, upward PSU fortnightly revisions, and Indian bitumen price pressure."
-    )
+    commodity_price_what: str
+    commodity_price_how: str
+    commodity_price_future_impact: str
+    observed_reference_prices: list[str] = Field(default_factory=list)
+    scenario_bear: str
+    scenario_base: str
+    scenario_bull: str
     confidence: int = Field(ge=0, le=100)
-    key_catalysts: list[str] = Field(
-        default_factory=list,
-        description="3-5 specific, monitorable FX, OPEC+/crude, PSU fortnightly revision, or highway-demand catalysts over the horizon.",
-    )
-    invalidation_triggers: list[str] = Field(
-        default_factory=list,
-        description="3-5 concrete observable conditions that would invalidate the Base Case outlook.",
-    )
-    contradictions: list[str] = Field(
-        default_factory=list,
-        description="Divergences or conflicting signals between USD/INR moves, global petroleum benchmarks, domestic PSU pricing, and physical Indian paving demand.",
-    )
+    key_catalysts: list[str] = Field(default_factory=list)
+    invalidation_triggers: list[str] = Field(default_factory=list)
+    contradictions: list[str] = Field(default_factory=list)
     data_gaps: list[str] = Field(default_factory=list)
+
+
+# ---------------------------------------------------------------------------
+# Phase 4: Structured Extraction & Infographic Report Data Contract
+# ---------------------------------------------------------------------------
+
+FactKind = Literal["reported", "forecast", "opinion"]
+DirectionLabel = Literal["Rising", "Falling", "Steady", "Mixed", "Unclear"]
+BlockType = Literal[
+    "text",
+    "stat",
+    "bar",
+    "line",
+    "share",
+    "comparison",
+    "timeline",
+    "process",
+    "matrix",
+    "table",
+    "quote",
+    "callout",
+]
+
+
+class CollectedSource(BaseModel):
+    id: str
+    title: str
+    publisher: str
+    url: str
+    published_at: str = "unknown"
+    accessed_at: str
+    query_group: str = ""
+    snippet: str = ""
+    cleaned_text: str = ""
+    content_hash: str = ""
+    fetch_status: Literal["ok", "snippet_only", "blocked", "error"] = "ok"
+    error: str = ""
+
+
+class RawExtractedFact(BaseModel):
+    metric: str = Field(
+        description=(
+            "Normalized metric slug: usd_inr, brent_crude, wti_crude, indian_crude_basket, "
+            "hsfo, bitumen_vg10, bitumen_vg30, bitumen_vg40, bitumen_fob, psu_revision, "
+            "import_parity, road_demand, rbi_policy, or other."
+        )
+    )
+    value: str = Field(
+        description="Exact numeric or concise string value that appears verbatim inside `quote` (e.g. '92.97', '$93', '50 bps', '84,822', 'withdrawn')."
+    )
+    unit: str = Field(
+        default="",
+        description="Unit string such as 'INR/USD', 'USD/bbl', 'INR/MT', 'USD/MT', '%', 'bps', 'lakh MT', or empty string.",
+    )
+    date: str = Field(
+        default="unknown",
+        description="Date associated with this fact (YYYY-MM-DD if stated, or 'unknown').",
+    )
+    basis: str = Field(
+        default="",
+        description="Pricing/data basis such as 'spot', 'futures', 'closing', 'consensus', 'ex-refinery', 'FOB', 'forecast', or empty.",
+    )
+    location_or_grade: str = Field(
+        default="",
+        description="Location, benchmark, or grade such as 'VG-30 Bulk', 'IOCL Mathura', 'All-India', or empty.",
+    )
+    statement: str = Field(
+        description="Concise 1-sentence factual summary grounded strictly in the quote."
+    )
+    quote: str = Field(
+        description="Exact verbatim substring copied from the supplied source text containing `value`."
+    )
+    kind: FactKind
+
+
+class SourceFactList(BaseModel):
+    facts: list[RawExtractedFact] = Field(default_factory=list)
+
+
+class ExtractedFact(BaseModel):
+    id: str
+    source_id: str
+    metric: str
+    value: str
+    numeric_value: float | None = None
+    unit: str = ""
+    date: str = "unknown"
+    basis: str = ""
+    location_or_grade: str = ""
+    statement: str
+    quote: str
+    kind: FactKind
+
+
+class FactConflict(BaseModel):
+    metric: str
+    unit: str = ""
+    description: str
+    fact_ids: list[str] = Field(default_factory=list)
+
+
+class ConfidenceAssessment(BaseModel):
+    level: Literal["High", "Medium", "Low"]
+    reason: str
+    independent_sources: int = 0
+    recent_sources: int = 0
+    disagreement_count: int = 0
+
+
+class AnalysisFindingDraft(BaseModel):
+    headline: str = Field(description="Concise finding headline (max 12 words). State the finding, not a generic label.")
+    detail: str = Field(description="Analytical detail (max 40 words) referencing fact IDs like [F1].")
+    fact_ids: list[str] = Field(default_factory=list)
+
+
+class AnalysisSectionDraft(BaseModel):
+    section_id: Literal["usd-inr", "crude", "indian-bitumen-price", "demand"]
+    heading: str = Field(description="Headline stating the finding (never 'What', 'How', or 'Future Impact').")
+    takeaway: str = Field(description="One-sentence takeaway (max 25 words).")
+    narrative: str = Field(description="Cohesive analysis paragraph(s) citing fact IDs like [F1]. Never invent any number.")
+    fact_ids: list[str] = Field(default_factory=list)
+
+
+class ProcessStepNote(BaseModel):
+    step: Literal["crude_feedstock", "usd_inr_fx", "import_refinery_cost", "indian_bitumen_price", "road_demand"]
+    summary: str = Field(description="1 concise sentence explaining this transmission link, citing fact IDs.")
+    fact_ids: list[str] = Field(default_factory=list)
+
+
+class ScenarioNarrativeDraft(BaseModel):
+    case: Literal["Bear", "Base", "Bull"]
+    direction: DirectionLabel
+    conditions: str = Field(description="Trigger conditions and impact on Indian bitumen costs/demand in plain words, citing fact IDs.")
+    price_range: str = Field(
+        default="Not found",
+        description="Explicit price range ONLY if a source fact states a range; otherwise 'Not found'.",
+    )
+    fact_ids: list[str] = Field(default_factory=list)
+
+
+class RecommendationDraft(BaseModel):
+    action: str
+    why: str
+    fact_ids: list[str] = Field(default_factory=list)
+
+
+class WatchItemDraft(BaseModel):
+    date: str = Field(description="YYYY-MM-DD or explicit window from facts.")
+    event: str
+    why_it_matters: str
+    fact_ids: list[str] = Field(default_factory=list)
+
+
+class AnalysisNarrative(BaseModel):
+    title: str = Field(description="Informative report title stating the core finding (max 90 chars).")
+    answer: str = Field(description="Direct answer to the user's question (max 60 words), citing fact IDs.")
+    price_direction: DirectionLabel
+    demand_direction: DirectionLabel
+    key_findings: list[AnalysisFindingDraft] = Field(default_factory=list)
+    sections: list[AnalysisSectionDraft] = Field(default_factory=list)
+    process_notes: list[ProcessStepNote] = Field(default_factory=list)
+    scenarios: list[ScenarioNarrativeDraft] = Field(default_factory=list)
+    recommendations: list[RecommendationDraft] = Field(default_factory=list)
+    watch_items: list[WatchItemDraft] = Field(default_factory=list)
+    invalidation_triggers: list[str] = Field(default_factory=list)
+    additional_gaps: list[str] = Field(default_factory=list)
+
+
+class ReportSource(BaseModel):
+    id: str
+    title: str
+    publisher: str
+    url: str
+    published_at: str = "unknown"
+    accessed_at: str
+
+
+class ReportKeyFinding(BaseModel):
+    headline: str
+    detail: str
+    source_ids: list[str] = Field(default_factory=list)
+    fact_ids: list[str] = Field(default_factory=list)
+
+
+class ReportKeyNumber(BaseModel):
+    value: str
+    unit: str = ""
+    label: str
+    as_of: str = "unknown"
+    source_ids: list[str] = Field(default_factory=list)
+    fact_id: str = ""
+    kind: FactKind = "reported"
+    forecast_source: str = ""
+
+
+class ReportRecommendation(BaseModel):
+    action: str
+    why: str
+    source_ids: list[str] = Field(default_factory=list)
+    fact_ids: list[str] = Field(default_factory=list)
+
+
+class ReportBlock(BaseModel):
+    type: BlockType
+    title: str = ""
+    unit: str = ""
+    as_of: str = ""
+    source_ids: list[str] = Field(default_factory=list)
+    fact_ids: list[str] = Field(default_factory=list)
+    data: dict[str, Any] = Field(default_factory=dict)
+
+
+class ReportSection(BaseModel):
+    id: str
+    heading: str
+    takeaway: str
+    blocks: list[ReportBlock] = Field(default_factory=list)
+
+
+class ReportDocument(BaseModel):
+    title: str
+    question: str
+    horizon: Literal["1M", "3M"] = "1M"
+    generated_at: str
+    answer: str
+    price_direction: DirectionLabel
+    demand_direction: DirectionLabel
+    confidence: ConfidenceAssessment
+    key_findings: list[ReportKeyFinding] = Field(default_factory=list)
+    key_numbers: list[ReportKeyNumber] = Field(default_factory=list)
+    sections: list[ReportSection] = Field(default_factory=list)
+    recommendations: list[ReportRecommendation] = Field(default_factory=list)
+    gaps: list[str] = Field(default_factory=list)
+    sources: list[ReportSource] = Field(default_factory=list)

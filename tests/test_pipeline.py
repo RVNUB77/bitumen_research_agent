@@ -97,19 +97,31 @@ def test_schemas_validation():
 
 def test_fetch_url_text_skips_binary_and_strips_scripts():
     pdf_resp = MagicMock()
+    pdf_resp.is_redirect = False
+    pdf_resp.is_permanent_redirect = False
+    pdf_resp.status_code = 200
     pdf_resp.headers = {"Content-Type": "application/pdf"}
     pdf_resp.raise_for_status.return_value = None
 
-    with patch("tools.requests.get", return_value=pdf_resp):
+    with (
+        patch("tools.validate_public_http_url", return_value="https://example.com/report.pdf"),
+        patch("tools.requests.get", return_value=pdf_resp),
+    ):
         res = tools.fetch_url_text("https://example.com/report.pdf")
     assert res.startswith("SCRAPE_ERROR: unsupported content-type")
 
     html_resp = MagicMock()
+    html_resp.is_redirect = False
+    html_resp.is_permanent_redirect = False
+    html_resp.status_code = 200
     html_resp.headers = {"Content-Type": "text/html; charset=utf-8"}
     html_resp.text = "<html><script>bad()</script><body><p>USD INR and crude bitumen news.</p></body></html>"
     html_resp.raise_for_status.return_value = None
 
-    with patch("tools.requests.get", return_value=html_resp):
+    with (
+        patch("tools.validate_public_http_url", return_value="https://example.com/news"),
+        patch("tools.requests.get", return_value=html_resp),
+    ):
         res_html = tools.fetch_url_text("https://example.com/news")
     assert "USD INR and crude bitumen news." in res_html
     assert "bad()" not in res_html
@@ -132,7 +144,7 @@ def test_gather_macro_evidence_deduplicates_and_recovers():
     }
 
     with (
-        patch("pipeline.fetch_search_results", side_effect=[[duplicate_hit, bad_hit], [duplicate_hit], [{"error": "timeout"}]]),
+        patch("pipeline.fetch_search_results", side_effect=[[duplicate_hit, bad_hit], [duplicate_hit], [{"error": "timeout"}], []]),
         patch("pipeline.fetch_url_text", side_effect=["Body text for shared.", "SCRAPE_ERROR: 403 Forbidden"]),
     ):
         evidence_text, errors = pipeline._gather_macro_evidence()
@@ -182,7 +194,7 @@ def test_gather_macro_evidence_triggers_fallback_when_empty():
         "snippet": "Crude and USD/INR impact on Indian VG-30 bitumen.",
     }
     with (
-        patch("pipeline.fetch_search_results", side_effect=[[], [], [], [fallback_hit]]),
+        patch("pipeline.fetch_search_results", side_effect=[[], [], [], [], [fallback_hit]]),
         patch("pipeline.fetch_url_text", return_value="Fallback body."),
     ):
         evidence_text, errors = pipeline._gather_macro_evidence()
@@ -277,32 +289,49 @@ def test_generate_daily_pdf_valid_structure_with_w3_symbol(tmp_path: Path):
 
 
 def test_run_macro_pipeline_dry_run(tmp_path: Path):
-    brief = _sample_research_brief()
-    impact = _sample_commodity_impact()
+    import json
+    from schemas import AnalysisNarrative, CollectedSource, SourceFactList, RawExtractedFact
+
+    fixture = json.loads(Path("tests/fixtures/real_run_fixture.json").read_text(encoding="utf-8"))
+    sources = [CollectedSource.model_validate(s) for s in fixture["collected_sources"]]
+    narrative = AnalysisNarrative.model_validate(fixture["analysis_narrative"])
+
+    def _fake_extract(source_id: str, **kwargs):
+        matching = [
+            RawExtractedFact(
+                metric=f["metric"],
+                value=f["value"],
+                unit=f["unit"],
+                date=f["date"],
+                basis=f["basis"],
+                location_or_grade=f["location_or_grade"],
+                statement=f["statement"],
+                quote=f["quote"],
+                kind=f["kind"],
+            )
+            for f in fixture["extracted_facts"]
+            if f["source_id"] == source_id
+        ]
+        return SourceFactList(facts=matching), {"task": f"extract_{source_id}", "total_tokens": 100}
 
     with (
-        patch("pipeline._gather_macro_evidence", return_value=("Sample evidence block", [])),
-        patch("pipeline.get_macro_research_chain", return_value=MagicMock()),
-        patch("pipeline.get_commodity_impact_chain", return_value=MagicMock()),
-        patch("pipeline.invoke_with_json_repair", side_effect=[brief, impact]),
+        patch("pipeline.collect_sources", return_value=(sources, [])),
+        patch("pipeline.extract_facts_from_source", side_effect=_fake_extract),
+        patch("pipeline.write_analysis_narrative", return_value=(narrative, [{"task": "write_analysis", "total_tokens": 500}])),
+        patch("pipeline.FACT_CACHE_PATH", tmp_path / ".fact_cache.json"),
     ):
-        artifact = pipeline.run_macro_pipeline(
-            horizon="3M",
-            cooldown_sec=0.0,
-            custom_focus="Brent crude and USD/INR",
+        artifact = pipeline.run_research_pipeline(
+            question=fixture["question"],
+            horizon="1M",
             runs_dir=tmp_path,
+            generate_pdf=False,
         )
 
-    today = datetime.now().strftime("%Y-%m-%d")
     json_path = Path(artifact["artifact_path"])
-    pdf_path = Path(artifact["pdf_path"])
-
     assert json_path.exists()
-    assert pdf_path.exists()
-    assert pdf_path.name == f"{today}.pdf"
-    assert "macro_research" in artifact
-    assert "storage_research" not in artifact
-    assert artifact["commodity_impact"]["commodity_price_bias"] == "bullish"
+    assert artifact["status"] == "completed"
+    assert artifact["report"]["confidence"]["level"] in ("High", "Medium", "Low")
+    assert len(artifact["merged_facts"]) == len(fixture["merged_facts"])
 
 
 def test_redact_secrets_masks_api_keys(monkeypatch):
