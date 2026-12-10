@@ -4,3 +4,4 @@
 .venv/
 .research_agent/
 __pycache__/
+._*

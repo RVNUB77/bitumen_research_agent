@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="icon-arrow-up" viewBox="0 0 256 256">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20" d="M128 216V40M56 112l72-72 72 72"/>
+  </symbol>
+  <symbol id="icon-arrow-down" viewBox="0 0 256 256">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20" d="M128 40v176M56 144l72 72 72-72"/>
+  </symbol>
+  <symbol id="icon-minus" viewBox="0 0 256 256">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20" d="M40 128h176"/>
+  </symbol>
+  <symbol id="icon-search" viewBox="0 0 256 256">
+    <circle cx="112" cy="112" r="80" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20"/>
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20" d="m168.57 168.57 55.43 55.43"/>
+  </symbol>
+  <symbol id="icon-download" viewBox="0 0 256 256">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20" d="M128 152V32M216 152v56a8 8 0 0 1-8 8H48a8 8 0 0 1-8-8v-56M84 108l44 44 44-44"/>
+  </symbol>
+  <symbol id="icon-file-pdf" viewBox="0 0 256 256">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20" d="M200 224H56a8 8 0 0 1-8-8V40a8 8 0 0 1 8-8h96l56 56v128a8 8 0 0 1-8 8ZM152 32v56h56M88 144h80M88 180h56"/>
+  </symbol>
+  <symbol id="icon-clock" viewBox="0 0 256 256">
+    <circle cx="128" cy="128" r="96" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20"/>
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20" d="M128 72v56h56"/>
+  </symbol>
+  <symbol id="icon-trash" viewBox="0 0 256 256">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20" d="M216 56H40M104 104v64M152 104v64M200 56v152a8 8 0 0 1-8 8H64a8 8 0 0 1-8-8V56M168 56V40a16 16 0 0 0-16-16h-48a16 16 0 0 0-16 16v16"/>
+  </symbol>
+  <symbol id="icon-x" viewBox="0 0 256 256">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20" d="M200 56 56 200M200 200 56 56"/>
+  </symbol>
+  <symbol id="icon-check" viewBox="0 0 256 256">
+    <circle cx="128" cy="128" r="96" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20"/>
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20" d="m88 136 28 28 56-56"/>
+  </symbol>
+  <symbol id="icon-warning" viewBox="0 0 256 256">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20" d="M128 104v40M114.15 40.02l-88 152A16 16 0 0 0 40 216h176a16 16 0 0 0 13.85-23.98l-88-152a16 16 0 0 0-27.7 0Z"/>
+    <circle cx="128" cy="180" r="12" fill="currentColor"/>
+  </symbol>
+  <symbol id="icon-error" viewBox="0 0 256 256">
+    <circle cx="128" cy="128" r="96" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20"/>
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20" d="m160 96-64 64M160 160 96 96"/>
+  </symbol>
+  <symbol id="icon-list" viewBox="0 0 256 256">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20" d="M40 128h176M40 64h176M40 192h176"/>
+  </symbol>
+  <symbol id="icon-book" viewBox="0 0 256 256">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20" d="M128 88a32 32 0 0 1 32-32h64v144h-64a32 32 0 0 0-32 32M128 88a32 32 0 0 0-32-32H32v144h64a32 32 0 0 1 32 32V88Z"/>
+  </symbol>
+  <symbol id="icon-sliders" viewBox="0 0 256 256">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20" d="M128 108v108M128 40v36M184 184v32M184 40v112M72 164v52M72 40v92M48 132h48M104 76h48M160 152h48"/>
+  </symbol>
+  <symbol id="icon-refresh" viewBox="0 0 256 256">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20" d="M176.2 99.7H224V52M190.2 190.2a88 88 0 1 1 0-124.4L224 99.7"/>
+  </symbol>
+  <symbol id="icon-link" viewBox="0 0 256 256">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20" d="M136 48h72v72M112 144l96-96M184 144v64a8 8 0 0 1-8 8H48a8 8 0 0 1-8-8V80a8 8 0 0 1 8-8h64"/>
+  </symbol>
+  <symbol id="icon-info" viewBox="0 0 256 256">
+    <circle cx="128" cy="128" r="96" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20"/>
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20" d="M120 120h8v56h8"/>
+    <circle cx="128" cy="84" r="12" fill="currentColor"/>
+  </symbol>
+  <symbol id="icon-stop" viewBox="0 0 256 256">
+    <circle cx="128" cy="128" r="96" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20"/>
+    <rect x="96" y="96" width="64" height="64" rx="8" fill="currentColor"/>
+  </symbol>
+  <symbol id="icon-caret-down" viewBox="0 0 256 256">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="20" d="m208 96-80 80-80-80"/>
+  </symbol>
+</svg>
