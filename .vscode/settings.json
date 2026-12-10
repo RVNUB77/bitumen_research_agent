@@ -1,0 +1,8 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.research_agent/.venv/bin/python",
+  "python.analysis.exclude": [
+    "**/.venv/**",
+    "**/.research_agent/**",
+    "**/__pycache__/**"
+  ]
+}

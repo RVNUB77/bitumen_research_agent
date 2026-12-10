@@ -5,28 +5,17 @@ from pathlib import Path
 import re
 from typing import Any, TypeVar
 
-from dotenv import find_dotenv, load_dotenv
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.rate_limiters import InMemoryRateLimiter
-from langchain_google_genai import ChatGoogleGenerativeAI
+from langchain_groq import ChatGroq
 from pydantic import BaseModel
 
-from schemas import CommodityImpactOutlook, StorageResearchBrief
+from schemas import CommodityImpactOutlook, FxPetroleumResearchBrief
+from tools import load_project_env, redact_secrets
 
 T = TypeVar("T", bound=BaseModel)
 
-
-def _load_project_env() -> None:
-    here = Path(__file__).resolve()
-    for candidate in (here.parent / ".env", here.parents[1] / ".env"):
-        if candidate.exists():
-            load_dotenv(candidate, override=False)
-    found = find_dotenv(usecwd=True)
-    if found:
-        load_dotenv(found, override=False)
-
-
-_load_project_env()
+load_project_env()
 
 rate_limiter = InMemoryRateLimiter(
     requests_per_second=0.2,
@@ -35,65 +24,74 @@ rate_limiter = InMemoryRateLimiter(
 )
 
 
-def _get_gemini_api_key() -> str:
-    _load_project_env()
-    api_key = (os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or "").strip()
+def _get_groq_api_key() -> str:
+    load_project_env()
+    api_key = (os.getenv("GROQ_API_KEY") or "").strip()
+    if not api_key:
+        legacy_key = (os.getenv("GEMINI_API_KEY") or "").strip()
+        if legacy_key.startswith("gsk_"):
+            api_key = legacy_key
     if not api_key:
         raise RuntimeError(
-            "GEMINI_API_KEY (or GOOGLE_API_KEY) is missing. Set it in .env before running research."
+            "GROQ_API_KEY is missing. Set it in .env before running research."
         )
-    os.environ.setdefault("GOOGLE_API_KEY", api_key)
+    os.environ.setdefault("GROQ_API_KEY", api_key)
     return api_key
 
 
-def _make_llm(model_name: str, temperature: float = 0.1) -> ChatGoogleGenerativeAI:
-    api_key = _get_gemini_api_key()
-    return ChatGoogleGenerativeAI(
-        model=model_name,
-        temperature=temperature,
-        google_api_key=api_key,
-        max_retries=5,
-        rate_limiter=rate_limiter,
-    )
+def _make_llm(model_name: str, temperature: float = 0.1) -> ChatGroq:
+    api_key = _get_groq_api_key()
+    kwargs: dict[str, Any] = {
+        "model_name": model_name,
+        "temperature": temperature,
+        "groq_api_key": api_key,
+        "max_tokens": 6000,
+        "max_retries": 2,
+        "rate_limiter": rate_limiter,
+    }
+    if "gpt-oss" in model_name:
+        kwargs["reasoning_effort"] = "low"
+    return ChatGroq(**kwargs)
 
 
 @lru_cache(maxsize=4)
-def get_research_llm() -> ChatGoogleGenerativeAI:
-    return _make_llm(os.getenv("GEMINI_MODEL", "gemini-4-hydrogen"))
+def get_research_llm() -> ChatGroq:
+    return _make_llm(os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"))
 
 
 @lru_cache(maxsize=4)
-def get_fallback_llm() -> ChatGoogleGenerativeAI:
-    return _make_llm(os.getenv("GEMINI_FALLBACK_MODEL", "gemini-3.5-flash-lite"))
+def get_fallback_llm() -> ChatGroq:
+    return _make_llm(os.getenv("GROQ_FALLBACK_MODEL", "openai/gpt-oss-20b"))
 
 
 @lru_cache(maxsize=4)
-def get_synthesis_llm() -> ChatGoogleGenerativeAI:
-    return _make_llm(os.getenv("GEMINI_SYNTHESIS_MODEL", "gemini-4-hydrogen"))
+def get_synthesis_llm() -> ChatGroq:
+    return _make_llm(os.getenv("GROQ_SYNTHESIS_MODEL", "qwen/qwen3.8-27b"))
 
 
 GROUNDING_RULES = """Use ONLY the supplied evidence.
-- Focus exclusively on bitumen storage devices, heated storage tanks, portable/mobile bitumen storage units, bitumen melting/decanter equipment, PMB/emulsion agitated storage, port/terminal heated tankage, and their direct link to aggregate bitumen demand and bitumen as a commodity price.
+- Focus exclusively on how the US Dollar (USD/INR exchange rate, DXY, RBI FX intervention/policy) and petroleum pricing (Brent/WTI crude oil, Indian crude basket, HSFO/fuel oil, Singapore/Middle East FOB bitumen, and Indian PSU IOC/BPCL/HPCL fortnightly refinery-gate pricing) affect the Indian bitumen market (demand, import parity, and VG-10/VG-30/VG-40/PMB commodity prices).
 - Do NOT analyze or predict individual company stock prices, share valuations, or equity tickers.
 - Every evidence item and news item MUST include `source_url`, `published_date` (or "unknown"), and `retrieved_at`.
 - Ignore undated price circulars when inferring current commodity price direction; log them explicitly in `data_gaps`.
-- Never invent commodity prices (e.g., Rs/MT, USD/MT), tank capacities, utilization rates, or volumes. Put missing facts in `data_gaps`.
+- Never invent USD/INR rates, Brent/WTI prices ($/bbl), HSFO prices, or Indian bitumen prices (Rs/MT, USD/MT). Put missing benchmarks in `data_gaps`.
 - Clearly separate observed empirical facts from forward-looking analytical inference."""
 
-PUBLICATION_STYLE = """WRITING STANDARD (Published Commodity Research Monograph):
-- Write in an authoritative, analytical, objective third-person research tone suitable for an institutional commodity intelligence publication (comparable to S&P Global Commodity Insights or Argus Media research briefs).
-- Avoid marketing fluff, bullet-fragment shorthand, or vague generalities. Use complete, cohesive, information-dense paragraphs with precise engineering and market terminology (e.g., VG-10/VG-30/VG-40, PMB, thermal-oil heating coils, viscosity retention, demurrage, bulk-to-drum arbitrage, import-parity pricing, working-capital turnover, pre-monsoon inventory buffering).
-- Explicitly connect technical storage characteristics (insulation, thermal efficiency, heating medium, mobility, agitation, terminal throughput) to commercial market outcomes (bitumen offtake elasticity, regional supply buffers, and commodity price formation).
-- Ensure `what_summary`, `how_summary`, `future_impact_summary`, and `executive_summary` are substantive and thorough rather than single-sentence summaries."""
+PUBLICATION_STYLE = """WRITING STANDARD (Published Commodity & Macro Research Monograph):
+- Write in an authoritative, analytical, objective third-person research tone suitable for an institutional commodity intelligence publication (comparable to S&P Global Commodity Insights, Argus Media, or Platts energy briefs).
+- Avoid marketing fluff, bullet-fragment shorthand, or vague generalities. Use complete, cohesive, information-dense paragraphs with precise energy and FX market terminology (e.g., USD/INR pass-through, import-parity pricing, Brent-to-HSFO crack, PSU 1st/16th fortnightly revision cycle, VG-10/VG-30/VG-40, bulk vs packed drum spread, NHAI/MoRTH paving execution, working-capital cost).
+- Explicitly trace the quantitative/economic linkage from USD/INR and crude/petroleum benchmarks to Indian landed cargo costs, domestic refinery margins, contractor procurement elasticity, and INR/MT bitumen price formation.
+- Ensure `executive_summary`, `what_summary`, `how_summary`, and `future_impact_summary` are substantive and thorough rather than single-sentence summaries."""
 
-storage_research_prompt = ChatPromptTemplate.from_messages([
+macro_research_prompt = ChatPromptTemplate.from_messages([
     (
         "system",
-        "You are a Principal Bitumen Storage Infrastructure & Commodity Research Analyst authoring a formal market research paper.\n"
+        "You are a Principal Energy Macro & Indian Bitumen Market Strategist authoring a formal commodity research paper.\n"
+        "Analyze how US Dollar (USD/INR) dynamics and global/domestic petroleum pricing affect the Indian bitumen market.\n"
         "Organize ALL research rigorously around:\n"
-        "  1. WHAT: Concrete storage-device innovations, equipment deployments, terminal/port heated tankage expansions, and operational developments observed in dated sources.\n"
-        "  2. HOW: Engineering, thermodynamic, and logistical transmission mechanisms—how these storage systems alter heating costs, oxidation/viscosity degradation, drum-decanting losses, port vessel turnaround, and supply-chain buffering.\n"
-        "  3. FUTURE IMPACT: Forward-looking assessment over the target horizon of how these storage shifts reshape aggregate bitumen paving demand and bitumen commodity pricing.\n\n"
+        "  1. WHAT: Concrete developments in USD/INR exchange rate, Brent/crude oil and HSFO/fuel oil benchmarks, Indian PSU (IOCL/BPCL/HPCL) fortnightly bitumen price revisions, and import cargo economics observed in dated sources.\n"
+        "  2. HOW: Macroeconomic and refining transmission mechanisms—how currency depreciation/appreciation and crude/HSFO shifts flow through import-parity formulas (FOB USD/MT + ocean freight * USD/INR + duties/handling), PSU pricing lags, refinery yield economics (bitumen vs HSFO/coker), and road EPC working capital.\n"
+        "  3. FUTURE IMPACT: Forward-looking assessment over the target horizon of how FX and petroleum trajectories reshape Indian bitumen paving demand, domestic-vs-import market share, and VG-10/VG-30/VG-40 commodity pricing.\n\n"
         + PUBLICATION_STYLE
         + "\n\n"
         + GROUNDING_RULES,
@@ -102,25 +100,27 @@ storage_research_prompt = ChatPromptTemplate.from_messages([
         "human",
         "As of (UTC): {as_of_date}\nHorizon: {horizon}\nOptional User Focus: {custom_focus}\n\n"
         "Retrieved Evidence:\n{evidence}\n\n"
-        "Produce a publication-grade `StorageResearchBrief` containing:\n"
+        "Produce a publication-grade `FxPetroleumResearchBrief` containing:\n"
         "- A cohesive formal `executive_summary` (Abstract).\n"
+        "- Strictly grounded `usd_inr_snapshot` and `petroleum_benchmark_snapshot` summaries.\n"
         "- Thorough multi-sentence `what_summary`, `how_summary`, and `future_impact_summary`.\n"
-        "- Detailed `news_items` for every distinct storage-device or tankage development present in the evidence (each with its own substantive `what`, `how`, and `future_impact`).\n"
-        "- Verbatim-grounded `evidence` citations and transparent `data_gaps`.",
+        "- Detailed `news_items` for each distinct FX, petroleum, or Indian bitumen pricing development present in the evidence (each with its own substantive `what`, `how`, and `future_impact`).\n"
+        "- Verbatim-grounded `evidence` citations and transparent `data_gaps`.\n"
+        "Return valid JSON only matching the `FxPetroleumResearchBrief` schema.",
     ),
 ])
 
 commodity_impact_prompt = ChatPromptTemplate.from_messages([
     (
         "system",
-        "You are a Senior Energy & Bitumen Commodity Strategist authoring the Pricing & Demand Outlook section of a published research monograph.\n"
-        "Evaluate how the researched bitumen storage devices and heated tankage developments drive aggregate bitumen DEMAND and bitumen as a COMMODITY PRICE (VG-10, VG-30, VG-40; bulk vs packed drum).\n"
+        "You are a Senior Energy, FX & Indian Bitumen Commodity Strategist authoring the Pricing & Demand Outlook section of a published research monograph.\n"
+        "Evaluate how the researched USD/INR exchange rate movements and petroleum/crude oil pricing drive aggregate Indian bitumen DEMAND and Indian bitumen COMMODITY PRICES (VG-10, VG-30, VG-40, PMB; bulk vs packed drum; domestic PSU vs imported).\n"
         "Do NOT output individual stock prices, equity tickers, or corporate equity recommendations.\n\n"
         "Analytical Structure Required:\n"
-        "- Demand Outlook: Explain both structural and seasonal demand mechanisms (e.g., extending the paving window, enabling remote hot-mix plants via mobile heated tanks, bulk parcel absorption ahead of monsoon/post-monsoon surges).\n"
-        "- Commodity Price Transmission (WHAT / HOW / FUTURE IMPACT): Ground `commodity_price_what` strictly in observed prices/cost signals; explain in `commodity_price_how` how storage capacity, thermal energy efficiency, demurrage savings, and bulk-vs-drum substitution transmit into bitumen commodity prices; project in `commodity_price_future_impact` how price volatility, regional basis, and bulk-drum spreads evolve over {horizon}.\n"
-        "- Scenario Matrix: Provide substantive, internally consistent `scenario_bear`, `scenario_base`, and `scenario_bull` narratives with explicit triggers.\n"
-        "- Grounding Discipline: If exact spot commodity prices are absent from the evidence, do NOT fabricate Rs/MT or USD/MT numbers; leave `observed_reference_prices` empty (or include only explicitly cited ones), express scenarios qualitatively/conditionally, calibrate `confidence` conservatively, and record missing price benchmarks in `data_gaps`.\n\n"
+        "- Demand Outlook: Explain structural and cyclical demand mechanisms (e.g., EPC contractor margin sensitivity under fixed-price vs price-variation clauses, pre-monsoon/post-monsoon restocking ahead of expected PSU revisions, substitution between domestic PSU bulk and imported cargoes).\n"
+        "- Commodity Price Transmission (WHAT / HOW / FUTURE IMPACT): Ground `commodity_price_what` strictly in observed FX rates, Brent/HSFO benchmarks, and Indian bitumen price markers; explain in `commodity_price_how` how USD/INR pass-through, crude/HSFO crack spreads, ocean freight, and PSU 1st/16th fortnightly revisions transmit into INR/MT bitumen prices; project in `commodity_price_future_impact` how outright INR/MT prices, domestic-vs-import parity spreads, and bulk-vs-drum differentials evolve over {horizon}.\n"
+        "- Scenario Matrix: Provide substantive, internally consistent `scenario_bear`, `scenario_base`, and `scenario_bull` narratives with explicit FX and crude/petroleum triggers.\n"
+        "- Grounding Discipline: If exact spot FX, crude, or bitumen prices are absent from the evidence, do NOT fabricate Rs/MT, $/bbl, or USD/INR numbers; leave `observed_reference_prices` empty (or include only explicitly cited ones), express scenarios qualitatively/conditionally, calibrate `confidence` conservatively, and record missing price benchmarks in `data_gaps`.\n\n"
         + PUBLICATION_STYLE
         + "\n\n"
         + GROUNDING_RULES,
@@ -128,8 +128,9 @@ commodity_impact_prompt = ChatPromptTemplate.from_messages([
     (
         "human",
         "As of (UTC): {as_of_date}\nHorizon: {horizon}\n\n"
-        "Storage Device Research Brief (JSON):\n{research_json}\n\n"
-        "Produce a rigorous, publication-ready `CommodityImpactOutlook` over the {horizon} horizon.",
+        "USD/INR & Petroleum Research Brief (JSON):\n{research_json}\n\n"
+        "Produce a rigorous, publication-ready `CommodityImpactOutlook` over the {horizon} horizon. "
+        "Return valid JSON only matching the `CommodityImpactOutlook` schema.",
     ),
 ])
 
@@ -143,19 +144,19 @@ json_repair_prompt = ChatPromptTemplate.from_messages([
 ])
 
 
-def get_storage_research_chain():
+def get_macro_research_chain():
     return (
-        storage_research_prompt | get_research_llm().with_structured_output(StorageResearchBrief)
+        macro_research_prompt | get_research_llm().with_structured_output(FxPetroleumResearchBrief, method="json_schema")
     ).with_fallbacks([
-        storage_research_prompt | get_fallback_llm().with_structured_output(StorageResearchBrief)
+        macro_research_prompt | get_fallback_llm().with_structured_output(FxPetroleumResearchBrief, method="json_schema")
     ])
 
 
 def get_commodity_impact_chain():
     return (
-        commodity_impact_prompt | get_synthesis_llm().with_structured_output(CommodityImpactOutlook)
+        commodity_impact_prompt | get_synthesis_llm().with_structured_output(CommodityImpactOutlook, method="json_schema")
     ).with_fallbacks([
-        commodity_impact_prompt | get_fallback_llm().with_structured_output(CommodityImpactOutlook)
+        commodity_impact_prompt | get_fallback_llm().with_structured_output(CommodityImpactOutlook, method="json_schema")
     ])
 
 
@@ -251,5 +252,7 @@ def invoke_with_json_repair(chain, prompt, payload: dict, schema_cls: type[T]) -
                 return _parse_and_validate(repaired_msg, schema_cls)
             except Exception as repair_err:
                 raise RuntimeError(
-                    f"Structured output failed ({primary_err}); JSON repair failed ({repair_err})"
+                    redact_secrets(
+                        f"Structured output failed ({primary_err}); JSON repair failed ({repair_err})"
+                    )
                 ) from repair_err

@@ -6,9 +6,12 @@ import pandas as pd
 import streamlit as st
 
 from pdf_report import generate_daily_pdf
-from pipeline import RUNS_DIR, run_storage_pipeline
+from pipeline import RUNS_DIR, run_macro_pipeline
+from tools import load_project_env, redact_secrets
 
-st.set_page_config(page_title="Bitumen Storage & Commodity Intelligence", layout="wide")
+load_project_env()
+
+st.set_page_config(page_title="W³ Indian Bitumen FX & Petroleum Intelligence", layout="wide")
 
 PRICE_BIAS_BADGE = {
     "bullish": ":green-badge[BULLISH]",
@@ -37,23 +40,23 @@ def load_artifact(path: Path) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-st.title("Bitumen Storage Devices & Commodity Intelligence")
+st.title("W³ | US Dollar, Petroleum Pricing & Indian Bitumen Intelligence")
 st.caption(
-    "Focused on bitumen storage devices, heated tankage news, aggregate bitumen demand, "
-    "and bitumen commodity pricing (What / How / Future Impact) — not financial advice."
+    "Tracks how USD/INR exchange-rate moves, Brent/crude & HSFO benchmarks, and Indian PSU revisions "
+    "transmit into Indian bitumen demand, import parity, and VG-10/VG-30/VG-40 pricing — not financial advice."
 )
 
 with st.sidebar:
     st.header("Run Controls")
     horizon = st.radio("Horizon", ["1M", "3M"], horizontal=True)
     custom_focus = st.text_input(
-        "Storage focus keywords (optional)",
-        placeholder="e.g. portable heated tanks, port tankage, VG-30",
+        "Macro / pricing focus (optional)",
+        placeholder="e.g. USD/INR, Brent crude, IOCL VG-30, import parity",
     )
     cooldown_sec = st.slider("Cooldown between calls (s)", 0.0, 5.0, 2.0, 0.5)
 
     run_clicked = st.button(
-        "Run Storage Research",
+        "Run FX & Petroleum Research",
         type="primary",
         width="stretch",
     )
@@ -73,14 +76,14 @@ with st.sidebar:
 
     st.divider()
     st.caption(
-        f"Research: `{os.getenv('GEMINI_MODEL', 'gemini-4-hydrogen')}`  \n"
-        f"Commodity Impact: `{os.getenv('GEMINI_SYNTHESIS_MODEL', 'gemini-4-hydrogen')}`"
+        f"Research: `{os.getenv('GROQ_MODEL', 'llama-3.3-70b-versatile')}`  \n"
+        f"Commodity Impact: `{os.getenv('GROQ_SYNTHESIS_MODEL', 'llama-3.3-70b-versatile')}`"
     )
 
 if run_clicked:
-    with st.status("Searching storage device news, analyzing commodity impact, and generating daily PDF...", expanded=True) as status:
+    with st.status("Searching USD/INR & petroleum pricing news, analyzing Indian bitumen impact, and generating W³ PDF...", expanded=True) as status:
         try:
-            artifact = run_storage_pipeline(
+            artifact = run_macro_pipeline(
                 horizon=horizon,
                 cooldown_sec=cooldown_sec,
                 custom_focus=custom_focus,
@@ -93,9 +96,7 @@ if run_clicked:
             st.rerun()
         except Exception as e:
             status.update(label="Pipeline failed", state="error")
-            st.error(str(e))
-            with st.expander("Error details"):
-                st.exception(e)
+            st.error(redact_secrets(str(e)))
 
 artifact: dict | None = st.session_state.get("active_artifact")
 if chosen_file is not None:
@@ -105,19 +106,25 @@ if chosen_file is not None:
         st.session_state["active_artifact"] = artifact
 
 if not artifact:
-    st.info("Click **Run Storage Research** in the sidebar, or run `python pipeline.py` to generate today's report and PDF.")
+    st.info("Click **Run FX & Petroleum Research** in the sidebar, or run `python pipeline.py` to generate today's W³ report and PDF.")
     st.stop()
 
-if "storage_research" not in artifact or "commodity_impact" not in artifact:
+is_macro_mode = "macro_research" in artifact
+is_storage_legacy = "storage_research" in artifact and not is_macro_mode
+
+if (not is_macro_mode and not is_storage_legacy) or "commodity_impact" not in artifact:
     st.warning(
-        "This saved run uses the legacy 4-pillar equity schema. "
-        "Click **Run Storage Research** to generate a storage-device & commodity-price report."
+        "This saved run uses an older legacy schema. "
+        "Click **Run FX & Petroleum Research** to generate a USD/INR & petroleum pricing report."
     )
     with st.expander("Legacy Raw JSON"):
         st.json(artifact)
     st.stop()
 
-research = artifact.get("storage_research") or {}
+if is_storage_legacy:
+    st.info("Viewing an archived Storage Devices snapshot. Click **Run FX & Petroleum Research** to run the USD/INR & Petroleum Pricing pipeline.")
+
+research = (artifact.get("macro_research") if is_macro_mode else artifact.get("storage_research")) or {}
 impact = artifact.get("commodity_impact") or {}
 errors = artifact.get("errors") or []
 as_of = artifact.get("as_of_date") or str(artifact.get("started_at", ""))[:10] or "report"
@@ -128,43 +135,53 @@ if not pdf_path.exists():
     generate_daily_pdf(artifact, pdf_path)
 
 m1, m2, m3, m4 = st.columns(4)
-m1.metric("Bitumen Demand Bias", str(impact.get("demand_bias") or "unclear").upper())
-m2.metric("Commodity Price Bias", str(impact.get("commodity_price_bias") or "unclear").upper())
+m1.metric("India Bitumen Demand Bias", str(impact.get("demand_bias") or "unclear").upper())
+m2.metric("Bitumen Price Bias", str(impact.get("commodity_price_bias") or "unclear").upper())
 m3.metric("Confidence / Horizon", f"{int(impact.get('confidence') or 0)}% ({artifact.get('horizon', '1M')})")
 m4.metric("As Of / Warnings", f"{as_of} / {len(errors)}")
 
 pdf_col1, pdf_col2 = st.columns([3, 1])
 with pdf_col1:
-    st.success(f"Daily PDF saved: `{pdf_path}`")
+    st.success(f"W³ Daily PDF saved: `{pdf_path}`")
 with pdf_col2:
     st.download_button(
-        "Download Daily PDF",
+        "Download W³ PDF",
         data=pdf_path.read_bytes(),
         file_name=pdf_path.name,
         mime="application/pdf",
         width="stretch",
     )
 
+news_tab_label = "FX & Petroleum Drivers" if is_macro_mode else "Storage Device News"
 tab_whf, tab_commodity, tab_news, tab_evidence = st.tabs(
-    ["What / How / Future Impact", "Commodity Price & Demand", "Storage Device News", "PDF, Evidence & Raw JSON"]
+    ["What / How / Future Impact", "Indian Bitumen Price & Demand", news_tab_label, "PDF, Evidence & Raw JSON"]
 )
 
 with tab_whf:
-    st.subheader("Executive Summary")
+    st.subheader("Executive Abstract")
     st.write(research.get("executive_summary") or "Not reported.")
+
+    if is_macro_mode:
+        fx_col, pet_col = st.columns(2, border=True)
+        with fx_col:
+            st.subheader("USD / INR Exchange Rate Baseline")
+            st.write(research.get("usd_inr_snapshot") or "Not reported in retrieved evidence.")
+        with pet_col:
+            st.subheader("Petroleum & Crude Benchmarks")
+            st.write(research.get("petroleum_benchmark_snapshot") or "Not reported in retrieved evidence.")
 
     c_what, c_how, c_future = st.columns(3, border=True)
     with c_what:
         st.subheader("WHAT")
-        st.caption("Latest storage device & tankage developments")
+        st.caption("Observed FX, crude & PSU pricing moves" if is_macro_mode else "Latest storage device & tankage developments")
         st.write(research.get("what_summary") or "Not reported.")
     with c_how:
         st.subheader("HOW")
-        st.caption("Operational & market transmission")
+        st.caption("Import parity & refinery transmission" if is_macro_mode else "Operational & market transmission")
         st.write(research.get("how_summary") or "Not reported.")
     with c_future:
         st.subheader("FUTURE IMPACT")
-        st.caption("Forward outlook on demand & pricing")
+        st.caption("Forward Indian bitumen demand & pricing" if is_macro_mode else "Forward outlook on demand & pricing")
         st.write(research.get("future_impact_summary") or "Not reported.")
 
     left, right = st.columns(2, border=True)
@@ -189,7 +206,7 @@ with tab_whf:
 with tab_commodity:
     d_col, p_col = st.columns(2, border=True)
     with d_col:
-        st.subheader("Bitumen Demand Impact")
+        st.subheader("Indian Bitumen Demand Impact")
         st.markdown(f"**Demand Bias:** {DEMAND_BIAS_BADGE.get(impact.get('demand_bias', 'unclear'), '')}")
         st.write(impact.get("demand_outlook_summary") or "Not reported.")
         mechanisms = impact.get("demand_mechanisms") or []
@@ -199,18 +216,18 @@ with tab_commodity:
                 st.markdown(f"- {m}")
 
     with p_col:
-        st.subheader("Bitumen Commodity Price Impact")
+        st.subheader("Indian Bitumen Commodity Price Impact")
         st.markdown(f"**Price Bias:** {PRICE_BIAS_BADGE.get(impact.get('commodity_price_bias', 'unclear'), '')}")
         st.markdown(f"**What (Observed Baseline):** {impact.get('commodity_price_what') or 'Not reported.'}")
-        st.markdown(f"**How (Storage Transmission):** {impact.get('commodity_price_how') or 'Not reported.'}")
+        st.markdown(f"**How (FX & Crude Transmission):** {impact.get('commodity_price_how') or 'Not reported.'}")
         st.markdown(f"**Future Impact:** {impact.get('commodity_price_future_impact') or 'Not reported.'}")
         obs_prices = impact.get("observed_reference_prices") or []
         if obs_prices:
-            st.markdown("**Observed Reference Prices:**")
+            st.markdown("**Observed Reference Benchmarks:**")
             for p in obs_prices:
                 st.markdown(f"- {p}")
 
-    st.subheader("Commodity Demand & Price Scenarios")
+    st.subheader("Indian Bitumen Demand & Price Scenarios")
     s1, s2, s3 = st.columns(3, border=True)
     with s1:
         st.markdown("**:red[Bear Scenario]**")
@@ -237,15 +254,15 @@ with tab_commodity:
 with tab_news:
     news_items = research.get("news_items") or []
     if not news_items:
-        st.info("No storage-device news items were extracted in this run.")
+        st.info("No driver briefs were extracted in this run.")
     else:
         for idx, item in enumerate(news_items, start=1):
-            dev_type = item.get("device_or_infrastructure_type", "Storage Device")
+            cat_label = item.get("driver_category") or item.get("device_or_infrastructure_type") or "Driver"
             d_badge = DEMAND_BIAS_BADGE.get(item.get("demand_signal", "unclear"), "")
             p_badge = PRICE_BIAS_BADGE.get(item.get("price_signal", "unclear"), "")
             with st.container(border=True):
-                st.markdown(f"### {idx}. {item.get('headline', 'Storage Device Update')}")
-                st.markdown(f"**Type:** `{dev_type}` &nbsp;|&nbsp; **Demand:** {d_badge} &nbsp;|&nbsp; **Commodity Price:** {p_badge}")
+                st.markdown(f"### {idx}. {item.get('headline', 'Market Driver Update')}")
+                st.markdown(f"**Driver:** `{cat_label}` &nbsp;|&nbsp; **Demand:** {d_badge} &nbsp;|&nbsp; **Bitumen Price:** {p_badge}")
                 w_col, h_col, f_col = st.columns(3)
                 with w_col:
                     st.markdown("**What**")
@@ -295,7 +312,7 @@ with tab_evidence:
     st.download_button(
         "Download JSON",
         data=raw_json,
-        file_name=Path(artifact.get("artifact_path", "bitumen_storage_run.json")).name,
+        file_name=Path(artifact.get("artifact_path", "bitumen_macro_run.json")).name,
         mime="application/json",
     )
     with st.expander("Raw JSON"):

@@ -14,21 +14,25 @@ class EvidenceItem(BaseModel):
     retrieved_at: str = Field(description="UTC retrieval timestamp from the supplied evidence.")
 
 
-class StorageNewsItem(BaseModel):
+class MacroPricingNewsItem(BaseModel):
     headline: str = Field(
-        description="Concise, publication-grade analytical headline describing the storage device or tankage development."
+        description="Concise, publication-grade analytical headline describing the USD/INR, petroleum, or Indian bitumen pricing development."
     )
-    device_or_infrastructure_type: str = Field(
-        description="Specific technology or asset class (e.g., 'Skid-Mounted Thermal-Oil Tank', 'Heated Port Tankage Terminal', 'Bitumen Drum Decanter / Melter', 'PMB Agitated Storage Silo')."
+    driver_category: str = Field(
+        description=(
+            "Primary macro/pricing driver category (e.g., 'USD/INR Exchange Rate', 'Crude Oil & Brent Benchmark', "
+            "'HSFO / Feedstock Crack', 'PSU Fortnightly Bitumen Revision', 'Import Parity & Landed Cost', "
+            "'Downstream Highway & Paving Demand')."
+        )
     )
     what: str = Field(
-        description="WHAT: Rigorous factual account (2-4 sentences) of the equipment, capacity, project, policy, or operational event observed in the source, citing exact capacities, temperatures, or dates where available."
+        description="WHAT: Rigorous factual account (2-4 sentences) of the FX move, crude/HSFO price shift, PSU revision, or policy/import event observed in the source, citing exact numbers, currencies, and dates where available."
     )
     how: str = Field(
-        description="HOW: Technical and commercial transmission mechanism (2-4 sentences) explaining how this device or tankage affects thermal efficiency, viscosity/grade integrity, bulk-vs-drum logistics, demurrage, or working-capital turnover."
+        description="HOW: Macroeconomic and refining transmission mechanism (2-4 sentences) explaining how the FX or petroleum movement affects Indian bitumen import-parity cost (INR/MT), PSU refinery gate pricing (1st/16th revisions), bulk-vs-drum economics, or EPC contractor procurement."
     )
     future_impact: str = Field(
-        description="FUTURE IMPACT: Forward-looking analysis (2-4 sentences) of the 1M-3M implications for regional bitumen demand, supply buffering, and commodity pricing dynamics, noting key enabling conditions or bottlenecks."
+        description="FUTURE IMPACT: Forward-looking analysis (2-4 sentences) of the 1M-3M implications for Indian bitumen demand, domestic refinery vs import share, and VG-10/VG-30/VG-40 commodity pricing dynamics, noting key enabling conditions or risks."
     )
     demand_signal: Literal["positive", "negative", "mixed", "unclear"]
     price_signal: Literal["bullish", "bearish", "mixed", "unclear"]
@@ -37,28 +41,34 @@ class StorageNewsItem(BaseModel):
     retrieved_at: str
 
 
-class StorageResearchBrief(BaseModel):
-    topic: str = "bitumen_storage_devices"
+class FxPetroleumResearchBrief(BaseModel):
+    topic: str = "usd_inr_petroleum_indian_bitumen"
     executive_summary: str = Field(
-        description="Formal research abstract (1-2 cohesive paragraphs, ~120-180 words) summarizing the current state of bitumen storage-device technology and tankage infrastructure, core operational mechanisms, and overarching implications for bitumen demand and commodity pricing."
+        description="Formal research abstract (1-2 cohesive paragraphs, ~130-190 words) summarizing current USD/INR exchange rate dynamics, crude oil and petroleum feedstock pricing, and their transmission into Indian bitumen demand, import parity, and PSU/spot prices."
+    )
+    usd_inr_snapshot: str = Field(
+        description="Concise empirical summary (2-3 sentences) of observed USD/INR exchange rate levels, recent rupee trend, and RBI/FX drivers strictly present in the retrieved evidence; explicitly state if exact spot quotes are absent."
+    )
+    petroleum_benchmark_snapshot: str = Field(
+        description="Concise empirical summary (2-3 sentences) of observed Brent/WTI crude, Indian crude basket, HSFO/fuel oil, or FOB bitumen benchmarks strictly present in the retrieved evidence; explicitly state if missing."
     )
     what_summary: str = Field(
-        description="Comprehensive synthesis (1-2 detailed paragraphs) of WHAT is occurring across bitumen storage equipment, heated tankage terminals, and mobile/decanter systems based strictly on dated evidence."
+        description="Comprehensive synthesis (1-2 detailed paragraphs) of WHAT is occurring across USD/INR currency movements, global/Indian petroleum pricing, and domestic PSU or imported bitumen revisions based strictly on dated evidence."
     )
     how_summary: str = Field(
-        description="Deep analytical explanation (1-2 detailed paragraphs) of HOW storage infrastructure and heating devices transmit into refinery dispatch flexibility, import parcel absorption, bulk-vs-drum conversion, thermal losses, and seasonal inventory buffering."
+        description="Deep analytical explanation (1-2 detailed paragraphs) of HOW dollar strength/weakness and crude/HSFO pricing transmit into India's bitumen market—covering IOC/BPCL/HPCL fortnightly pricing formulas, import-parity landed costs in INR/MT, working-capital financing, and road EPC contractor offtake."
     )
     future_impact_summary: str = Field(
-        description="Forward-looking assessment (1-2 detailed paragraphs) of the FUTURE IMPACT of these storage developments on paving demand elasticity, supply tightness/buffers, and commodity price volatility over the target horizon."
+        description="Forward-looking assessment (1-2 detailed paragraphs) of the FUTURE IMPACT of FX and petroleum trajectories on Indian bitumen consumption elasticity, domestic vs import competitiveness, and commodity price volatility over the target horizon."
     )
-    news_items: list[StorageNewsItem] = Field(
+    news_items: list[MacroPricingNewsItem] = Field(
         default_factory=list,
-        description="Structured case briefs for each distinct storage-device or heated-tankage development found in the evidence.",
+        description="Structured analytical briefs for each distinct FX, petroleum, or Indian bitumen pricing development found in the evidence.",
     )
     evidence: list[EvidenceItem] = Field(default_factory=list)
     data_gaps: list[str] = Field(
         default_factory=list,
-        description="Explicit inventory of missing metrics, undated circulars excluded from directional inference, or unverified capacity/price figures.",
+        description="Explicit inventory of missing FX/crude/bitumen price quotes, undated circulars excluded from directional inference, or unverified revision figures.",
     )
 
 
@@ -66,39 +76,39 @@ class CommodityImpactOutlook(BaseModel):
     horizon: Literal["1M", "3M"]
     demand_bias: Literal["increasing", "decreasing", "mixed", "unclear"]
     demand_outlook_summary: str = Field(
-        description="Institutional-grade analysis (1-2 paragraphs) of how storage device availability, heated port tankage, and mobile site storage affect aggregate bitumen paving demand and bulk procurement patterns."
+        description="Institutional-grade analysis (1-2 paragraphs) of how USD/INR volatility and petroleum/crude price moves affect aggregate Indian bitumen paving demand, pre-monsoon/post-monsoon stocking, and EPC execution pace."
     )
     demand_mechanisms: list[str] = Field(
         default_factory=list,
-        description="3-5 concrete, numbered/distinct demand transmission channels linking storage hardware to bitumen consumption.",
+        description="3-5 concrete, distinct demand transmission channels linking USD/INR and petroleum pricing to Indian bitumen consumption.",
     )
     commodity_price_bias: Literal["bullish", "bearish", "mixed", "unclear"]
     commodity_price_what: str = Field(
-        description="WHAT (Observed Price & Cost Baseline): Detailed account of observed bitumen commodity benchmarks (VG-10, VG-30, VG-40, bulk vs packed drum) and storage-related cost markers strictly present in the evidence; explicitly note missing benchmarks without fabricating figures."
+        description="WHAT (Observed FX, Crude & Bitumen Price Baseline): Detailed account of observed USD/INR rate, Brent/HSFO benchmarks, and Indian bitumen prices (VG-10, VG-30, VG-40; bulk vs packed drum; PSU revisions) strictly present in the evidence; explicitly note missing benchmarks without fabricating figures."
     )
     commodity_price_how: str = Field(
-        description="HOW (Storage-to-Price Transmission): Analytical explanation of how heated tankage utilization, thermal energy costs, demurrage avoidance, and bulk-vs-drum arbitrage transmit into refinery gate and landed bitumen commodity prices."
+        description="HOW (Dollar & Petroleum-to-Bitumen Price Transmission): Analytical explanation of how USD/INR exchange-rate pass-through, crude/HSFO crack spreads, ocean freight in USD, and PSU 1st/16th fortnightly revision lags transmit into Indian refinery-gate and landed bitumen commodity prices."
     )
     commodity_price_future_impact: str = Field(
-        description="FUTURE IMPACT (Commodity Price & Spread Trajectory): Forward-looking assessment over the chosen horizon covering outright price direction, bulk-vs-drum spread compression/widening, and regional import-parity dynamics."
+        description="FUTURE IMPACT (Indian Bitumen Price & Spread Trajectory): Forward-looking assessment over the chosen horizon covering outright INR/MT price direction, import-parity vs domestic PSU basis, bulk-vs-drum spreads, and FX sensitivity."
     )
     observed_reference_prices: list[str] = Field(
         default_factory=list,
-        description="Only commodity prices explicitly observed in retrieved evidence with grade, unit, source, and date. Leave empty if none verified.",
+        description="Only FX rates, crude/HSFO benchmarks, or bitumen prices explicitly observed in retrieved evidence with metric, unit, source, and date. Leave empty if none verified.",
     )
     scenario_bear: str = Field(
-        description="Detailed Bear Case (2-3 sentences) specifying macro/storage triggers, inventory overhang or demand stall dynamics, and commodity price direction."
+        description="Detailed Bear Case (2-3 sentences) specifying crude/HSFO selloff or rupee appreciation triggers, PSU downward revisions, destocking dynamics, and Indian bitumen INR/MT direction."
     )
     scenario_base: str = Field(
-        description="Detailed Base Case (2-3 sentences) specifying expected tankage absorption, steady paving offtake, and baseline bitumen commodity price behavior."
+        description="Detailed Base Case (2-3 sentences) specifying baseline USD/INR range, range-bound crude/HSFO, steady MoRTH/NHAI paving demand, and Indian bitumen price behavior."
     )
     scenario_bull: str = Field(
-        description="Detailed Bull Case (2-3 sentences) specifying stocking bottlenecks, heated-capacity constraints or demand surges, and upward commodity price pressure."
+        description="Detailed Bull Case (2-3 sentences) specifying crude/HSFO spike or INR depreciation triggers, higher landed import-parity costs, upward PSU fortnightly revisions, and Indian bitumen price pressure."
     )
     confidence: int = Field(ge=0, le=100)
     key_catalysts: list[str] = Field(
         default_factory=list,
-        description="3-5 specific, monitorable storage, policy, or seasonal catalysts over the horizon.",
+        description="3-5 specific, monitorable FX, OPEC+/crude, PSU fortnightly revision, or highway-demand catalysts over the horizon.",
     )
     invalidation_triggers: list[str] = Field(
         default_factory=list,
@@ -106,6 +116,6 @@ class CommodityImpactOutlook(BaseModel):
     )
     contradictions: list[str] = Field(
         default_factory=list,
-        description="Divergences or conflicting signals between equipment/tankage news, demand indicators, and observed commodity pricing.",
+        description="Divergences or conflicting signals between USD/INR moves, global petroleum benchmarks, domestic PSU pricing, and physical Indian paving demand.",
     )
     data_gaps: list[str] = Field(default_factory=list)

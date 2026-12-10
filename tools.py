@@ -1,25 +1,47 @@
 from datetime import datetime, timezone
 import os
 from pathlib import Path
+import re
 
 from bs4 import BeautifulSoup
-from dotenv import find_dotenv, load_dotenv
+from dotenv import dotenv_values, find_dotenv
 from langchain.tools import tool
 import requests
 from tavily import TavilyClient
 
 
-def _load_project_env() -> None:
+def load_project_env() -> None:
+    """Load .env values into os.environ only when unset or empty."""
     here = Path(__file__).resolve()
-    for candidate in (here.parent / ".env", here.parents[1] / ".env"):
-        if candidate.exists():
-            load_dotenv(candidate, override=False)
+    candidates: list[Path] = [here.parent / ".env", here.parents[1] / ".env"]
     found = find_dotenv(usecwd=True)
     if found:
-        load_dotenv(found, override=False)
+        candidates.append(Path(found))
+
+    for candidate in candidates:
+        if not candidate.exists():
+            continue
+        for key, val in dotenv_values(candidate).items():
+            if val is None or not str(val).strip():
+                continue
+            if not (os.getenv(key) or "").strip():
+                os.environ[key] = str(val).strip()
 
 
-_load_project_env()
+def redact_secrets(text: str) -> str:
+    """Mask API keys or known secret tokens before logging, saving, or displaying errors."""
+    out = str(text or "")
+    for env_name in ("GROQ_API_KEY", "TAVILY_API_KEY", "GEMINI_API_KEY", "GOOGLE_API_KEY"):
+        secret = (os.getenv(env_name) or "").strip()
+        if secret and len(secret) >= 6:
+            out = out.replace(secret, f"[REDACTED_{env_name}]")
+    out = re.sub(r"gsk_[0-9A-Za-z_\-]{20,}", "[REDACTED_GROQ_KEY]", out)
+    out = re.sub(r"tvly-[0-9A-Za-z_\-]{10,}", "[REDACTED_TAVILY_KEY]", out)
+    out = re.sub(r"AIza[0-9A-Za-z_\-]{20,}", "[REDACTED_GOOGLE_KEY]", out)
+    return out
+
+
+load_project_env()
 
 _tavily: TavilyClient | None = None
 
@@ -27,8 +49,8 @@ _tavily: TavilyClient | None = None
 def _get_tavily() -> TavilyClient:
     global _tavily
     if _tavily is None:
-        _load_project_env()
-        api_key = os.getenv("TAVILY_API_KEY")
+        load_project_env()
+        api_key = (os.getenv("TAVILY_API_KEY") or "").strip()
         if not api_key:
             raise RuntimeError("TAVILY_API_KEY is missing from .env")
         _tavily = TavilyClient(api_key=api_key)
@@ -94,7 +116,7 @@ def fetch_url_text(url: str, timeout: int = 8, max_chars: int = 2200) -> str:
 
 @tool
 def web_search(query: str) -> str:
-    """Search the web for recent bitumen storage device news and commodity pricing. Returns titles, URLs, dates, and snippets."""
+    """Search the web for USD/INR exchange rate, crude/petroleum benchmarks, and Indian bitumen pricing news. Returns titles, URLs, dates, and snippets."""
     items = fetch_search_results(query)
     return "\n----\n".join(str(x) for x in items)
 

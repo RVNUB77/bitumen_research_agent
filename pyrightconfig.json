@@ -1,0 +1,21 @@
+{
+  "venvPath": ".research_agent",
+  "venv": ".venv",
+  "pythonVersion": "3.12",
+  "include": [
+    "agents.py",
+    "app.py",
+    "pdf_report.py",
+    "pipeline.py",
+    "schemas.py",
+    "tools.py",
+    "watchlist.py",
+    "tests"
+  ],
+  "exclude": [
+    ".venv",
+    ".research_agent",
+    "__pycache__",
+    "runs"
+  ]
+}
