@@ -315,3 +315,21 @@ def test_redact_secrets_masks_api_keys(monkeypatch):
     assert "[REDACTED_GROQ_API_KEY]" in redacted
     assert "[REDACTED_TAVILY_API_KEY]" in redacted
 
+
+def test_validate_groq_models_reports_unavailable_model(monkeypatch):
+    import agents
+
+    monkeypatch.setenv("GROQ_API_KEY", "gsk_DummyGroqSecretValue1234567890")
+    monkeypatch.setenv("GROQ_MODEL", "missing-model-id")
+    fake_models = MagicMock()
+    fake_models.data = [MagicMock(id="openai/gpt-oss-120b"), MagicMock(id="openai/gpt-oss-20b")]
+    fake_client = MagicMock()
+    fake_client.models.list.return_value = fake_models
+
+    with patch("agents.Groq", return_value=fake_client):
+        with pytest.raises(RuntimeError) as exc_info:
+            agents.validate_groq_models()
+
+    assert "GROQ_MODEL=missing-model-id" in str(exc_info.value)
+    assert "openai/gpt-oss-120b" in str(exc_info.value)
+

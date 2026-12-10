@@ -5,6 +5,8 @@ from pathlib import Path
 import re
 from typing import Any, TypeVar
 
+from dotenv import dotenv_values
+from groq import Groq
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.rate_limiters import InMemoryRateLimiter
 from langchain_groq import ChatGroq
@@ -54,19 +56,78 @@ def _make_llm(model_name: str, temperature: float = 0.1) -> ChatGroq:
     return ChatGroq(**kwargs)
 
 
+MODEL_ENV_VARS = (
+    "GROQ_MODEL",
+    "GROQ_EXTRACT_MODEL",
+    "GROQ_SYNTHESIS_MODEL",
+    "GROQ_FALLBACK_MODEL",
+)
+
+
+def get_configured_models() -> dict[str, str]:
+    """Read Groq model IDs from environment variables, falling back to .env.example names."""
+    load_project_env()
+    example_path = Path(__file__).resolve().parent / ".env.example"
+    example_vals = dotenv_values(example_path) if example_path.exists() else {}
+
+    resolved: dict[str, str] = {}
+    missing: list[str] = []
+    for var in MODEL_ENV_VARS:
+        val = (os.getenv(var) or example_vals.get(var) or "").strip()
+        if not val:
+            missing.append(var)
+        else:
+            resolved[var] = val
+    if missing:
+        raise RuntimeError(
+            f"Missing Groq model environment variable(s): {', '.join(missing)}. "
+            "Set them in .env or .env.example."
+        )
+    return resolved
+
+
+def validate_groq_models(timeout: float = 8.0) -> dict[str, Any]:
+    """Verify configured model IDs against Groq's /models endpoint at startup."""
+    configured = get_configured_models()
+    api_key = _get_groq_api_key()
+    client = Groq(api_key=api_key, timeout=timeout)
+    available = sorted(
+        m.id for m in (client.models.list().data or []) if getattr(m, "id", None)
+    )
+    available_set = set(available)
+    unavailable = {
+        var: model_id
+        for var, model_id in configured.items()
+        if model_id not in available_set
+    }
+    if unavailable:
+        bad_list = ", ".join(f"{k}={v}" for k, v in unavailable.items())
+        raise RuntimeError(
+            f"Configured Groq model(s) unavailable on your account: {bad_list}. "
+            f"Available models: {', '.join(available) or 'none returned'}. "
+            "Update .env (or .env.example) with a valid model ID."
+        )
+    return {"ok": True, "configured": configured, "available": available}
+
+
 @lru_cache(maxsize=4)
 def get_research_llm() -> ChatGroq:
-    return _make_llm(os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"))
+    return _make_llm(get_configured_models()["GROQ_MODEL"])
+
+
+@lru_cache(maxsize=4)
+def get_extract_llm() -> ChatGroq:
+    return _make_llm(get_configured_models()["GROQ_EXTRACT_MODEL"])
 
 
 @lru_cache(maxsize=4)
 def get_fallback_llm() -> ChatGroq:
-    return _make_llm(os.getenv("GROQ_FALLBACK_MODEL", "openai/gpt-oss-20b"))
+    return _make_llm(get_configured_models()["GROQ_FALLBACK_MODEL"])
 
 
 @lru_cache(maxsize=4)
 def get_synthesis_llm() -> ChatGroq:
-    return _make_llm(os.getenv("GROQ_SYNTHESIS_MODEL", "qwen/qwen3.8-27b"))
+    return _make_llm(get_configured_models()["GROQ_SYNTHESIS_MODEL"])
 
 
 GROUNDING_RULES = """Use ONLY the supplied evidence.
