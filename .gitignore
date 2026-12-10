@@ -5,3 +5,6 @@
 .research_agent/
 __pycache__/
 ._*
+runs/.daily_token_usage.json
+runs/.fact_cache.json
+runs/.trash/
